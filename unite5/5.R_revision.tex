@@ -1,0 +1,72 @@
+\documentclass{mmebernatchez}
+\lecon{5.R}\titrelecon{Révision — Les équations du second degré}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Résous chaque équation par la méthode la plus appropriée. Arrondis au centième au besoin.\par\makebox[0.33\linewidth][l]{a) $0=x^2+7x+5$}\makebox[0.33\linewidth][l]{b) $x^2+5x=-4$}\makebox[0.33\linewidth][l]{c) $6x^2+x=1$}\par
+\makebox[0.33\linewidth][l]{d) $4a^2+12a=-9$}\makebox[0.33\linewidth][l]{e) $0=-2x^2+4x+7$}\makebox[0.33\linewidth][l]{f) $x^2-2x+3=0$}\par
+\makebox[0.33\linewidth][l]{g) $x^2+4x-21=0$}\makebox[0.33\linewidth][l]{h) $-x^2+5x+6=0$}\makebox[0.33\linewidth][l]{i) $0=3x^2+6x+4$}\par
+\makebox[0.33\linewidth][l]{j) $x^2+11=155$}\makebox[0.33\linewidth][l]{k) $8x^2=4x$}\makebox[0.33\linewidth][l]{l) $3x^2-x-7=0$}\par
+\par
+
+\rep{140pt}{a) formule : $\frac{-7\pm\sqrt{29}}2$ : $-6{,}19$ ; $-0{,}81$ \quad b) $(x+4)(x+1)=0$ : $-4$ ; $-1$\par
+c) $(2x+1)(3x-1)=0$ : $-\frac12$ ; $\frac13$ \quad d) $(2a+3)^2=0$ : $-\frac32$\par
+e) formule : $\frac{-4\pm\sqrt{72}}{-4}$ : $-1{,}12$ ; $3{,}12$ \quad f) $4-12<0$ : aucune solution réelle\par
+g) $(x+7)(x-3)=0$ : $-7$ ; 3 \quad h) $-(x-6)(x+1)=0$ : $-1$ ; 6\par
+i) $36-48<0$ : aucune solution réelle \quad j) $x^2=144$ : $\pm12$\par
+k) $4x(2x-1)=0$ : 0 ; $\frac12$ \quad l) formule : $\frac{1\pm\sqrt{85}}6$ : $-1{,}37$ ; $1{,}70$}
+\end{question}
+
+\begin{question}Utilise le discriminant pour déterminer le nombre de solutions de chaque équation.\par\makebox[0.33\linewidth][l]{a) $x^2-4x+4=0$}\makebox[0.33\linewidth][l]{b) $-2x^2+3x-8=0$}\makebox[0.33\linewidth][l]{c) $2x^2+3x-8=0$}\par
+\par
+
+\rep{30pt}{a) $16-16=0$ : une \quad b) $9-64<0$ : aucune solution réelle \quad c) $9+64>0$ : deux}
+\end{question}
+
+\begin{question}Décris les racines de $ax^2+bx+c=0$ dans chaque situation. Justifie.\par
+a) $b^2-4ac<0$ \quad b) $b^2-4ac=0$ \quad c) $b^2-4ac>0$, carré parfait \quad d) $b^2-4ac>0$, pas un carré parfait
+\rep{50pt}{a) aucune racine réelle \quad b) une racine réelle \quad c) deux racines réelles rationnelles \quad d) deux racines réelles irrationnelles}
+\end{question}
+
+\begin{question}Détermine le sommet de chaque parabole.\par
+a) $y=2x^2-20x+7$ \qquad b) $y=3x^2+12x-4$
+\rep{40pt}{a) $x=-\frac{-20}{4}=5$ ; $y=50-100+7=-43$ : $(5\,;-43)$ \quad b) $x=-\frac{12}6=-2$ ; $y=12-24-4=-16$ : $(-2\,;-16)$}
+\end{question}
+
+\begin{question}Trouve les abscisses à l'origine et le sommet de chaque parabole, puis esquisse son graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.52\linewidth}a) $y=x^2+8x+12$\rep{60pt}{$(x+6)(x+2)$ : $-6$ et $-2$ ; sommet $(-4\,;-4)$}\end{minipage}\hfill\begin{minipage}[t]{0.44\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-8,xmax=2,ymin=-6,ymax=14,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-8:2,samples=120]{x^2+8*x+12};\pt{-6.0,0.0}\pt{-2.0,0.0}\pt{-4.0,-4.0}\pt{0.0,12.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.52\linewidth}b) $y=-2x^2-6x+3$\rep{60pt}{$x=\frac{6\pm\sqrt{60}}{-4}$ : $0{,}44$ et $-3{,}44$ ; sommet $\left(-\frac32\,;\frac{15}2\right)$}\end{minipage}\hfill\begin{minipage}[t]{0.44\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-5,xmax=2,ymin=-4,ymax=9,xtick distance=1,ytick distance=1,minor x tick num=0,minor y tick num=0,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-5:2,samples=120]{-2*x^2-6*x+3};\pt{0.436,0.0}\pt{-3.436,0.0}\pt{-1.5,7.5}\pt{0.0,3.0}}\end{minipage}\par\medskip
+
+\end{question}
+
+\begin{question}Angie a vendu 1200 billets pour le concert de fin d'année à 20 \$ chacun. Son comité prévoit hausser les prix. Pour chaque hausse de 2 \$, on vendra 60 billets de moins.\par
+a) Détermine la relation qui décrit le revenu. \quad b) Quel prix maximise le revenu ?\par
+c) Combien de billets seront vendus à ce prix ? \quad d) Quel est le revenu maximal ?
+\rep{70pt}{Soit $x$ : le nombre de hausses de 2 \$.\par
+a) $R=(20+2x)(1200-60x)$ \quad Zéros : $x=-10$ et $x=20$ ; sommet : $x=5$\par
+b) $20+2(5)=30$ \$ \quad c) $1200-300=900$ billets \quad d) $30\times900=27\,000$ \$}
+\end{question}
+
+\begin{question}La trajectoire d'une balle de golf est modélisée par $h=-2d^2+12d-13$, où $d$ est la distance horizontale (m) et $h$, la hauteur (m). Quelle est la hauteur maximale de la balle et à quelle distance horizontale l'atteint-elle ?
+\rep{40pt}{$d=-\frac{12}{2(-2)}=3$ ; $h=-18+36-13=5$ : hauteur maximale de 5 m à 3 m.}
+\end{question}
+
+\begin{question}L'aire de la couverture d'un agenda est de 273 cm². Sa longueur dépasse sa largeur de 8 cm. Quelles sont ses dimensions ?
+\rep{40pt}{$l(l+8)=273$ ; $l^2+8l-273=0$ ; $(l+21)(l-13)=0$ : 13 cm sur 21 cm}
+\end{question}
+
+\begin{question}Une pelouse rectangulaire de 8 m sur 4 m est entourée d'une plate-bande de largeur uniforme. L'aire totale de la pelouse et de la plate-bande est de 165 m². Quelle est la largeur de la plate-bande ?
+\rep{50pt}{$(8+2x)(4+2x)=165$ ; $4x^2+24x-133=0$ ; $x=\frac{-24\pm\sqrt{2704}}{8}=\frac{-24\pm52}8$ ; $x=3{,}5$ m}
+\end{question}
+
+\begin{reponses}
+\item a) $-6{,}19$ ; $-0{,}81$ b) $-4$ ; $-1$ c) $-\frac12$ ; $\frac13$ d) $-\frac32$ e) $-1{,}12$ ; $3{,}12$ f) aucune solution réelle g) $-7$ ; 3 h) $-1$ ; 6 i) aucune solution réelle j) $\pm12$ k) 0 ; $\frac12$ l) $-1{,}37$ ; $1{,}70$
+\item a) une b) aucune c) deux
+\item a) aucune b) une c) deux rationnelles d) deux irrationnelles
+\item a) $(5\,;-43)$ b) $(-2\,;-16)$
+\item a) $-6$, $-2$ ; $(-4\,;-4)$ b) $0{,}44$, $-3{,}44$ ; $(-1{,}5\,;7{,}5)$
+\item a) $R=(20+2x)(1200-60x)$ b) 30 \$ c) 900 d) 27\,000 \$
+\item 5 m à 3 m
+\item 13 cm sur 21 cm
+\item 3,5 m
+\end{reponses}
+\end{document}

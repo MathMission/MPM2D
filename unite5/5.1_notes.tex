@@ -1,0 +1,35 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{La résolution d'équations du second degré par factorisation}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+On peut résoudre certaines équations du second degré en trois étapes :
+\begin{enumerate}[itemsep=0pt]
+\item écrire l'équation sous la forme $ax^2+bx+c=0$ ;
+\item factoriser le trinôme ;
+\item poser chaque facteur égal à zéro et résoudre.
+\end{enumerate}
+Poser chaque facteur égal à \blanc{1.4cm}{zéro} fonctionne grâce à la \textbf{propriété du produit nul} : un produit est nul si au moins un de ses facteurs est nul. Si $ab=0$, alors $a=0$ ou $b=0$ (ou les deux).\par\smallskip
+Par exemple, $x^2+2x-3=0$ devient $(x+3)(x-1)=0$. Le produit est nul si $x+3=0$ ou si $x-1=0$. Les valeurs de $x$ qui annulent ces facteurs sont \blanc{3cm}{$x=-3$ et $x=1$} : ce sont les solutions de l'équation. On peut les vérifier dans l'équation de départ.\par\smallskip
+Rappel : vérifie toujours s'il y a un facteur commun. Si le coefficient de $x^2$ n'est pas 1, factorise par décomposition.
+\end{aretenir}
+
+\begin{exemple}[Résoudre par factorisation]
+Résous chaque équation.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $x^2+8x+15=0$\rep{60pt}{$(x+3)(x+5)=0$\par $x=-3$ ou $x=-5$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $x^2-7x=0$\rep{60pt}{$x(x-7)=0$\par $x=0$ ou $x=7$}\end{minipage}\par\smallskip
+\noindent\begin{minipage}[t]{0.48\linewidth}c) $x^2+4x=12$ \quad\emph{(mets d'abord l'équation égale à 0)}\rep{60pt}{$x^2+4x-12=0$\par $(x+6)(x-2)=0$\par $x=-6$ ou $x=2$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}d) $2x^2-22x+48=0$ \quad\emph{(facteur commun ?)}\rep{60pt}{$2(x^2-11x+24)=0$\par $2(x-3)(x-8)=0$\par $x=3$ ou $x=8$}\end{minipage}\par\smallskip
+\noindent\begin{minipage}[t]{0.48\linewidth}e) $0=2x^2+5x-3$\rep{70pt}{$0=2x^2+6x-x-3=2x(x+3)-1(x+3)$\par $(x+3)(2x-1)=0$\par $x=-3$ ou $x=\frac12$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}f) $3x^2+17x=20$\rep{70pt}{$3x^2+17x-20=0$\par $3x^2+20x-3x-20=0$\par $(3x+20)(x-1)=0$\par $x=-\frac{20}3$ ou $x=1$}\end{minipage}\par\smallskip
+\noindent\begin{minipage}[t]{0.48\linewidth}g) $2x^2-6=0$\rep{60pt}{$2x^2=6$ ; $x^2=3$\par $x=\pm\sqrt3\approx\pm1{,}73$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}h) $3x^2+1=0$\rep{60pt}{$3x^2=-1$ ; $x^2=-\frac13$\par Un carré ne peut pas être négatif : \textbf{aucune solution réelle}.}\end{minipage}\par\smallskip
+
+\end{exemple}
+
+\begin{exemple}[Un cadre autour d'une photo]
+Une image de 10 cm sur 5 cm sera entourée d'un passe-partout avant l'encadrement. La largeur du passe-partout est la même de tous les côtés. L'aire du passe-partout doit être le double de l'aire de l'image. Quelle est la largeur du passe-partout ?
+\rep{110pt}{Soit $x$ : la largeur du passe-partout (cm).\par
+Aire de l'image : $50$ cm² ; aire du passe-partout : $100$ cm² ; aire totale : $150$ cm².\par
+$(10+2x)(5+2x)=150$ \quad $50+30x+4x^2=150$ \quad $4x^2+30x-100=0$ \quad $2x^2+15x-50=0$\par
+$(2x-5)(x+10)=0$ ; $x=2{,}5$ ou $x=-10$ (à rejeter : une largeur ne peut pas être négative)\par
+Le passe-partout mesure 2,5 cm de largeur.}
+\end{exemple}
+
+\end{document}

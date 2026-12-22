@@ -1,0 +1,60 @@
+\documentclass{mmebernatchez}
+\lecon{5.2}\titrelecon{La résolution d'équations du second degré par la complétion du carré}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{Exploration}
+
+\begin{exemple}[Exploration]
+Soit la fonction $y=x^2+6x+8$.\par
+a) Détermine les abscisses à l'origine en factorisant. \rep{24pt}{$0=(x+2)(x+4)$ ; $x=-2$ et $x=-4$}
+b) Détermine le sommet à l'aide des abscisses à l'origine. \rep{24pt}{$x=\frac{-2-4}2=-3$ ; $y=9-18+8=-1$ : sommet $(-3\,;-1)$}
+c) Passe à la forme canonique en complétant le carré. \rep{24pt}{$y=(x^2+6x+9-9)+8=(x+3)^2-1$}
+d) Trouve les abscisses à l'origine en isolant $x$ dans la forme canonique.
+\rep{50pt}{$0=(x+3)^2-1$ \quad $(x+3)^2=1$ \quad $x+3=\pm1$ \quad $x=-3\pm1$ : \ $x=-2$ et $x=-4$}
+\end{exemple}
+
+\begin{aretenir}
+On peut résoudre une équation $0=ax^2+bx+c$ en la récrivant d'abord sous forme canonique, $0=a(x-h)^2+k$, par la complétion du carré, puis en isolant $x$. N'oublie pas le $\pm$ quand on extrait la racine carrée.
+\end{aretenir}
+
+\partie{B}{Des solutions rationnelles}
+
+\begin{exemple}[Solutions rationnelles]
+Résous chaque équation en complétant le carré.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $0=x^2-12x+20$\rep{90pt}{$0=(x^2-12x+36-36)+20$\par $0=(x-6)^2-16$\par $(x-6)^2=16$ ; $x-6=\pm4$\par $x=2$ ou $x=10$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $10=2x^2-x$\rep{90pt}{$0=2\left(x^2-\frac12x+\frac1{16}-\frac1{16}\right)-10$\par $0=2\left(x-\frac14\right)^2-\frac{81}8$\par $\left(x-\frac14\right)^2=\frac{81}{16}$ ; $x-\frac14=\pm\frac94$\par $x=\frac52$ ou $x=-2$}\end{minipage}\par\smallskip
+
+Dans ces équations, les solutions sont \blanc{2.2cm}{rationnelles}. On aurait donc pu les résoudre par \blanc{2.4cm}{factorisation}.
+\end{exemple}
+
+\partie{C}{Des solutions irrationnelles}
+
+\begin{exemple}[Solutions irrationnelles]
+Résous chaque équation en complétant le carré.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $-3x^2+6x+7=0$\rep{90pt}{$-3(x^2-2x+1-1)+7=0$\par $-3(x-1)^2+10=0$\par $(x-1)^2=\frac{10}3$\par $x=1\pm\sqrt{\frac{10}3}$ ; \ $x\approx2{,}83$ ou $x\approx-0{,}83$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $x^2-6x-8=0$\rep{90pt}{$(x^2-6x+9-9)-8=0$\par $(x-3)^2=17$\par $x=3\pm\sqrt{17}$ ; \ $x\approx7{,}12$ ou $x\approx-1{,}12$}\end{minipage}\par\smallskip
+
+Ici, les solutions sont \blanc{2.4cm}{irrationnelles}. On n'aurait pas pu résoudre ces équations par \blanc{2.4cm}{factorisation} : c'est pourquoi la complétion du carré est utile.
+\end{exemple}
+
+\partie{D}{Aucune solution réelle}
+
+\begin{exemple}[Aucune solution réelle]
+Résous l'équation $x^2-6x+10=0$.
+\rep{60pt}{$(x^2-6x+9-9)+10=0$ \quad $(x-3)^2=-1$\par
+Un carré ne peut pas être négatif : \textbf{aucune solution réelle}. La parabole ne coupe pas l'axe des $x$.}
+On remarque que les équations du second degré n'ont pas toutes des \blanc{2.6cm}{solutions réelles}.
+\end{exemple}
+
+\partie{E}{Application}
+
+\begin{exemple}[Sommet et abscisses à l'origine]
+Pour la fonction $y=2x^2-5x+3$, détermine le sommet et les abscisses à l'origine, puis esquisse le graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}
+\rep{150pt}{$y=2\left(x^2-\frac52x+\frac{25}{16}-\frac{25}{16}\right)+3=2\left(x-\frac54\right)^2-\frac{25}8+3$\par
+$y=2\left(x-\frac54\right)^2-\frac18$ : sommet $\left(\frac54\,;-\frac18\right)=(1{,}25\,;-0{,}125)$\par\smallskip
+$0=2\left(x-\frac54\right)^2-\frac18$ \quad $\left(x-\frac54\right)^2=\frac1{16}$ \quad $x-\frac54=\pm\frac14$\par
+$x=1$ ou $x=\frac32$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.4cm,height=4.4cm,xmin=-1,xmax=3,ymin=-1,ymax=4,xtick distance=1,ytick distance=1,minor x tick num=0,minor y tick num=0,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-1:3,samples=120]{2*x^2-5*x+3};\pt{1.0,0.0}\pt{1.5,0.0}\pt{1.25,-0.125}\pt{0.0,3.0}}\end{minipage}
+\end{exemple}
+
+\end{document}

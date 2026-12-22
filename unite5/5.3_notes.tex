@@ -1,0 +1,76 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{La formule quadratique}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{La formule quadratique}
+
+\begin{aretenir}
+La \textbf{formule quadratique}
+\[x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\]
+permet de trouver les solutions rationnelles, irrationnelles ou non réelles de toute équation de la forme $ax^2+bx+c=0$. On l'obtient en complétant le carré de la forme générale, puis en isolant $x$. C'est un raccourci qui évite de compléter le carré.
+\end{aretenir}
+
+\begin{exemple}[Démonstration]
+Démontre la formule quadratique en complétant le carré de $ax^2+bx+c=0$.
+\rep{200pt}{$ax^2+bx+c=0$\par
+$a\left(x^2+\frac bax\right)+c=0$\par
+$a\left(x^2+\frac bax+\frac{b^2}{4a^2}-\frac{b^2}{4a^2}\right)+c=0$\par
+$a\left(x+\frac b{2a}\right)^2-\frac{b^2}{4a}+c=0$\par
+$a\left(x+\frac b{2a}\right)^2=\frac{b^2}{4a}-c=\frac{b^2-4ac}{4a}$\par
+$\left(x+\frac b{2a}\right)^2=\frac{b^2-4ac}{4a^2}$\par
+$x+\frac b{2a}=\pm\frac{\sqrt{b^2-4ac}}{2a}$\par
+$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$}
+\end{exemple}
+
+\partie{B}{Des solutions rationnelles}
+
+\begin{exemple}[Solutions rationnelles]
+Résous chaque équation à l'aide de la formule quadratique.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $0=x^2-7x+12$\rep{60pt}{$x=\frac{7\pm\sqrt{49-48}}{2}=\frac{7\pm1}2$\par $x=4$ ou $x=3$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $0=3x^2+11x-4$\rep{60pt}{$x=\frac{-11\pm\sqrt{121+48}}{6}=\frac{-11\pm13}6$\par $x=\frac13$ ou $x=-4$}\end{minipage}\par\smallskip
+c) $-9=x^2-6x$
+\rep{50pt}{$0=x^2-6x+9$ \quad $x=\frac{6\pm\sqrt{36-36}}{2}=\frac{6\pm0}2=3$ \ (une seule solution)}
+Les solutions sont \blanc{2.2cm}{rationnelles} : on aurait pu factoriser. Mais la formule fonctionne aussi !
+\end{exemple}
+
+\partie{C}{Des solutions irrationnelles}
+
+\begin{exemple}[Solutions irrationnelles]
+Résous chaque équation.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $0=3x^2+8x-5$\rep{70pt}{$x=\frac{-8\pm\sqrt{64+60}}{6}=\frac{-8\pm\sqrt{124}}6$\par $x\approx0{,}52$ ou $x\approx-3{,}19$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $-5=-x^2-10x$\rep{70pt}{$0=-x^2-10x+5$\par $x=\frac{10\pm\sqrt{100+20}}{-2}=\frac{10\pm\sqrt{120}}{-2}$\par $x=-5\mp\sqrt{30}$ ; \ $x\approx0{,}48$ ou $x\approx-10{,}48$}\end{minipage}\par\smallskip
+
+Les solutions sont \blanc{2.4cm}{irrationnelles} : on n'aurait pas pu factoriser. C'est pourquoi la formule quadratique est si utile !
+\end{exemple}
+
+\partie{D}{Aucune solution réelle}
+
+\begin{exemple}[Solutions non réelles]
+Résous chaque équation.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $0=x^2-5x+11$\rep{60pt}{$x=\frac{5\pm\sqrt{25-44}}2=\frac{5\pm\sqrt{-19}}2$\par Aucune solution réelle}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $-7=2x^2-4x$\rep{60pt}{$0=2x^2-4x+7$\par $x=\frac{4\pm\sqrt{16-56}}4=\frac{4\pm\sqrt{-40}}4$\par Aucune solution réelle}\end{minipage}\par\smallskip
+
+Il n'y a aucune solution réelle quand l'expression sous la racine (le discriminant) est \blanc{1.8cm}{négative}. On ne peut pas extraire la racine carrée d'un nombre négatif !
+\end{exemple}
+
+\partie{E}{Le discriminant}
+
+\begin{aretenir}[Le discriminant $b^2-4ac$]
+Une équation du second degré peut avoir zéro, une ou deux solutions. Le \textbf{discriminant}, $b^2-4ac$, indique le nombre de solutions.\par\smallskip
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|l|c|c|c|}\hline
+\rowcolor{papier}Nombre de solutions & 0 & 1 & 2\\\hline
+Discriminant & $b^2-4ac<0$ & $b^2-4ac=0$ & $b^2-4ac>0$\\\hline
+Exemple & $x^2-5x+11=0$ & $x^2-6x+9=0$ & $3x^2+8x-5=0$\\
+ & $b^2-4ac=-19$ & $b^2-4ac=0$ & $b^2-4ac=124$\\\hline
+Graphique & ne coupe pas l'axe des $x$ & le sommet est sur l'axe des $x$ & coupe l'axe des $x$ deux fois\\\hline
+\end{tabular}\end{center}
+\end{aretenir}
+
+\begin{exemple}[Nombre de solutions]
+Combien de solutions réelles chaque équation a-t-elle ?\par
+a) $0=x^2+10x+25$ \qquad b) $0=-2x^2+2x+7$ \qquad c) $0=2x^2+2x+7$
+\rep{40pt}{a) $100-100=0$ : une solution \quad b) $4+56=60>0$ : deux solutions \quad c) $4-56=-52<0$ : aucune solution}
+\end{exemple}
+
+\begin{aretenir}
+Si $b^2-4ac$ est un \blanc{2.6cm}{carré parfait}, les solutions sont rationnelles et le trinôme est factorisable. Pour savoir si un trinôme est factorisable, vérifie si $b^2-4ac$ est un carré parfait ($0, 1, 4, 9, 16, 25, 36,\dots$).
+\end{aretenir}
+
+\end{document}

@@ -1,0 +1,31 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{Le sommet à partir de la forme générale}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{Le sommet à partir de la forme générale}
+
+\begin{aretenir}
+Une parabole est symétrique par rapport à son axe de symétrie. On peut donc trouver l'abscisse du sommet en calculant la moyenne des abscisses à l'origine. Selon la formule quadratique, ces abscisses sont
+\[x=\frac{-b+\sqrt{b^2-4ac}}{2a}\qquad\text{et}\qquad x=\frac{-b-\sqrt{b^2-4ac}}{2a}\]
+L'abscisse du sommet est leur moyenne :
+\rep{40pt}{$x=\dfrac{1}{2}\left(\dfrac{-b+\sqrt{b^2-4ac}}{2a}+\dfrac{-b-\sqrt{b^2-4ac}}{2a}\right)=\dfrac12\left(\dfrac{-2b}{2a}\right)=-\dfrac{b}{2a}$}
+\textbf{Conclusion :} pour $y=ax^2+bx+c$, l'abscisse du sommet est \quad $\rouge{x=-\dfrac{b}{2a}}$. On remplace ensuite cette valeur dans l'équation pour trouver l'ordonnée du sommet.
+\end{aretenir}
+
+\begin{exemple}[Trouver le sommet]
+Trouve le sommet de chaque parabole.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $y=x^2-6x+11$\rep{60pt}{$x=-\frac{-6}{2(1)}=3$ ; $y=9-18+11=2$\par Sommet $(3\,;2)$}\end{minipage}\hfill\begin{minipage}[t]{0.48\linewidth}b) $y=-3x^2+2x-1$\rep{60pt}{$x=-\frac{2}{2(-3)}=\frac13$ ; $y=-3\left(\frac19\right)+\frac23-1=-\frac23$\par Sommet $\left(\frac13\,;-\frac23\right)$}\end{minipage}\par\smallskip
+
+\end{exemple}
+
+\partie{B}{Tout mettre ensemble}
+
+\begin{exemple}[Analyse complète]
+Pour chaque fonction, a) trouve les abscisses à l'origine ; b) trouve l'axe de symétrie ; c) trouve le sommet ; d) esquisse le graphique en indiquant les points importants.\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}$y=-5x^2+8x-3$\rep{110pt}{a) $x=\frac{-8\pm\sqrt{64-60}}{-10}=\frac{-8\pm2}{-10}$ : $x=0{,}6$ et $x=1$\par b) $x=-\frac{8}{2(-5)}=0{,}8$\par c) $y=-5(0{,}64)+6{,}4-3=0{,}2$ : sommet $(0{,}8\,;0{,}2)$\par Ordonnée à l'origine : $(0\,;-3)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-1,xmax=3,ymin=-4,ymax=1,xtick distance=1,ytick distance=1,minor x tick num=0,minor y tick num=0,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-1:3,samples=120]{-5*x^2+8*x-3};\pt{0.6,0.0}\pt{1.0,0.0}\pt{0.8,0.2}\pt{0.0,-3.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}$y=2x^2-8x+11$\rep{110pt}{a) $b^2-4ac=64-88=-24<0$ : aucune abscisse à l'origine\par b) $x=-\frac{-8}{4}=2$\par c) $y=8-16+11=3$ : sommet $(2\,;3)$\par Ordonnée à l'origine : $(0\,;11)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-2,xmax=6,ymin=-2,ymax=12,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:6,samples=120]{2*x^2-8*x+11};\pt{2.0,3.0}\pt{0.0,11.0}\pt{4.0,11.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}$y=x^2-10x+25$\rep{110pt}{a) $x=\frac{10\pm\sqrt{100-100}}2=5$ : une seule abscisse à l'origine\par b) $x=5$\par c) sommet $(5\,;0)$\par Ordonnée à l'origine : $(0\,;25)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-1,xmax=11,ymin=-2,ymax=26,xtick distance=1,ytick distance=4,minor x tick num=0,minor y tick num=3,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-1:11,samples=120]{x^2-10*x+25};\pt{5.0,0.0}\pt{0.0,25.0}\pt{10.0,25.0}}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\end{document}

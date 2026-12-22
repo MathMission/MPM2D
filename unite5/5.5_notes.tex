@@ -1,0 +1,49 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Les applications des fonctions du second degré}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{exemple}[Une fusée]
+L'équation $h(t)=-4{,}9t^2+60t+3$ représente la trajectoire d'une fusée, où $h$ est la hauteur (m) et $t$, le temps (s) après le lancement.\par
+a) À quelle hauteur la fusée est-elle lancée ? \rep{16pt}{$h(0)=3$ m}
+b) Combien de temps la fusée met-elle pour revenir au sol ?
+\rep{40pt}{$0=-4{,}9t^2+60t+3$ ; \ $t=\frac{-60\pm\sqrt{3600+58{,}8}}{-9{,}8}$ ; \ $t\approx12{,}29$ s (on rejette $t\approx-0{,}05$)}
+c) Quelle est la hauteur maximale de la fusée ?
+\rep{40pt}{$t=-\frac{60}{2(-4{,}9)}\approx6{,}12$ s ; \ $h(6{,}12)\approx186{,}7$ m}
+d) À quels moments la fusée est-elle à 4 m du sol ?
+\rep{40pt}{$4=-4{,}9t^2+60t+3$ ; $0=-4{,}9t^2+60t-1$ ; \ $t\approx0{,}02$ s et $t\approx12{,}23$ s}
+\end{exemple}
+
+\begin{exemple}[Un triangle rectangle]
+Une des cathètes d'un triangle rectangle mesure 1 cm de plus que l'autre. L'hypoténuse mesure 9 cm de plus que la plus courte cathète. Trouve la longueur des trois côtés.
+\rep{80pt}{Soit $x$ : la longueur de la plus courte cathète (cm).\par
+$x^2+(x+1)^2=(x+9)^2$ \quad $2x^2+2x+1=x^2+18x+81$ \quad $x^2-16x-80=0$\par
+$(x-20)(x+4)=0$ ; $x=20$ (on rejette $-4$)\par
+Les côtés mesurent 20 cm, 21 cm et 29 cm.}
+\end{exemple}
+
+\begin{exemple}[Un rectangle]
+La longueur d'un rectangle est de 16 cm supérieure à sa largeur. Son aire est de 35 cm². Trouve ses dimensions.
+\rep{70pt}{Soit $l$ : la largeur (cm). \quad $l(l+16)=35$ \quad $l^2+16l-35=0$\par
+$l=\frac{-16\pm\sqrt{256+140}}{2}=\frac{-16\pm\sqrt{396}}2$ ; $l\approx1{,}95$ (on rejette la valeur négative)\par
+Largeur $\approx1{,}95$ cm ; longueur $\approx17{,}95$ cm}
+\end{exemple}
+
+\begin{exemple}[Un ballon de soccer]
+La trajectoire d'un ballon de soccer botté à 0,5 m du sol est donnée par $h(d)=-0{,}1d^2+d+0{,}5$, où $h$ est la hauteur (m) et $d$, la distance horizontale (m).\par
+a) Quelle distance horizontale le ballon a-t-il parcourue quand il touche le sol ?
+\rep{40pt}{$0=-0{,}1d^2+d+0{,}5$ ; \ $d=\frac{-1\pm\sqrt{1+0{,}2}}{-0{,}2}$ ; \ $d\approx10{,}48$ m}
+b) À quelles distances horizontales le ballon est-il à 2,6 m du sol ?
+\rep{40pt}{$2{,}6=-0{,}1d^2+d+0{,}5$ ; $0{,}1d^2-d+2{,}1=0$ ; $d^2-10d+21=0$ ; $(d-3)(d-7)=0$ : à 3 m et à 7 m}
+c) Quelle est la hauteur maximale du ballon ?
+\rep{30pt}{$d=-\frac{1}{2(-0{,}1)}=5$ ; \ $h(5)=-2{,}5+5+0{,}5=3$ m}
+\end{exemple}
+
+\begin{exemple}[Maximiser un revenu]
+Un magasin d'articles de sport vend 90 manteaux de ski par saison à 200 \$ chacun. Chaque baisse de prix de 10 \$ permettrait de vendre 5 manteaux de plus. À quel prix le magasin doit-il vendre les manteaux pour maximiser son revenu ? Quel est ce revenu maximal ?
+\rep{110pt}{Soit $x$ : le nombre de baisses de 10 \$. \quad Revenu : $R=(200-10x)(90+5x)$\par
+Les zéros sont $x=20$ et $x=-18$ ; le sommet est à leur moyenne : $x=\frac{20-18}2=1$.\par
+Prix : $200-10(1)=190$ \$ ; manteaux vendus : 95\par
+Revenu maximal : $190\times95=18\,050$ \$}
+\end{exemple}
+
+\end{document}
