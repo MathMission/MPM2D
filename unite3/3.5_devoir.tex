@@ -1,0 +1,75 @@
+\documentclass{mmebernatchez}
+\lecon{3.5}\titrelecon{Les produits remarquables}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\tr}[3]{\makebox[0.33\linewidth][l]{#1}\makebox[0.33\linewidth][l]{#2}\makebox[0.33\linewidth][l]{#3}\par}
+\begin{document}
+
+\begin{question}Développe.\par
+\tr{a) $(x-4)(x+4)$}{b) $(3y-2)(3y+2)$}{c) $(5x-1)(5x+1)$}
+\tr{d) $(x+4)^2$}{e) $(3x+2)^2$}{f) $(3x+7y)^2$}
+\rep{40pt}{a) $x^2-16$ \quad b) $9y^2-4$ \quad c) $25x^2-1$\par
+d) $x^2+8x+16$ \quad e) $9x^2+12x+4$ \quad f) $9x^2+42xy+49y^2$}
+\end{question}
+
+\begin{question}Factorise.\par
+\tr{a) $x^2-25$}{b) $y^2-49$}{c) $9k^2-1$}
+\tr{d) $16k^2-49$}{e) $25w^2-36$}{f) $4-9w^2$}
+\rep{40pt}{a) $(x-5)(x+5)$ \quad b) $(y-7)(y+7)$ \quad c) $(3k-1)(3k+1)$\par
+d) $(4k-7)(4k+7)$ \quad e) $(5w-6)(5w+6)$ \quad f) $(2-3w)(2+3w)$}
+\end{question}
+
+\begin{question}Factorise.\par
+\tr{a) $x^2-y^2$}{b) $36x^2-y^2$}{c) $25r^2-36s^2$}
+\tr{d) $144r^2-49s^2$}{e) $121x^2-9y^2$}{f) $100r^2-81s^2$}
+\rep{40pt}{a) $(x-y)(x+y)$ \quad b) $(6x-y)(6x+y)$ \quad c) $(5r-6s)(5r+6s)$\par
+d) $(12r-7s)(12r+7s)$ \quad e) $(11x-3y)(11x+3y)$ \quad f) $(10r-9s)(10r+9s)$}
+\end{question}
+
+\begin{question}Factorise.\par
+\tr{a) $x^2+14x+49$}{b) $x^2-6x+9$}{c) $x^2-8x+16$}
+\tr{d) $100-20x+x^2$}{e) $4x^2-12xy+9y^2$}{f) $49x^2+56xy+16y^2$}
+\rep{40pt}{a) $(x+7)^2$ \quad b) $(x-3)^2$ \quad c) $(x-4)^2$\par
+d) $(10-x)^2$ \quad e) $(2x-3y)^2$ \quad f) $(7x+4y)^2$}
+\end{question}
+
+\begin{question}Factorise, si possible.\par
+\tr{a) $2a^2+12a+18$}{b) $25x^2-16y$}{c) $75x^2+210xy+147y^2$}
+\tr{d) $9x^3y-16xy^3$}{e) $36m^2-96mn+64n^2$}{f) $20x^2+20xy+5y^2$}
+\rep{50pt}{a) $2(a+3)^2$ \quad b) impossible ($16y$ n'est pas un carré parfait) \quad c) $3(5x+7y)^2$\par
+d) $xy(3x-4y)(3x+4y)$ \quad e) $4(3m-4n)^2$ \quad f) $5(2x+y)^2$}
+\end{question}
+
+\begin{question}Détermine la ou les valeurs de $k$ pour que chaque trinôme soit un carré parfait.\par
+\tr{a) $x^2+kx+16$}{b) $9x^2+kx+49$}{c) $x^2+4x+k$}
+\tr{d) $4x^2-12x+k$}{e) $kx^2+40x+16$}{f) $kx^2-24xy+9y^2$}
+\rep{60pt}{a) $k=\pm2(1)(4)=\pm8$ \quad b) $k=\pm2(3)(7)=\pm42$ \quad c) $k=\left(\frac42\right)^2=4$\par
+d) $(2x-3)^2$ : $k=9$ \quad e) $40=2\sqrt k(4)$, $\sqrt k=5$ : $k=25$ \quad f) $24=2\sqrt k(3)$, $\sqrt k=4$ : $k=16$}
+\end{question}
+
+\begin{question}Trouve une expression algébrique, sous forme factorisée, de l'aire de la région ombrée. Le grand carré a un côté de $3x+4$ et le petit carré blanc, un côté de $x-2$.\par
+\begin{center}\begin{tikzpicture}[scale=0.5]
+\fill[gray!45] (0,0) rectangle (5,5);\draw (0,0) rectangle (5,5);\fill[white] (1.5,1.5) rectangle (3.5,3.5);\draw (1.5,1.5) rectangle (3.5,3.5);
+\node[right] at (5,2.5){\small $3x+4$};\node at (2.5,2.5){\scriptsize $x-2$};
+\end{tikzpicture}\end{center}
+\rep{50pt}{$A=(3x+4)^2-(x-2)^2=[(3x+4)-(x-2)][(3x+4)+(x-2)]=(2x+6)(4x+2)=4(x+3)(2x+1)$}
+\end{question}
+
+\begin{question}L'aire d'un terrain de volleyball peut être représentée par le trinôme $2x^2-4x+2$.\par
+a) Factorise complètement le trinôme.\par
+b) Si la longueur du terrain est le double de sa largeur, utilise les facteurs pour écrire les expressions de la longueur et de la largeur.\par
+c) Si $x=10$ m, quelles sont la longueur et la largeur du terrain ?
+\rep{50pt}{a) $2(x^2-2x+1)=2(x-1)^2$\par
+b) longueur : $2(x-1)$ ; largeur : $x-1$ \quad c) 18 m sur 9 m}
+\end{question}
+
+\begin{reponses}
+\item a) $x^2-16$ b) $9y^2-4$ c) $25x^2-1$ d) $x^2+8x+16$ e) $9x^2+12x+4$ f) $9x^2+42xy+49y^2$
+\item a) $(x-5)(x+5)$ b) $(y-7)(y+7)$ c) $(3k-1)(3k+1)$ d) $(4k-7)(4k+7)$ e) $(5w-6)(5w+6)$ f) $(2-3w)(2+3w)$
+\item a) $(x-y)(x+y)$ b) $(6x-y)(6x+y)$ c) $(5r-6s)(5r+6s)$ d) $(12r-7s)(12r+7s)$ e) $(11x-3y)(11x+3y)$ f) $(10r-9s)(10r+9s)$
+\item a) $(x+7)^2$ b) $(x-3)^2$ c) $(x-4)^2$ d) $(10-x)^2$ e) $(2x-3y)^2$ f) $(7x+4y)^2$
+\item a) $2(a+3)^2$ b) impossible c) $3(5x+7y)^2$ d) $xy(3x-4y)(3x+4y)$ e) $4(3m-4n)^2$ f) $5(2x+y)^2$
+\item a) $\pm8$ b) $\pm42$ c) 4 d) 9 e) 25 f) 16
+\item $4(x+3)(2x+1)$
+\item a) $2(x-1)^2$ b) $2(x-1)$ et $x-1$ c) 18 m sur 9 m
+\end{reponses}
+
+\end{document}

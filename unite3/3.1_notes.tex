@@ -1,0 +1,73 @@
+\documentclass{mmebernatchez}
+\lecon{3.1}\titrelecon{La multiplication de binômes}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{Rappel : les opérations sur les polynômes}
+
+\begin{aretenir}
+Les \blanc{3cm}{termes semblables} ont les mêmes \blanc{2.6cm}{variables}, avec les mêmes exposants. Pour réduire une expression, on additionne les coefficients des termes semblables et on garde la partie variable.
+\end{aretenir}
+
+\begin{exemple}[Réduire]
+Réduis chaque expression.\par
+a) $3x+4x+2y$ \qquad b) $(x^2+4x-2)+(2x^2-6x+9)$ \qquad c) $2(6m^2-mn+4)-(7m^2+4mn-2)$
+\rep{60pt}{a) $7x+2y$ \qquad b) $3x^2-2x+7$\par
+c) $12m^2-2mn+8-7m^2-4mn+2=5m^2-6mn+10$}
+\end{exemple}
+
+\begin{aretenir}[Lois des exposants]
+Pour multiplier ou diviser des monômes, on multiplie ou on divise les coefficients, puis on applique les lois des exposants aux variables :\par
+\textbf{Produit :} $(x^a)(x^b)=\rouge{x^{a+b}}$ \qquad \textbf{Quotient :} $\dfrac{x^a}{x^b}=\rouge{x^{a-b}}$
+\end{aretenir}
+
+\begin{exemple}[Distributivité]
+Réduis. \quad a) $3x(2x^2-5)+4x$ \qquad b) $5y(2x+y)-4(2xy-3y)$
+\rep{50pt}{a) $6x^3-15x+4x=6x^3-11x$\par
+b) $10xy+5y^2-8xy+12y=5y^2+2xy+12y$}
+\end{exemple}
+
+\partie{B}{La multiplication de binômes}
+
+\begin{aretenir}
+Pour multiplier deux binômes, on multiplie \textbf{chaque terme} du premier binôme par \textbf{chaque terme} du second (double distributivité) : il y a quatre produits. On réduit ensuite en regroupant les termes semblables.
+\[(a+b)(c+d)=\rouge{ac+ad+bc+bd}\]
+\end{aretenir}
+
+\begin{exemple}[Développer et réduire]
+Développe et réduis.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+a) $(x+4)(x-5)$
+\rep{40pt}{$x^2-5x+4x-20=x^2-x-20$}
+c) $3(2x-1)(2x+5)$
+\rep{40pt}{$3(4x^2+10x-2x-5)=3(4x^2+8x-5)$\par $=12x^2+24x-15$}
+e) $4(x-2)(x-6)+3(x+3)(3x-2)$
+\rep{60pt}{$4(x^2-8x+12)+3(3x^2+7x-6)$\par $=4x^2-32x+48+9x^2+21x-18$\par $=13x^2-11x+30$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+b) $(3x+1)(2x+7)$
+\rep{40pt}{$6x^2+21x+2x+7=6x^2+23x+7$}
+d) $2(3y+2)(y-1)-(y-2)(2y+1)$
+\rep{40pt}{$2(3y^2-y-2)-(2y^2-3y-2)$\par $=6y^2-2y-4-2y^2+3y+2=4y^2+y-2$}
+f) $2(3x+4)^2-(4x+5)(4x-5)$
+\rep{60pt}{$2(9x^2+24x+16)-(16x^2-25)$\par $=18x^2+48x+32-16x^2+25$\par $=2x^2+48x+57$}
+\end{minipage}
+\end{exemple}
+
+\partie{C}{La multiplication de polynômes}
+
+\begin{aretenir}
+Règle générale : chaque terme d'un polynôme multiplie chaque terme de l'autre polynôme.
+\end{aretenir}
+
+\begin{exemple}[Polynômes]
+Développe et réduis.\par
+a) $(x+2y)(3x-4y+5)$
+\rep{40pt}{$3x^2-4xy+5x+6xy-8y^2+10y=3x^2+2xy-8y^2+5x+10y$}
+b) $(x^2-2x+1)(x^2+5x+6)$
+\rep{50pt}{$x^4+5x^3+6x^2-2x^3-10x^2-12x+x^2+5x+6$\par $=x^4+3x^3-3x^2-7x+6$}
+c) $(4x-3)^3$
+\rep{60pt}{$(4x-3)^2=16x^2-24x+9$\par
+$(16x^2-24x+9)(4x-3)=64x^3-48x^2-96x^2+72x+36x-27=64x^3-144x^2+108x-27$}
+\end{exemple}
+
+\end{document}

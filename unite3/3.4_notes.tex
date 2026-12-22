@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{3.4}\titrelecon{La factorisation de $ax^2+bx+c$ où $a\neq1$}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Étapes (méthode de décomposition)]
+\begin{enumerate}[itemsep=0pt]
+\item Vérifie s'il y a un facteur commun à mettre en évidence.
+\item Remplace le terme du milieu $bx$ par deux termes dont les coefficients ont une \textbf{somme} de $b$ et un \textbf{produit} de $a\times c$.
+\item Regroupe les termes deux par deux et mets en évidence le facteur commun de chaque paire.
+\item Mets en évidence le binôme commun.
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Factoriser]
+Factorise.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+a) $3x^2-5x-2$
+\rep{70pt}{$a\times c=-6$, somme $-5$ : $-6$ et $1$\par
+$3x^2-6x+x-2$\par $=3x(x-2)+1(x-2)$\par $=(x-2)(3x+1)$}
+c) $6x^2+13x-5$
+\rep{70pt}{$a\times c=-30$, somme 13 : 15 et $-2$\par
+$6x^2+15x-2x-5$\par $=3x(2x+5)-1(2x+5)$\par $=(2x+5)(3x-1)$}
+e) $6x^2+14x+4$
+\rep{70pt}{$2(3x^2+7x+2)$ ; $a\times c=6$, somme 7 : 6 et 1\par
+$2(3x^2+6x+x+2)=2[3x(x+2)+1(x+2)]$\par $=2(x+2)(3x+1)$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+b) $2x^2+11x+12$
+\rep{70pt}{$a\times c=24$, somme 11 : 8 et 3\par
+$2x^2+8x+3x+12$\par $=2x(x+4)+3(x+4)$\par $=(x+4)(2x+3)$}
+d) $4x^2-5xy-6y^2$
+\rep{70pt}{$a\times c=-24$, somme $-5$ : $-8$ et $3$\par
+$4x^2-8xy+3xy-6y^2$\par $=4x(x-2y)+3y(x-2y)$\par $=(x-2y)(4x+3y)$}
+f) $16x^2+26x-12$
+\rep{70pt}{$2(8x^2+13x-6)$ ; $a\times c=-48$, somme 13 : 16 et $-3$\par
+$2[8x(x+2)-3(x+2)]=2(x+2)(8x-3)$}
+\end{minipage}
+\end{exemple}
+
+\end{document}

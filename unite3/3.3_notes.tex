@@ -1,0 +1,34 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{La factorisation de $x^2+bx+c$}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[D'où vient la méthode ?]
+Développons $(x+m)(x+n)$ :
+\[(x+m)(x+n)=x^2+nx+mx+mn=x^2+(m+n)x+mn\]
+Comparons avec $x^2+bx+c$ : \quad $b=m+n$ \quad et \quad $c=mn$.\par\smallskip
+Pour factoriser $x^2+bx+c$, on cherche deux nombres dont la \textbf{somme} est $b$ et le \textbf{produit} est $c$ :
+\[x^2+bx+c=(x+m)(x+n)\qquad\text{où } m+n=b \text{ et } mn=c\]
+\end{aretenir}
+
+\begin{exemple}[Factoriser des trinômes]
+Factorise.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+a) $x^2+7x+12$ \rep{30pt}{Somme 7, produit 12 : 3 et 4.\par $(x+3)(x+4)$}
+c) $x^2-29x+28$ \rep{30pt}{Somme $-29$, produit 28 : $-28$ et $-1$.\par $(x-28)(x-1)$}
+e) $2x^2-8x-42$ \rep{40pt}{Mise en évidence d'abord : $2(x^2-4x-21)$\par $-7$ et $3$ : \ $2(x-7)(x+3)$}
+g) $x^2+11xy+24y^2$ \rep{30pt}{$3y$ et $8y$ : \ $(x+3y)(x+8y)$}
+i) $x^4+4x^2+3$ \rep{30pt}{On pose $u=x^2$ : $u^2+4u+3=(u+1)(u+3)$\par $(x^2+1)(x^2+3)$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+b) $x^2+8x+15$ \rep{30pt}{3 et 5 : \ $(x+3)(x+5)$}
+d) $x^2+3x-18$ \rep{30pt}{Somme 3, produit $-18$ : 6 et $-3$.\par $(x+6)(x-3)$}
+f) $-2x^2+8x+42$ \rep{40pt}{$-2(x^2-4x-21)$\par $-2(x-7)(x+3)$}
+h) $x^2+10x+25$ \rep{30pt}{5 et 5 : \ $(x+5)(x+5)=(x+5)^2$}
+\end{minipage}
+\end{exemple}
+
+\begin{aretenir}[Conseil]
+Commence toujours par vérifier s'il y a un facteur commun à mettre en évidence.
+\end{aretenir}
+
+\end{document}
