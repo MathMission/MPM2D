@@ -1,0 +1,175 @@
+\documentclass{mmebernatchez}
+\lecon{4.R}\titrelecon{Révision — Les fonctions du second degré}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\gp}[6]{\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=3.6cm,height=3.6cm,xmin=#1,xmax=#2,ymin=#3,ymax=#4,ticklabel style={font=\tiny}]\addplot[bleu,thick,domain=#1:#2,samples=80]{#5};#6\end{axis}\end{tikzpicture}}
+\begin{document}
+
+\begin{question}Utilise les différences finies pour classer chaque relation : linéaire, du second degré ou ni l'une ni l'autre.\par\smallskip
+a) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $0$&$10$\\\hline $1$&$7$\\\hline $2$&$4$\\\hline $3$&$1$\\\hline $4$&$-2$\\\hline\end{tabular}} \quad b) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $0$&$0$\\\hline $1$&$3$\\\hline $2$&$44$\\\hline $3$&$231$\\\hline $4$&$744$\\\hline\end{tabular}} \quad c) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $0$&$-5$\\\hline $1$&$-1$\\\hline $2$&$7$\\\hline $3$&$19$\\\hline $4$&$35$\\\hline\end{tabular}}
+\rep{40pt}{a) 1\textsuperscript{res} : $-3$ constantes : linéaire \quad b) 2\textsuperscript{es} : 38, 146, 326 : ni l'un ni l'autre \quad c) 2\textsuperscript{es} : 4, 4, 4 : second degré}
+\end{question}
+
+\begin{question}Donne le sens de l'ouverture et l'ordonnée à l'origine, puis vérifie avec une table de valeurs et un graphique.\par
+a) $y=-2x^2+4x-3$ \rep{14pt}{vers le bas ; $(0\,;-3)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-2$ & \rouge{$-19$}\\\hline
+$-1$ & \rouge{$-9$}\\\hline
+$0$ & \rouge{$-3$}\\\hline
+$1$ & \rouge{$-1$}\\\hline
+$2$ & \rouge{$-3$}\\\hline
+$3$ & \rouge{$-9$}\\\hline
+$4$ & \rouge{$-19$}\\\hline
+\end{tabular}}\end{minipage}\hfill\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-4,xmax=6,ymin=-20,ymax=4,xtick distance=1,ytick distance=4,minor x tick num=0,minor y tick num=3,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:6,samples=120]{-2*x^2+4*x-3};\pt{1.0,-1.0}}\end{minipage}\par
+
+b) $y=x^2-6x+2$ \rep{14pt}{vers le haut ; $(0\,;2)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$0$ & \rouge{$2$}\\\hline
+$1$ & \rouge{$-3$}\\\hline
+$2$ & \rouge{$-6$}\\\hline
+$3$ & \rouge{$-7$}\\\hline
+$4$ & \rouge{$-6$}\\\hline
+$5$ & \rouge{$-3$}\\\hline
+$6$ & \rouge{$2$}\\\hline
+\end{tabular}}\end{minipage}\hfill\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-2,xmax=8,ymin=-8,ymax=4,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:8,samples=120]{x^2-6*x+2};\pt{3.0,-7.0}}\end{minipage}\par
+
+\end{question}
+
+\begin{question}Complète le tableau des propriétés de chaque fonction.\par\smallskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $y=2(x-3)^2$\par\proprietes{$(3\,;0)$}{$x=3$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge 0\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}b) $y=-3(x+5)^2-1$\par\proprietes{$(-5\,;-1)$}{$x=-5$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le -1\}$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}c) $y=2x^2+7$\par\proprietes{$(0\,;7)$}{$x=0$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge 7\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}d) $y=-(x-2)^2+4$\par\proprietes{$(2\,;4)$}{$x=2$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le 4\}$}\end{minipage}
+\end{question}
+
+\begin{question}Le graphique de $y=x^2$ subit une compression verticale de facteur $\frac12$, une réflexion par rapport à l'axe des $x$, puis une translation de 3 unités vers le bas et de 1 unité vers la droite. Écris l'équation de la parabole.
+\rep{16pt}{$y=-\frac12(x-1)^2-3$}\end{question}
+
+\begin{question}Écris l'équation de la parabole de sommet $(-5\,;1)$, ouverte vers le haut, avec un étirement vertical de facteur 4.
+\rep{16pt}{$y=4(x+5)^2+1$}\end{question}
+
+\begin{question}Pour chaque fonction, i) décris les transformations par rapport à $y=x^2$ ; ii) complète le tableau des propriétés ; iii) trace le graphique.\par\medskip
+a) $y=\frac14(x-3)^2-7$ \rep{24pt}{compression verticale de facteur $\frac14$ ; translation de 3 unités vers la droite et de 7 unités vers le bas}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(3\,;-7)$}{$x=3$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge -7\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-1$ & \rouge{$-3$}\\\hline
+$1$ & \rouge{$-6$}\\\hline
+$3$ & \rouge{$-7$}\\\hline
+$5$ & \rouge{$-6$}\\\hline
+$7$ & \rouge{$-3$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-3,xmax=9,ymin=-8,ymax=4,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-3:9,samples=120]{0.25*(x-3)^2-7};\pt{3.0,-7.0}}\end{minipage}\par\medskip
+
+b) $y=-2(x+1)^2+9$ \rep{24pt}{réflexion par rapport à l'axe des $x$ ; étirement vertical de facteur 2 ; translation de 1 unité vers la gauche et de 9 unités vers le haut}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(-1\,;9)$}{$x=-1$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le 9\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-3$ & \rouge{$1$}\\\hline
+$-2$ & \rouge{$7$}\\\hline
+$-1$ & \rouge{$9$}\\\hline
+$0$ & \rouge{$7$}\\\hline
+$1$ & \rouge{$1$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-5,xmax=3,ymin=-2,ymax=10,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-5:3,samples=120]{-2*(x+1)^2+9};\pt{-1.0,9.0}}\end{minipage}\par\medskip
+
+\end{question}
+
+\begin{question}Détermine l'équation sous forme canonique de chaque parabole.\par\medskip
+a) \gp{-9}{4}{-12}{4}{-1/3*(x+3)^2+2}{\fill (axis cs:-3,2) circle (2pt) node[above,font=\tiny]{$(-3\,;2)$};\fill (axis cs:3,-10) circle (2pt) node[left,font=\tiny]{$(3\,;-10)$};}\qquad
+b) \gp{-4}{9}{-5}{6}{0.2*(x-2)^2-4}{\fill (axis cs:2,-4) circle (2pt) node[below,font=\tiny]{$(2\,;-4)$};\fill (axis cs:7,1) circle (2pt) node[left,font=\tiny]{$(7\,;1)$};}
+\rep{50pt}{a) $-10=a(3+3)^2+2$ ; $36a=-12$ ; $a=-\frac13$ : \ $y=-\frac13(x+3)^2+2$\par
+b) $1=a(7-2)^2-4$ ; $25a=5$ ; $a=\frac15$ : \ $y=\frac15(x-2)^2-4$}
+\end{question}
+
+\begin{question}La hauteur $h$ (m) d'une balle de baseball frappée, en fonction du temps $t$ (s), est modélisée par $h=-2{,}1(t-2{,}4)^2+13$.\par
+a) Quelle est la hauteur maximale de la balle ? \quad b) Quelle était sa hauteur quand elle a été frappée (au dixième près) ?\par
+c) Après combien de secondes la balle touche-t-elle le sol (au dixième près) ? \quad d) Quelle est sa hauteur 1 s après avoir été frappée ?
+\rep{70pt}{a) 13 m \quad b) $h=-2{,}1(-2{,}4)^2+13\approx0{,}9$ m\par
+c) $0=-2{,}1(t-2{,}4)^2+13$ ; $(t-2{,}4)^2=\frac{13}{2{,}1}$ ; $t=2{,}4+\sqrt{6{,}19}\approx4{,}9$ s \quad d) $-2{,}1(1{,}96)+13\approx8{,}9$ m}
+\end{question}
+
+\begin{question}Un quart-arrière lance le ballon à un receveur situé 40 m plus loin. La trajectoire du ballon est décrite par $h=-0{,}01(d-20)^2+6$, où $h$ est la hauteur (m) et $d$, la distance horizontale (m) depuis le quart-arrière.\par
+a) Quelle est la hauteur maximale du ballon ? \quad b) À quelle distance du quart-arrière est-il à sa hauteur maximale ?\par
+c) Quelle est la hauteur du ballon au lancer ? Au moment où il est attrapé ?\par
+d) Un joueur défensif se trouve 2 m devant le receveur. À quelle distance du quart-arrière est-il ?\par
+e) À quelle hauteur ce joueur aurait-il dû atteindre pour bloquer la passe ?
+\rep{70pt}{a) 6 m \quad b) 20 m \quad c) $d=0$ : $-0{,}01(400)+6=2$ m ; $d=40$ : 2 m\par
+d) 38 m \quad e) $-0{,}01(18)^2+6=2{,}76$ m}
+\end{question}
+
+\begin{question}Récris chaque relation sous la forme $y=a(x-h)^2+k$ en complétant le carré. Donne ensuite le sommet et indique s'il s'agit d'un maximum ou d'un minimum.\par
+\makebox[0.5\linewidth][l]{a) $y=x^2+6x$}\makebox[0.5\linewidth][l]{b) $y=x^2-10x+15$}\par
+\makebox[0.5\linewidth][l]{c) $y=-3x^2-12x+7$}\makebox[0.5\linewidth][l]{d) $y=\frac14x^2-6x-22$}
+\rep{90pt}{a) $(x+3)^2-9$ : minimum $(-3\,;-9)$ \quad b) $(x-5)^2-25+15=(x-5)^2-10$ : minimum $(5\,;-10)$\par
+c) $-3(x^2+4x+4-4)+7=-3(x+2)^2+19$ : maximum $(-2\,;19)$\par
+d) $\frac14(x^2-24x+144-144)-22=\frac14(x-12)^2-58$ : minimum $(12\,;-58)$}
+\end{question}
+
+\begin{question}Pour chaque fonction, i) passe à la forme canonique ; ii) complète le tableau des propriétés ; iii) trace le graphique.\par\medskip
+a) $y=2x^2+4x-1$ \rep{14pt}{$2(x^2+2x+1-1)-1=2(x+1)^2-3$}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(-1\,;-3)$}{$x=-1$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge -3\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-3$ & \rouge{$5$}\\\hline
+$-2$ & \rouge{$-1$}\\\hline
+$-1$ & \rouge{$-3$}\\\hline
+$0$ & \rouge{$-1$}\\\hline
+$1$ & \rouge{$5$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-5,xmax=3,ymin=-4,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-5:3,samples=120]{2*(x+1)^2-3};\pt{-1.0,-3.0}}\end{minipage}\par\medskip
+
+b) $y=-3x^2-24x-40$ \rep{14pt}{$-3(x^2+8x+16-16)-40=-3(x+4)^2+8$}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(-4\,;8)$}{$x=-4$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le 8\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-6$ & \rouge{$-4$}\\\hline
+$-5$ & \rouge{$5$}\\\hline
+$-4$ & \rouge{$8$}\\\hline
+$-3$ & \rouge{$5$}\\\hline
+$-2$ & \rouge{$-4$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-8,xmax=0,ymin=-6,ymax=10,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-8:0,samples=120]{-3*(x+4)^2+8};\pt{-4.0,8.0}}\end{minipage}\par\medskip
+
+\end{question}
+
+\begin{question}La trajectoire d'un lancer au basketball est modélisée par $h=-0{,}09d^2+0{,}9d+2$, où $h$ est la hauteur (m) et $d$, la distance horizontale (m) depuis la joueuse.\par
+a) Quelle est la hauteur maximale du ballon ? \quad b) À quelle distance horizontale l'atteint-il ? \quad c) À quelle hauteur la joueuse lâche-t-elle le ballon ?
+\rep{60pt}{$h=-0{,}09(d^2-10d+25-25)+2=-0{,}09(d-5)^2+4{,}25$\par
+a) 4,25 m \quad b) 5 m \quad c) 2 m}
+\end{question}
+
+\begin{question}Pour chaque fonction, détermine i) les abscisses à l'origine ; ii) l'axe de symétrie ; iii) le sommet ; iv) trace le graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}a) $y=(x+6)(x-2)$\rep{50pt}{$-6$ et 2 ; $x=-2$ ; $(-2\,;-16)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-8,xmax=4,ymin=-18,ymax=10,xtick distance=2,ytick distance=4,minor x tick num=1,minor y tick num=3,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-8:4,samples=120]{(x+6)*(x-2)};\pt{-6.0,0.0}\pt{2.0,0.0}\pt{-2.0,-16.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}b) $y=-\frac12x(x-6)$\rep{50pt}{0 et 6 ; $x=3$ ; $(3\,;4{,}5)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-2,xmax=8,ymin=-6,ymax=6,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:8,samples=120]{-0.5*x*(x-6)};\pt{0.0,0.0}\pt{6.0,0.0}\pt{3.0,4.5}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}c) $y=2(x+7)(x+3)$\rep{50pt}{$-7$ et $-3$ ; $x=-5$ ; $(-5\,;-8)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-9,xmax=-1,ymin=-10,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-9:-1,samples=120]{2*(x+7)*(x+3)};\pt{-7.0,0.0}\pt{-3.0,0.0}\pt{-5.0,-8.0}}\end{minipage}\par\medskip
+\end{question}
+
+\begin{question}Détermine l'équation sous forme factorisée de chaque parabole.\par\medskip
+a) \gp{-3}{7}{-3}{6}{0.25*(x+1)*(x-3)}{\fill (axis cs:5,3) circle (2pt) node[left,font=\tiny]{$(5\,;3)$};\fill (axis cs:-1,0) circle (2pt);\fill (axis cs:3,0) circle (2pt);}\qquad
+b) \gp{-2}{6}{-4}{14}{-3*x*(x-4)}{\fill (axis cs:3,9) circle (2pt) node[right,font=\tiny]{$(3\,;9)$};\fill (axis cs:0,0) circle (2pt);\fill (axis cs:4,0) circle (2pt);}
+\rep{50pt}{a) $r=-1$, $s=3$ ; $3=a(6)(2)$ ; $a=\frac14$ : \ $y=\frac14(x+1)(x-3)$\par
+b) $r=0$, $s=4$ ; $9=a(3)(-1)$ ; $a=-3$ : \ $y=-3x(x-4)$}
+\end{question}
+
+\begin{question}Une parabole a pour abscisses à l'origine $-3$ et 2 et passe par $P(-4\,;2)$. Détermine son équation sous forme factorisée.
+\rep{40pt}{$2=a(-4+3)(-4-2)=6a$ ; $a=\frac13$ : \ $y=\frac13(x+3)(x-2)$}\end{question}
+
+\begin{question}Pour chaque fonction, détermine les abscisses à l'origine et le sommet.\par
+a) $y=x^2+6x+8$ \qquad b) $y=4x^2-12x+5$
+\rep{60pt}{a) $(x+2)(x+4)$ : $-2$ et $-4$ ; $x=-3$ ; $y=9-18+8=-1$ : sommet $(-3\,;-1)$\par
+b) $(2x-5)(2x-1)$ : $2{,}5$ et $0{,}5$ ; $x=1{,}5$ ; $y=9-18+5=-4$ : sommet $(1{,}5\,;-4)$}\end{question}
+
+\begin{reponses}
+\item a) linéaire b) ni l'un ni l'autre c) second degré
+\item a) vers le bas ; $(0\,;-3)$ b) vers le haut ; $(0\,;2)$
+\item a) $(3\,;0)$, $y\ge0$ b) $(-5\,;-1)$, $y\le-1$ c) $(0\,;7)$, $y\ge7$ d) $(2\,;4)$, $y\le4$
+\item $y=-\frac12(x-1)^2-3$
+\item $y=4(x+5)^2+1$
+\item a) $(3\,;-7)$ b) $(-1\,;9)$
+\item a) $y=-\frac13(x+3)^2+2$ b) $y=\frac15(x-2)^2-4$
+\item a) 13 m b) 0,9 m c) 4,9 s d) 8,9 m
+\item a) 6 m b) 20 m c) 2 m ; 2 m d) 38 m e) 2,76 m
+\item a) $(x+3)^2-9$ b) $(x-5)^2-10$ c) $-3(x+2)^2+19$ d) $\frac14(x-12)^2-58$
+\item a) $2(x+1)^2-3$ b) $-3(x+4)^2+8$
+\item a) 4,25 m b) 5 m c) 2 m
+\item a) $(-2\,;-16)$ b) $(3\,;4{,}5)$ c) $(-5\,;-8)$
+\item a) $y=\frac14(x+1)(x-3)$ b) $y=-3x(x-4)$
+\item $y=\frac13(x+3)(x-2)$
+\item a) $-2$, $-4$ ; $(-3\,;-1)$ b) $2{,}5$, $0{,}5$ ; $(1{,}5\,;-4)$
+\end{reponses}
+\end{document}

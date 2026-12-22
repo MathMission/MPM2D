@@ -1,0 +1,72 @@
+\documentclass{mmebernatchez}
+\lecon{4.4}\titrelecon{La forme factorisée d'une fonction du second degré}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Les trois formes]
+Forme générale : $y=ax^2+bx+c$ \qquad Forme canonique : $y=a(x-h)^2+k$ \qquad Forme factorisée : $y=a(x-r)(x-s)$
+\end{aretenir}
+
+\partie{A}{Analyser une fonction sous forme factorisée}
+
+\begin{exemple}[Analyser un graphique]
+\begin{minipage}[t]{0.55\linewidth}
+Voici le graphique de $y=2(x+3)(x-5)$.\par
+a) Quelles sont les abscisses à l'origine ? Quel est leur lien avec l'équation ?
+\rep{36pt}{$-3$ et $5$ : ce sont les valeurs de $x$ qui annulent chaque facteur.}
+b) Quel est le sommet ? Quel lien y a-t-il entre l'abscisse du sommet et les abscisses à l'origine ?
+\rep{36pt}{$(1\,;-32)$ : l'abscisse du sommet est la moyenne des abscisses à l'origine, $\frac{-3+5}2=1$.}
+c) Quelle est l'équation de l'axe de symétrie ? \rep{14pt}{$x=1$}
+d) Quel est le sens de l'ouverture ? \rep{14pt}{vers le haut ($a=2>0$)}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}
+\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=5cm,height=5cm,xmin=-6,xmax=8,ymin=-36,ymax=12,xtick distance=2,ytick distance=8,ticklabel style={font=\tiny}]
+\addplot[bleu,thick,domain=-5:7,samples=80]{2*(x+3)*(x-5)};\end{axis}\end{tikzpicture}
+\end{minipage}
+\end{exemple}
+
+\begin{aretenir}[Propriétés de $y=a(x-r)(x-s)$]
+\begin{itemize}[itemsep=0pt]
+\item Abscisses à l'origine : $r$ et $s$ (les valeurs de $x$ qui annulent chaque facteur).
+\item Si $a>0$, la parabole est ouverte vers le haut ; si $a<0$, vers le bas.
+\item Axe de symétrie : $x=\dfrac{r+s}{2}$ \quad L'abscisse du sommet est la moyenne des abscisses à l'origine.
+\end{itemize}
+\textbf{Propriété du produit nul :} un produit de facteurs est nul si au moins un des facteurs est nul : $ab=0$ si $a=0$ ou $b=0$.
+\end{aretenir}
+
+\begin{exemple}[Abscisses à l'origine, axe, sommet et graphique]
+Pour chaque fonction, détermine i) les abscisses à l'origine à l'aide de la propriété du produit nul ; ii) l'axe de symétrie ; iii) le sommet ; iv) trace le graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}a) $y=2(x+1)(x-3)$\rep{70pt}{i) $x=-1$ et $x=3$ \quad ii) $x=\frac{-1+3}2=1$ \quad iii) $y=2(2)(-2)=-8$ : sommet $(1\,;-8)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-4,xmax=6,ymin=-10,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:6,samples=120]{2*(x+1)*(x-3)};\pt{-1.0,0.0}\pt{3.0,0.0}\pt{1.0,-8.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}b) $y=\frac12(x+6)(x+2)$\rep{70pt}{i) $x=-6$ et $x=-2$ \quad ii) $x=-4$ \quad iii) $y=\frac12(2)(-2)=-2$ : sommet $(-4\,;-2)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-9,xmax=1,ymin=-4,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-9:1,samples=120]{0.5*(x+6)*(x+2)};\pt{-6.0,0.0}\pt{-2.0,0.0}\pt{-4.0,-2.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}c) $y=x^2+2x-8$ \quad \emph{(factorise d'abord)}\rep{70pt}{$y=(x+4)(x-2)$ \quad i) $x=-4$ et $x=2$ \quad ii) $x=-1$ \quad iii) $y=1-2-8=-9$ : sommet $(-1\,;-9)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-6,xmax=4,ymin=-10,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-6:4,samples=120]{x^2+2*x-8};\pt{-4.0,0.0}\pt{2.0,0.0}\pt{-1.0,-9.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.55\linewidth}d) $y=x^2-9$\rep{70pt}{$y=(x-3)(x+3)$ \quad i) $x=3$ et $x=-3$ \quad ii) $x=0$ \quad iii) sommet $(0\,;-9)$}\end{minipage}\hfill\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.2cm,height=4.2cm,xmin=-5,xmax=5,ymin=-10,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-5:5,samples=120]{x^2-9};\pt{-3.0,0.0}\pt{3.0,0.0}\pt{0.0,-9.0}}\end{minipage}\par\medskip
+\end{exemple}
+
+\begin{aretenir}[Trouver l'équation sous forme factorisée à partir d'un graphique]
+\begin{enumerate}[itemsep=0pt]
+\item Trouve les abscisses à l'origine ($r$ et $s$).
+\item Trouve un autre point $(x\,;y)$ du graphique.
+\item Remplace $r$, $s$, $x$ et $y$ dans $y=a(x-r)(x-s)$ et résous pour trouver $a$.
+\item Écris l'équation finale avec $a$, $r$ et $s$ (et non $x$ et $y$).
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Équation à partir d'un graphique]
+Détermine l'équation sous forme factorisée de chaque parabole.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+a)\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=4.2cm,height=4.2cm,xmin=-2,xmax=8,ymin=-6,ymax=5,xtick distance=2,ytick distance=2,minor tick num=1,ticklabel style={font=\tiny}]
+\addplot[bleu,thick,domain=-2:8,samples=80]{-1/3*x*(x-6)};\fill (axis cs:3,3) circle (2pt) node[above,font=\tiny]{$(3\,;3)$};\fill (axis cs:0,0) circle (2pt);\fill (axis cs:6,0) circle (2pt);\end{axis}\end{tikzpicture}
+\rep{60pt}{$r=0$, $s=6$, point $(3\,;3)$ : $3=a(3)(3-6)$ ; $-9a=3$ ; $a=-\frac13$\par $y=-\frac13x(x-6)$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+b)\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=4.2cm,height=4.2cm,xmin=-3,xmax=6,ymin=-14,ymax=8,xtick distance=1,ytick distance=2,ticklabel style={font=\tiny}]
+\addplot[bleu,thick,domain=-3:6,samples=80]{2*(x+1)*(x-4)};\fill (axis cs:3,-8) circle (2pt) node[right,font=\tiny]{$(3\,;-8)$};\fill (axis cs:-1,0) circle (2pt);\fill (axis cs:4,0) circle (2pt);\end{axis}\end{tikzpicture}
+\rep{60pt}{$r=-1$, $s=4$, point $(3\,;-8)$ : $-8=a(4)(-1)$ ; $a=2$\par $y=2(x+1)(x-4)$}
+\end{minipage}
+\end{exemple}
+
+\begin{exemple}[Équation à partir des abscisses à l'origine]
+Détermine l'équation sous forme factorisée de la parabole dont les abscisses à l'origine sont $-3$ et $-5$ et qui passe par le point $(-4\,;1)$.
+\rep{50pt}{$y=a(x+3)(x+5)$ ; \ $1=a(-4+3)(-4+5)=a(-1)(1)$ ; $a=-1$\par $y=-(x+3)(x+5)$}
+\end{exemple}
+
+\end{document}

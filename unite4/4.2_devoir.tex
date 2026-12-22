@@ -1,0 +1,96 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{La forme canonique d'une fonction du second degré}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+\begin{question}Complète le tableau des propriétés de chaque fonction.\par\smallskip
+\noindent\begin{minipage}[t]{0.48\linewidth}a) $y=(x-4)^2$\par\smallskip\proprietes{$(4\,;0)$}{$x=4$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge 0\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}b) $y=-3(x+2)^2-5$\par\smallskip\proprietes{$(-2\,;-5)$}{$x=-2$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le -5\}$}\end{minipage}
+\end{question}
+
+\begin{question}Écris l'équation de la parabole de sommet $(2\,;3)$, ouverte vers le haut, sans étirement vertical.
+\rep{16pt}{$y=(x-2)^2+3$}\end{question}
+
+\begin{question}Écris l'équation de la parabole de sommet $(-3\,;0)$, ouverte vers le bas, avec un étirement vertical de facteur 2.
+\rep{16pt}{$y=-2(x+3)^2$}\end{question}
+
+\begin{question}Écris l'équation de la parabole de sommet $(4\,;-1)$, ouverte vers le haut, avec une compression verticale de facteur $\frac13$.
+\rep{16pt}{$y=\frac13(x-4)^2-1$}\end{question}
+
+\begin{question}Le graphique de $y=x^2$ subit un étirement vertical de facteur 3, puis une translation de 2 unités vers la gauche et de 1 unité vers le bas. Écris l'équation de la parabole, puis trace-la à l'aide d'une table de valeurs.
+\rep{16pt}{$y=3(x+2)^2-1$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-4$ & \rouge{$11$}\\\hline
+$-3$ & \rouge{$2$}\\\hline
+$-2$ & \rouge{$-1$}\\\hline
+$-1$ & \rouge{$2$}\\\hline
+$0$ & \rouge{$11$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.4cm,height=4.4cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-10:10,samples=120]{3*(x+2)^2-1};\pt{-2.0,-1.0}}\end{minipage}
+\end{question}
+
+\begin{question}Pour chaque fonction, i) décris les transformations par rapport à $y=x^2$ ; ii) complète le tableau des propriétés ; iii) trace le graphique à l'aide d'une table de valeurs.\par\medskip
+a) $y=-\frac14(x-3)^2+6$ \rep{28pt}{réflexion par rapport à l'axe des $x$ ; compression verticale de facteur $\frac14$ ; translation de 3 unités vers la droite et de 6 unités vers le haut}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(3\,;6)$}{$x=3$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le 6\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$1$ & \rouge{$5$}\\\hline
+$2$ & \rouge{$5{,}75$}\\\hline
+$3$ & \rouge{$6$}\\\hline
+$4$ & \rouge{$5{,}75$}\\\hline
+$5$ & \rouge{$5$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-2,xmax=8,ymin=-2,ymax=8,xtick distance=1,ytick distance=1,minor x tick num=0,minor y tick num=0,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:8,samples=120]{-0.25*(x-3)^2+6};\pt{3.0,6.0}}\end{minipage}\par\medskip
+
+b) $y=2(x+1)^2-5$ \rep{28pt}{étirement vertical de facteur 2 ; translation de 1 unité vers la gauche et de 5 unités vers le bas}
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(-1\,;-5)$}{$x=-1$}{vers le haut}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\ge -5\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-3$ & \rouge{$3$}\\\hline
+$-2$ & \rouge{$-3$}\\\hline
+$-1$ & \rouge{$-5$}\\\hline
+$0$ & \rouge{$-3$}\\\hline
+$1$ & \rouge{$3$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-5,xmax=3,ymin=-6,ymax=6,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-5:3,samples=120]{2*(x+1)^2-5};\pt{-1.0,-5.0}}\end{minipage}\par\medskip
+
+\end{question}
+
+\begin{question}Le graphique de $y=x^2$ subit une compression verticale de facteur $\frac12$, une réflexion par rapport à l'axe des $x$, puis une translation de 2 unités vers le haut. Écris l'équation de la parabole.
+\rep{16pt}{$y=-\frac12x^2+2$}\end{question}
+
+\begin{question}Décris les transformations qui permettent de passer de $y=x^2$ à $y=-5(x+4)^2+7$.
+\rep{24pt}{réflexion par rapport à l'axe des $x$ ; étirement vertical de facteur 5 ; translation de 4 unités vers la gauche et de 7 unités vers le haut}\end{question}
+
+\begin{question}Écris l'équation de chaque parabole sous forme canonique.\par\medskip
+\newcommand{\gp}[6]{\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=3.3cm,height=3.3cm,xmin=#1,xmax=#2,ymin=#3,ymax=#4,xtick distance=2,ytick distance=2,ticklabel style={font=\tiny}]\addplot[bleu,thick,domain=#1:#2,samples=80]{#5};#6\end{axis}\end{tikzpicture}}
+a)\gp{-1}{7}{-1}{6}{(x-4)^2}{\fill (axis cs:2,4) circle (2pt) node[left,font=\tiny]{$(2\,;4)$};}
+b)\gp{-6}{2}{-8}{2}{-(x+3)^2-1}{\fill (axis cs:-1,-5) circle (2pt) node[right,font=\tiny]{$(-1\,;-5)$};}
+c)\gp{1}{9}{-8}{15}{5*(x-6)^2-7}{\fill (axis cs:4,13) circle (2pt) node[left,font=\tiny]{$(4\,;13)$};\fill (axis cs:6,-7) circle (2pt) node[right,font=\tiny]{$(6\,;-7)$};}
+d)\gp{-10}{2}{-5}{6}{-0.5*(x+6)^2+4}{\fill (axis cs:-6,4) circle (2pt) node[above,font=\tiny]{$(-6\,;4)$};\fill (axis cs:-4,2) circle (2pt) node[right,font=\tiny]{$(-4\,;2)$};}
+\rep{60pt}{a) sommet $(4\,;0)$ ; $4=a(2-4)^2$ ; $a=1$ : $y=(x-4)^2$ \qquad b) sommet $(-3\,;-1)$ ; $-5=a(2)^2-1$ ; $a=-1$ : $y=-(x+3)^2-1$\par
+c) sommet $(6\,;-7)$ ; $13=a(4-6)^2-7$ ; $a=5$ : $y=5(x-6)^2-7$ \qquad d) sommet $(-6\,;4)$ ; $2=a(2)^2+4$ ; $a=-\frac12$ : $y=-\frac12(x+6)^2+4$}
+\end{question}
+
+\begin{question}Une balle de baseball est frappée à 1 m du sol. Elle atteint une hauteur maximale de 33 m à une distance horizontale de 4 m.\par
+a) Détermine une équation sous forme canonique qui modélise la trajectoire de la balle.\par
+b) Quelle est la hauteur de la balle à une distance horizontale de 6 m ? \quad c) À quelle autre distance horizontale la balle est-elle à cette même hauteur ?
+\rep{70pt}{a) Sommet $(4\,;33)$ ; point $(0\,;1)$ : $1=a(16)+33$ ; $a=-2$ : \ $h=-2(d-4)^2+33$\par
+b) $h=-2(2)^2+33=25$ m \quad c) par symétrie par rapport à $d=4$ : à $d=2$ m}
+\end{question}
+
+\begin{question}La trajectoire d'un feu d'artifice est modélisée par $h=-5(t-5)^2+127$, où $h$ est la hauteur (m) et $t$, le temps (s) depuis le lancement.\par
+a) Quelle est la hauteur maximale atteinte ? Combien de secondes après le lancement ? \quad b) À quelle hauteur le feu d'artifice a-t-il été lancé ?
+\rep{40pt}{a) 127 m, après 5 s \quad b) $h=-5(0-5)^2+127=2$ m}
+\end{question}
+
+\begin{reponses}
+\item a) $(4\,;0)$, $x=4$, haut, $y\ge0$ b) $(-2\,;-5)$, $x=-2$, bas, $y\le-5$
+\item $y=(x-2)^2+3$
+\item $y=-2(x+3)^2$
+\item $y=\frac13(x-4)^2-1$
+\item $y=3(x+2)^2-1$
+\item a) réflexion, compression $\frac14$, droite 3, haut 6 b) étirement 2, gauche 1, bas 5
+\item $y=-\frac12x^2+2$
+\item réflexion ; étirement 5 ; gauche 4 ; haut 7
+\item a) $y=(x-4)^2$ b) $y=-(x+3)^2-1$ c) $y=5(x-6)^2-7$ d) $y=-\frac12(x+6)^2+4$
+\item a) $h=-2(d-4)^2+33$ b) 25 m c) 2 m
+\item a) 127 m ; 5 s b) 2 m
+\end{reponses}
+\end{document}

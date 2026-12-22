@@ -1,0 +1,90 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Introduction aux fonctions du second degré}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+\begin{question}Utilise les différences finies pour déterminer si chaque relation est linéaire, du second degré ou ni l'une ni l'autre.\par\smallskip
+a) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $0$&$4$\\\hline $1$&$5$\\\hline $2$&$6$\\\hline $3$&$7$\\\hline $4$&$8$\\\hline\end{tabular}} \quad b) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $0$&$3$\\\hline $1$&$4$\\\hline $2$&$7$\\\hline $3$&$12$\\\hline $4$&$19$\\\hline\end{tabular}} \quad c) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $1$&$0$\\\hline $3$&$1$\\\hline $5$&$8$\\\hline $7$&$27$\\\hline $9$&$64$\\\hline\end{tabular}} \quad d) {\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$&$y$\\\hline $-2$&$6$\\\hline $1$&$0$\\\hline $4$&$12$\\\hline $7$&$42$\\\hline $10$&$90$\\\hline\end{tabular}}
+\rep{50pt}{a) 1\textsuperscript{res} différences : 1, 1, 1, 1 : \textbf{linéaire}\par
+b) 1\textsuperscript{res} : 1, 3, 5, 7 ; 2\textsuperscript{es} : 2, 2, 2 : \textbf{second degré}\par
+c) 1\textsuperscript{res} : 1, 7, 19, 37 ; 2\textsuperscript{es} : 6, 12, 18 : \textbf{ni l'un ni l'autre}\par
+d) les $x$ augmentent de 3 ; 1\textsuperscript{res} : $-6$, 12, 30, 48 ; 2\textsuperscript{es} : 18, 18, 18 : \textbf{second degré}}
+\end{question}
+
+\begin{question}La forme parabolique du pont piétonnier de la rivière Humber, à Toronto, peut être modélisée par $h=-\frac1{144}x^2+\frac56x$, où $x$ est la distance horizontale (m) à partir d'une extrémité et $h$, la hauteur (m) au-dessus de l'eau.\par
+a) Trace le graphique de la relation à l'aide d'une table de valeurs.\par\smallskip
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$0$ & \rouge{$0$}\\\hline
+$20$ & \rouge{$13{,}889$}\\\hline
+$40$ & \rouge{$22{,}222$}\\\hline
+$60$ & \rouge{$25$}\\\hline
+$80$ & \rouge{$22{,}222$}\\\hline
+$100$ & \rouge{$13{,}889$}\\\hline
+$120$ & \rouge{$0$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=5cm,height=5cm,xmin=0,xmax=130,ymin=0,ymax=30,xtick distance=20,ytick distance=5,minor x tick num=0,minor y tick num=4,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=0:120,samples=120]{-x^2/144+5*x/6};}\end{minipage}\par
+b) Quelle est la hauteur du pont à 12 m d'une extrémité ? \quad c) Quelle est la largeur du pont à sa base ?\par
+d) Quelle est la hauteur maximale du pont et à quelle distance horizontale l'atteint-il ? \quad e) Donne l'axe de symétrie du pont.
+\rep{60pt}{b) $h=-\frac{144}{144}+10=9$ m \quad c) $h=0$ à $x=0$ et $x=120$ : 120 m\par
+d) 25 m à une distance horizontale de 60 m \quad e) $x=60$}
+\end{question}
+
+\begin{question}Un oiseau en vol laisse tomber une graine. La hauteur $h$ (m) de la graine au-dessus du sol est modélisée par $h=-5t^2+125$, où $t$ est le temps (s) écoulé depuis que la graine est tombée.\par
+a) De quelle hauteur la graine est-elle tombée ? \quad b) Trace le graphique à l'aide d'une table de valeurs.\par\smallskip
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$0$ & \rouge{$125$}\\\hline
+$1$ & \rouge{$120$}\\\hline
+$2$ & \rouge{$105$}\\\hline
+$3$ & \rouge{$80$}\\\hline
+$4$ & \rouge{$45$}\\\hline
+$5$ & \rouge{$0$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.6cm,height=4.6cm,xmin=0,xmax=6,ymin=0,ymax=140,xtick distance=1,ytick distance=20,minor x tick num=0,minor y tick num=0,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=0:5,samples=120]{-5*x^2+125};}\end{minipage}\par
+c) Combien de temps la graine met-elle pour toucher le sol ?
+\rep{30pt}{a) 125 m \quad c) $-5t^2+125=0$ ; $t^2=25$ ; $t=5$ s}
+\end{question}
+
+\begin{question}Comment peut-on savoir, sans tracer le graphique, si le sommet d'une parabole est un maximum ou un minimum ?
+\rep{40pt}{On regarde le coefficient de $x^2$ ($a$). Si $a>0$, la parabole est ouverte vers le haut et le sommet est un minimum. Si $a<0$, elle est ouverte vers le bas et le sommet est un maximum.}
+\end{question}
+
+\begin{question}Donne le sens de l'ouverture et l'ordonnée à l'origine de chaque fonction, puis vérifie avec une table de valeurs et un graphique.\par
+a) $y=x^2+2x-3$ \rep{16pt}{vers le haut ; ordonnée à l'origine $(0\,;-3)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-4$ & \rouge{$5$}\\\hline
+$-3$ & \rouge{$0$}\\\hline
+$-2$ & \rouge{$-3$}\\\hline
+$-1$ & \rouge{$-4$}\\\hline
+$0$ & \rouge{$-3$}\\\hline
+$1$ & \rouge{$0$}\\\hline
+$2$ & \rouge{$5$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.4cm,height=4.4cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-10:10,samples=120]{x^2+2*x-3};\pt{-1.0,-4.0}}\end{minipage}\par
+b) $y=-x^2-8x-12$ \rep{16pt}{vers le bas ; ordonnée à l'origine $(0\,;-12)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-7$ & \rouge{$-5$}\\\hline
+$-6$ & \rouge{$0$}\\\hline
+$-5$ & \rouge{$3$}\\\hline
+$-4$ & \rouge{$4$}\\\hline
+$-3$ & \rouge{$3$}\\\hline
+$-2$ & \rouge{$0$}\\\hline
+$-1$ & \rouge{$-5$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.6\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.4cm,height=4.4cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-10:10,samples=120]{-x^2-8*x-12};\pt{-4.0,4.0}}\end{minipage}
+\end{question}
+
+\begin{question}La hauteur $y$ (m) au-dessus du sol d'un objet échappé du sommet de l'Empire State Building après $x$ secondes est donnée par $y=-4{,}84x^2+381$.\par
+a) À l'aide d'un outil technologique, esquisse le graphique. \quad b) Quel est le sommet ? Interprète-le dans ce contexte.\par
+c) Trouve les abscisses à l'origine et interprète-les. \quad d) À quelle hauteur l'objet se trouve-t-il après 3 secondes ?
+\rep{80pt}{b) $(0\,;381)$ : l'objet est échappé d'une hauteur de 381 m.\par
+c) $4{,}84x^2=381$ ; $x\approx\pm8{,}872$. On rejette $-8{,}872$ (temps négatif) : l'objet touche le sol après environ 8,87 s.\par
+d) $-4{,}84(9)+381=337{,}44$ m}
+\end{question}
+
+\begin{reponses}
+\item a) linéaire b) second degré c) ni l'un ni l'autre d) second degré
+\item b) 9 m c) 120 m d) 25 m à 60 m e) $x=60$
+\item a) 125 m c) 5 s
+\item par le signe du coefficient de $x^2$
+\item a) vers le haut ; $(0\,;-3)$ b) vers le bas ; $(0\,;-12)$
+\item b) $(0\,;381)$ c) 8,872 s d) 337,44 m
+\end{reponses}
+\end{document}

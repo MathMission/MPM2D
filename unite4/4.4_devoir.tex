@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{4.4}\titrelecon{La forme factorisée d'une fonction du second degré}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+\begin{question}Pour chaque fonction, détermine i) les abscisses à l'origine à l'aide de la propriété du produit nul ; ii) l'axe de symétrie ; iii) le sommet ; iv) trace le graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}a) $y=(x+3)(x-1)$\rep{60pt}{$-3$ et $1$ ; $x=-1$ ; $(-1\,;-4)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-6,xmax=4,ymin=-6,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-6:4,samples=120]{(x+3)*(x-1)};\pt{-3.0,0.0}\pt{1.0,0.0}\pt{-1.0,-4.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}b) $y=2(x+4)(x-2)$\rep{60pt}{$-4$ et $2$ ; $x=-1$ ; $(-1\,;-18)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-6,xmax=4,ymin=-20,ymax=10,xtick distance=1,ytick distance=4,minor x tick num=0,minor y tick num=3,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-6:4,samples=120]{2*(x+4)*(x-2)};\pt{-4.0,0.0}\pt{2.0,0.0}\pt{-1.0,-18.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}c) $y=-\frac12(x+2)(x-6)$\rep{60pt}{$-2$ et $6$ ; $x=2$ ; $(2\,;8)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-4,xmax=8,ymin=-6,ymax=10,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:8,samples=120]{-0.5*(x+2)*(x-6)};\pt{-2.0,0.0}\pt{6.0,0.0}\pt{2.0,8.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}d) $y=3x(x-4)$\rep{60pt}{$0$ et $4$ ; $x=2$ ; $(2\,;-12)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-2,xmax=6,ymin=-14,ymax=10,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:6,samples=120]{3*x*(x-4)};\pt{0.0,0.0}\pt{4.0,0.0}\pt{2.0,-12.0}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}e) $y=2x^2+x-10$\rep{60pt}{$y=(2x+5)(x-2)$ : $-2{,}5$ et $2$ ; $x=-0{,}25$ ; $(-0{,}25\,;-10{,}125)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-4,xmax=4,ymin=-12,ymax=6,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:4,samples=120]{2*x^2+x-10};\pt{-2.5,0.0}\pt{2.0,0.0}\pt{-0.25,-10.125}}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.5\linewidth}f) $y=\frac14(4x-3)(x-6)$\rep{60pt}{$0{,}75$ et $6$ ; $x=3{,}375$ ; $(3{,}375\,;-6{,}891)$}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=3.8cm,height=3.8cm,xmin=-1,xmax=8,ymin=-8,ymax=8,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-1:8,samples=120]{0.25*(4*x-3)*(x-6)};\pt{0.75,0.0}\pt{6.0,0.0}\pt{3.375,-6.891}}\end{minipage}\par\medskip
+\end{question}
+
+\begin{question}Détermine une équation sous forme factorisée de chaque parabole.\par\medskip
+\newcommand{\gp}[6]{\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=3.3cm,height=3.3cm,xmin=#1,xmax=#2,ymin=#3,ymax=#4,ticklabel style={font=\tiny}]\addplot[bleu,thick,domain=#1:#2,samples=80]{#5};#6\end{axis}\end{tikzpicture}}
+a)\gp{-1}{15}{-22}{7}{-0.5*(x-4)*(x-10)}{\fill (axis cs:0,-20) circle (2pt) node[right,font=\tiny]{$(0\,;-20)$};}
+b)\gp{-11}{4}{-52}{12}{2*(x+8)*(x-2)}{\fill (axis cs:0,-32) circle (2pt) node[right,font=\tiny]{$(0\,;-32)$};}
+c)\gp{-10}{3}{-4}{14}{-2/3*(x+8)*(x-0.5)}{\fill (axis cs:-7,5) circle (2pt) node[left,font=\tiny]{$(-7\,;5)$};\fill (axis cs:-8,0) circle (2pt);\fill (axis cs:0.5,0) circle (2pt);}
+\rep{70pt}{a) $r=4$, $s=10$ ; $-20=a(-4)(-10)$ ; $a=-\frac12$ : $y=-\frac12(x-4)(x-10)$\par
+b) $r=-8$, $s=2$ ; $-32=a(8)(-2)$ ; $a=2$ : $y=2(x+8)(x-2)$\par
+c) $r=-8$, $s=\frac12$ ; $5=a(1)(-7{,}5)$ ; $a=-\frac23$ : $y=-\frac23(x+8)\left(x-\frac12\right)=-\frac13(2x-1)(x+8)$}
+\end{question}
+
+\begin{question}Une parabole a pour abscisses à l'origine $-2$ et $-8$, et pour sommet $(-5\,;-18)$. Détermine son équation sous la forme $y=a(x-r)(x-s)$.
+\rep{40pt}{$-18=a(-5+2)(-5+8)=-9a$ ; $a=2$ : \ $y=2(x+2)(x+8)$}\end{question}
+
+\begin{question}Une parabole a pour abscisses à l'origine 3 et 7, et pour sommet $(5\,;2)$. Détermine son équation sous forme factorisée.
+\rep{40pt}{$2=a(5-3)(5-7)=-4a$ ; $a=-\frac12$ : \ $y=-\frac12(x-3)(x-7)$}\end{question}
+
+\begin{question}Détermine les abscisses à l'origine de chaque fonction.\par
+a) $y=x^2+5x-24$ \qquad b) $y=x^2-11x+10$
+\rep{30pt}{a) $(x+8)(x-3)$ : $(-8\,;0)$ et $(3\,;0)$ \quad b) $(x-10)(x-1)$ : $(10\,;0)$ et $(1\,;0)$}\end{question}
+
+\begin{reponses}
+\item a) $-3$, 1 ; $x=-1$ ; $(-1\,;-4)$ b) $-4$, 2 ; $x=-1$ ; $(-1\,;-18)$ c) $-2$, 6 ; $x=2$ ; $(2\,;8)$ d) 0, 4 ; $x=2$ ; $(2\,;-12)$ e) $-2{,}5$, 2 ; $x=-0{,}25$ ; $(-0{,}25\,;-10{,}125)$ f) $0{,}75$, 6 ; $x=3{,}375$ ; $(3{,}375\,;-6{,}891)$
+\item a) $y=-\frac12(x-4)(x-10)$ b) $y=2(x+8)(x-2)$ c) $y=-\frac13(2x-1)(x+8)$
+\item $y=2(x+2)(x+8)$
+\item $y=-\frac12(x-3)(x-7)$
+\item a) $-8$ et 3 b) 10 et 1
+\end{reponses}
+\end{document}

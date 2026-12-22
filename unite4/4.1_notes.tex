@@ -1,0 +1,104 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Introduction aux fonctions du second degré}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{Les propriétés des fonctions du second degré}
+
+\noindent\begin{minipage}[t]{0.42\linewidth}
+La forme la plus simple d'une relation \blanc{1.8cm}{linéaire} est $y=x$.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.15}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$ & $y$ & 1\textsuperscript{res} différences\\\hline
+$-3$ & \rouge{$-3$} & \rouge{$1$}\\\hline
+$-2$ & \rouge{$-2$} & \rouge{$1$}\\\hline
+$-1$ & \rouge{$-1$} & \rouge{$1$}\\\hline
+$0$ & \rouge{$0$} & \rouge{$1$}\\\hline
+$1$ & \rouge{$1$} & \rouge{$1$}\\\hline
+$2$ & \rouge{$2$} & \rouge{$1$}\\\hline
+$3$ & \rouge{$3$} & \\\hline
+\end{tabular}}\par\smallskip
+La colonne des premières différences est \blanc{1.8cm}{constante} pour une relation linéaire.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.54\linewidth}
+La forme la plus simple d'une relation \blanc{3.2cm}{du second degré} est $y=x^2$.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.15}\begin{tabular}{|c|c|c|c|}\hline\rowcolor{papier}$x$ & $y$ & 1\textsuperscript{res} différences & 2\textsuperscript{es} différences\\\hline
+$-3$ & \rouge{$9$} & \rouge{$-5$} & \rouge{$2$}\\\hline
+$-2$ & \rouge{$4$} & \rouge{$-3$} & \rouge{$2$}\\\hline
+$-1$ & \rouge{$1$} & \rouge{$-1$} & \rouge{$2$}\\\hline
+$0$ & \rouge{$0$} & \rouge{$1$} & \rouge{$2$}\\\hline
+$1$ & \rouge{$1$} & \rouge{$3$} & \rouge{$2$}\\\hline
+$2$ & \rouge{$4$} & \rouge{$5$} & \\\hline
+$3$ & \rouge{$9$} &  & \\\hline
+\end{tabular}}\par\smallskip
+La colonne des deuxièmes différences est \blanc{1.8cm}{constante} pour une relation du second degré.
+\end{minipage}
+
+\begin{aretenir}[Propriétés]
+\begin{minipage}[t]{0.66\linewidth}
+\begin{itemize}[itemsep=1pt]
+\item Le graphique d'une fonction du second degré s'appelle une \blanc{2cm}{parabole}.
+\item Une parabole a un point maximum ou minimum appelé \blanc{1.8cm}{sommet}.
+\item Si la parabole est ouverte vers le haut, le sommet est un point \blanc{1.8cm}{minimum}.
+\item Si la parabole est ouverte vers le bas, le sommet est un point \blanc{1.8cm}{maximum}.
+\item Une parabole est symétrique.
+\item La droite verticale qui passe par le sommet est l'\blanc{3cm}{axe de symétrie}.
+\end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.55]
+\draw[bleu,thick,domain=-1.8:1.8,samples=40] plot (\x,{\x*\x});\draw[dashed] (0,-0.3)--(0,3.4);\fill (0,0) circle (2.5pt) node[below right]{\scriptsize sommet};
+\node[font=\scriptsize,right] at (0.05,3.2){axe de symétrie};
+\end{tikzpicture}
+\end{minipage}
+\end{aretenir}
+
+\partie{B}{La forme générale}
+
+\begin{aretenir}
+La forme générale (ou forme standard) d'une fonction du second degré est \quad $\rouge{y=ax^2+bx+c}$, où $a\neq0$.
+\end{aretenir}
+
+\begin{exemple}[Tracer à l'aide d'une table de valeurs]
+Pour la fonction $y=x^2+2x+1$, trace le graphique en complétant la table de valeurs, puis donne le sommet et l'axe de symétrie.\par\medskip
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-4$ & \rouge{$9$}\\\hline
+$-3$ & \rouge{$4$}\\\hline
+$-2$ & \rouge{$1$}\\\hline
+$-1$ & \rouge{$0$}\\\hline
+$0$ & \rouge{$1$}\\\hline
+$1$ & \rouge{$4$}\\\hline
+$2$ & \rouge{$9$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-10:10,samples=120]{x^2+2*x+1};\pt{-1.0,0.0}}\end{minipage}\hfill
+\begin{minipage}[t]{0.34\linewidth}\vspace{0pt}\rep{60pt}{Sommet : $(-1\,;0)$\par Axe de symétrie : $x=-1$}\end{minipage}
+\end{exemple}
+
+\begin{aretenir}[Ce que révèle la forme générale $y=ax^2+bx+c$]
+\begin{itemize}[itemsep=0pt]
+\item Si $a>0$, la parabole est ouverte vers le \blanc{1.4cm}{haut}.
+\item Si $a<0$, la parabole est ouverte vers le \blanc{1.4cm}{bas}.
+\item L'\blanc{4.2cm}{ordonnée à l'origine} est au point $(0\,;c)$.
+\end{itemize}
+\end{aretenir}
+
+\begin{exemple}[Ouverture et ordonnée à l'origine]
+Donne le sens de l'ouverture et l'ordonnée à l'origine de chaque fonction, puis vérifie à l'aide d'une table de valeurs et d'un graphique.\par\medskip
+a) $y=-3x^2+2$ \rep{18pt}{$a=-3<0$ : ouverte vers le bas ; ordonnée à l'origine $(0\,;2)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-2$ & \rouge{$-10$}\\\hline
+$-1$ & \rouge{$-1$}\\\hline
+$0$ & \rouge{$2$}\\\hline
+$1$ & \rouge{$-1$}\\\hline
+$2$ & \rouge{$-10$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-4,xmax=4,ymin=-12,ymax=4,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:4,samples=120]{-3*x^2+2};}\end{minipage}\hfill\begin{minipage}[t]{0.3\linewidth}\end{minipage}\par\medskip
+b) $y=2x^2-8x+3$ \rep{18pt}{$a=2>0$ : ouverte vers le haut ; ordonnée à l'origine $(0\,;3)$}
+\noindent\begin{minipage}[t]{0.2\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$0$ & \rouge{$3$}\\\hline
+$1$ & \rouge{$-3$}\\\hline
+$2$ & \rouge{$-5$}\\\hline
+$3$ & \rouge{$-3$}\\\hline
+$4$ & \rouge{$3$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-2,xmax=6,ymin=-6,ymax=6,xtick distance=1,ytick distance=2,minor x tick num=0,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-2:6,samples=120]{2*x^2-8*x+3};}\end{minipage}\hfill\begin{minipage}[t]{0.3\linewidth}\end{minipage}
+\end{exemple}
+
+\end{document}

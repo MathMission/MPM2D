@@ -186,4 +186,8 @@
 % droite tracée dans une grille (enseignante seulement)
 \newcommand{\droite}[2][reponse]{\addplot[#1,line width=1.2pt,domain=-10:10,samples=2]{#2};}
 \newcommand{\pt}[2][reponse]{\fill[#1] (axis cs:#2) circle (2.6pt);}
+% tableau des propriétés d'une parabole (réponses en rouge)
+\newcommand{\proprietes}[5]{{\small\renewcommand{\arraystretch}{1.3}\begin{tabular}{|>{\columncolor{papier}\raggedright\arraybackslash}p{2.5cm}|p{3.3cm}|}\hline
+Sommet & \rouge{#1}\\\hline Axe de symétrie & \rouge{#2}\\\hline Ouverture & \rouge{#3}\\\hline
+Domaine\newline(valeurs de $x$) & \rouge{#4}\\\hline Image\newline(valeurs de $y$) & \rouge{#5}\\\hline\end{tabular}}}
 \endinput
