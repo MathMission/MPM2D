@@ -1,0 +1,96 @@
+\documentclass{mmebernatchez}
+\lecon{1.R}\titrelecon{Révision — Les systèmes d'équations linéaires}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\sy}[3]{\makebox[0.33\linewidth][l]{#1) $\begin{aligned}[t]&\ell_1 : #2\\&\ell_2 : #3\end{aligned}$}}
+\begin{document}
+
+\begin{question}Résous chaque système par représentation graphique.\end{question}
+\noindent\begin{minipage}[t]{0.33\linewidth}
+a) $\ell_1 : y=4x-5$\par\hspace{1.1em}$\ell_2 : y=\frac23x+5$
+\grilledix[width=4.4cm,height=4.4cm]{\droite[bleu]{4*x-5}\droite{2/3*x+5}\pt[black]{3,7}}
+\rep{12pt}{$(3\,;7)$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}
+b) $\ell_1 : 3x+y=1$\par\hspace{1.1em}$\ell_2 : x+4y=4$
+\grilledix[width=4.4cm,height=4.4cm]{\droite[bleu]{-3*x+1}\droite{-0.25*x+1}\pt[black]{0,1}}
+\rep{12pt}{$(0\,;1)$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}
+c) $\ell_1 : y=-2x+5$\par\hspace{1.1em}$\ell_2 : y=\frac12x-5$
+\grilledix[width=4.4cm,height=4.4cm]{\droite[bleu]{-2*x+5}\droite{0.5*x-5}\pt[black]{4,-3}}
+\rep{12pt}{$(4\,;-3)$}
+\end{minipage}
+
+\begin{question}Quels sont les nombres de solutions possibles d'un système linéaire ? Explique chaque cas.
+\rep{60pt}{\textbf{Une solution :} les droites ont des pentes différentes (sécantes).\par
+\textbf{Aucune solution :} les droites sont parallèles et distinctes (même pente, ordonnées à l'origine différentes).\par
+\textbf{Une infinité de solutions :} les droites sont parallèles et confondues (même pente, même ordonnée à l'origine).}
+\end{question}
+
+\begin{question}Résous chaque système par substitution.\par\medskip
+\sy{a}{y=2x+4}{x-4y=-9}\sy{b}{2x=7-y}{3x-2y=21}\sy{c}{3m+9n=1}{m+3n=2}\par\medskip
+\sy{d}{2x-3y=6}{2x-y=7}\sy{e}{3x-8=-2y}{2x+3y=7}\sy{f}{2x=6-y}{3x-2y=2}
+\rep{210pt}{a) $x-4(2x+4)=-9$ ; $-7x=7$ ; $x=-1$, $y=2$\par
+b) $y=7-2x$ ; $3x-2(7-2x)=21$ ; $7x=35$ ; $x=5$, $y=-3$\par
+c) $m=2-3n$ ; $3(2-3n)+9n=1$ ; $6=1$ (faux) : aucune solution\par
+d) $y=2x-7$ ; $2x-3(2x-7)=6$ ; $-4x=-15$ ; $x=\frac{15}4$, $y=\frac12$\par
+e) $y=\frac{8-3x}{2}$ ; $2x+\frac{3(8-3x)}{2}=7$ ; $4x+24-9x=14$ ; $x=2$, $y=1$\par
+f) $y=6-2x$ ; $3x-2(6-2x)=2$ ; $7x=14$ ; $x=2$, $y=2$}
+\end{question}
+
+\begin{question}Résous chaque système par élimination.\par\medskip
+\sy{a}{x-y=14}{2x+5y=-7}\sy{b}{9x-3y=15}{3x-y=5}\sy{c}{3x+4y=17}{7x-2y=17}\par\medskip
+\sy{d}{2x+5y=18}{3x+5y-17=0}\sy{e}{3x=34-2y}{5x-3y=-13}\sy{f}{5x+2y=5}{2x+3y=13}
+\rep{200pt}{a) $5\ell_1+\ell_2$ : $7x=63$ ; $x=9$, $y=-5$\par
+b) $3\ell_2$ : $9x-3y=15$, identique à $\ell_1$ : une infinité de solutions\par
+c) $\ell_1+2\ell_2$ : $17x=51$ ; $x=3$, $y=2$\par
+d) $\ell_2$ : $3x+5y=17$ ; $\ell_2-\ell_1$ : $x=-1$ ; $y=4$\par
+e) $3x+2y=34$ ; $3\ell_1+2\ell_2$ : $19x=76$ ; $x=4$, $y=11$\par
+f) $3\ell_1-2\ell_2$ : $11x=-11$ ; $x=-1$, $y=5$}
+\end{question}
+
+\begin{question}Petr a placé 5000 \$ dans deux régimes. L'un rapporte 5 \% d'intérêts simples par année, l'autre 8 \%. À la fin de l'année, il reçoit 340 \$ d'intérêts au total. Combien a-t-il placé dans chaque régime ?
+\rep{70pt}{Soit $x$ : le montant à 5 \% ; $y$ : le montant à 8 \%.\par
+$x+y=5000$ \quad et \quad $0{,}05x+0{,}08y=340$\par
+$0{,}05\times$ la 1\textsuperscript{re} : $0{,}05x+0{,}05y=250$ ; on soustrait : $0{,}03y=90$ ; $y=3000$ ; $x=2000$.\par
+2000 \$ à 5 \% et 3000 \$ à 8 \%.}
+\end{question}
+
+\begin{question}Un concours de physique compte 30 questions à choix multiples. Une bonne réponse donne 4 points ; une mauvaise réponse enlève 1 point. Rolly a répondu à toutes les questions et a obtenu 55 points. À combien de questions a-t-il bien répondu ?
+\rep{60pt}{Soit $b$ : le nombre de bonnes réponses ; $m$ : le nombre de mauvaises réponses.\par
+$b+m=30$ \quad et \quad $4b-m=55$\par
+On additionne : $5b=85$ ; $b=17$. Rolly a bien répondu à 17 questions.}
+\end{question}
+
+\begin{question}Un engrais à pelouse contient 24 \% d'azote, et un autre 12 \%. Combien de chaque engrais faut-il mélanger pour obtenir 100 kg d'engrais à 21 \% d'azote ?
+\rep{60pt}{Soit $x$ : la masse d'engrais à 24 \% (kg) ; $y$ : la masse d'engrais à 12 \% (kg).\par
+$x+y=100$ \quad et \quad $0{,}24x+0{,}12y=21$\par
+$0{,}12\times$ la 1\textsuperscript{re} : $0{,}12x+0{,}12y=12$ ; on soustrait : $0{,}12x=9$ ; $x=75$ ; $y=25$.\par
+75 kg d'engrais à 24 \% et 25 kg d'engrais à 12 \%.}
+\end{question}
+
+\begin{question}Un petit avion a mis 3 heures pour parcourir les 960 km d'Ottawa à Halifax avec le vent dans le dos. Au retour, face au vent, il a mis 4 heures. Trouve la vitesse du vent et la vitesse de l'avion par vent nul.
+\rep{60pt}{Soit $a$ : la vitesse de l'avion par vent nul (km/h) ; $v$ : la vitesse du vent (km/h).\par
+$3(a+v)=960$, donc $a+v=320$ \quad et \quad $4(a-v)=960$, donc $a-v=240$\par
+$2a=560$ ; $a=280$ ; $v=40$. Avion : 280 km/h ; vent : 40 km/h.}
+\end{question}
+
+\begin{question}Le club de plein air a organisé un lave-auto. Il demandait 5 \$ par voiture et 7 \$ par fourgonnette. Il a lavé 45 véhicules et recueilli 243 \$. Combien de véhicules de chaque type a-t-il lavés ?
+\rep{60pt}{Soit $v$ : le nombre de voitures ; $f$ : le nombre de fourgonnettes.\par
+$v+f=45$ \quad et \quad $5v+7f=243$\par
+$5\times$ la 1\textsuperscript{re} : $5v+5f=225$ ; on soustrait : $2f=18$ ; $f=9$ ; $v=36$.\par
+36 voitures et 9 fourgonnettes.}
+\end{question}
+
+\begin{reponses}
+\item a) $(3\,;7)$ \ b) $(0\,;1)$ \ c) $(4\,;-3)$
+\item aucune solution si les droites sont parallèles et distinctes ; une solution si elles ne sont pas parallèles ; une infinité si elles sont parallèles et confondues
+\item a) $x=-1$, $y=2$ \ b) $x=5$, $y=-3$ \ c) aucune solution \ d) $x=\frac{15}4$, $y=\frac12$ \ e) $x=2$, $y=1$ \ f) $x=2$, $y=2$
+\item a) $(9\,;-5)$ \ b) une infinité \ c) $(3\,;2)$ \ d) $(-1\,;4)$ \ e) $(4\,;11)$ \ f) $(-1\,;5)$
+\item 2000 \$ à 5 \% et 3000 \$ à 8 \%
+\item 17
+\item 75 kg à 24 \% et 25 kg à 12 \%
+\item vent : 40 km/h ; avion : 280 km/h
+\item 36 voitures et 9 fourgonnettes
+\end{reponses}
+
+\end{document}

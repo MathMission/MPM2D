@@ -1,0 +1,108 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{La résolution graphique d'un système d'équations linéaires}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Vocabulaire]
+\textbf{Système d'équations linéaires :} \blanclong{deux équations linéaires ou plus considérées en même temps.}\par
+\textbf{Point d'intersection :} \blanclong{le point où deux droites ou plus se croisent.}\par
+\textbf{Résoudre} un système, c'est trouver les valeurs des variables qui vérifient \textbf{toutes} les équations du système. Graphiquement, on cherche le couple $(x\,;y)$ où les droites se coupent.
+\end{aretenir}
+
+\noindent\begin{minipage}[t]{0.47\linewidth}
+\textbf{Trois méthodes de résolution}
+\begin{enumerate}[itemsep=0pt]
+\item la représentation graphique
+\item la substitution
+\item l'élimination
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\linewidth}
+\textbf{Pour tracer les droites, on peut utiliser :}
+\begin{enumerate}[itemsep=0pt]
+\item la pente et l'ordonnée à l'origine (forme $y=mx+b$) ;
+\item l'abscisse et l'ordonnée à l'origine ;
+\item une table de valeurs.
+\end{enumerate}
+\end{minipage}
+
+\partie{A}{Le nombre de solutions}
+
+\newcommand{\mini}[1]{\begin{tikzpicture}[scale=0.42]\draw[-{Stealth[length=3pt]}] (-1.6,0)--(1.8,0);\draw[-{Stealth[length=3pt]}] (0,-1.4)--(0,1.6);#1\end{tikzpicture}}
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|c|c|c|}\hline
+\rowcolor{papier}\textbf{Graphique} & \textbf{Pentes} & \textbf{Ordonnées à l'origine} & \textbf{Nombre de solutions}\\\hline
+\begin{tabular}{@{}c@{}}Droites sécantes\\[2pt]\mini{\draw[bleu,thick](-1.3,-1.1)--(1.5,1.2);\draw[reponse,thick](-1.2,1.3)--(1.4,-1);}\end{tabular}
+ & \rouge{différentes} & \begin{tabular}{@{}c@{}}\rouge{habituellement différentes}\end{tabular} & \rouge{1}\\\hline
+\begin{tabular}{@{}c@{}}Parallèles distinctes\\[2pt]\mini{\draw[bleu,thick](-1.4,-1.2)--(1.2,1.2);\draw[reponse,thick](-0.8,-1.3)--(1.6,0.9);}\end{tabular}
+ & \rouge{égales} & \rouge{différentes} & \rouge{0}\\\hline
+\begin{tabular}{@{}c@{}}Parallèles confondues\\[2pt]\mini{\draw[bleu,line width=2.2pt](-1.4,-1.1)--(1.4,1.2);\draw[reponse,thick](-1.4,-1.1)--(1.4,1.2);}\end{tabular}
+ & \rouge{égales} & \rouge{égales} & \rouge{une infinité}\\\hline
+\end{tabular}\end{center}
+
+\begin{aretenir}[Étapes de la résolution graphique]
+\begin{enumerate}[itemsep=0pt]
+\item Récris les équations sous la forme $y=mx+b$.
+\item Trace les droites et trouve le point d'intersection.
+\item Vérifie que le point d'intersection satisfait les deux équations.
+\item Communique clairement ta solution.
+\end{enumerate}
+\end{aretenir}
+
+\partie{B}{Résoudre graphiquement}
+
+\begin{exemple}[Résoudre graphiquement]
+Trouve le point d'intersection des droites de chaque système.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}
+a) $\ell_1 : y=x+4$\par\hspace{1.2em}$\ell_2 : y=-x+2$
+\rep{110pt}{$\ell_1$ : $m=1$, $b=4$\par $\ell_2$ : $m=-1$, $b=2$\par
+Vérification avec $(-1\,;3)$ :\par $\ell_1$ : $-1+4=3$ \checkmark \quad $\ell_2$ : $1+2=3$ \checkmark\par
+Le point d'intersection est $(-1\,;3)$ : \ $x=-1$, $y=3$.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\grilledix{\droite[bleu]{x+4}\droite{-x+2}\pt[black]{-1,3}}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}
+b) $\ell_1 : 2x+y=5$\par\hspace{1.2em}$\ell_2 : x-2y=10$
+\rep{110pt}{$\ell_1$ : $y=-2x+5$\par $\ell_2$ : $y=\frac12x-5$\par
+Vérification avec $(4\,;-3)$ :\par $\ell_1$ : $2(4)+(-3)=5$ \checkmark\par $\ell_2$ : $4-2(-3)=10$ \checkmark\par
+La solution est $x=4$, $y=-3$.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\grilledix{\droite[bleu]{-2*x+5}\droite{0.5*x-5}\pt[black]{4,-3}}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}
+c) $\ell_1 : 2x+5y=-20$\par\hspace{1.2em}$\ell_2 : 5x-3y=-15$
+\rep{120pt}{$\ell_1$ : $y=-\frac25x-4$\par $\ell_2$ : $y=\frac53x+5$\par
+Point d'intersection : environ $(-4{,}3\,;-2{,}2)$.\par
+\emph{Remarque :} la lecture graphique donne une estimation. Elle ne vérifie pas exactement les équations, mais elle en est proche. (Valeur exacte : $\left(-\frac{135}{31}\,;-\frac{70}{31}\right)$.)}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\grilledix{\droite[bleu]{-0.4*x-4}\droite{5/3*x+5}\pt[black]{-4.355,-2.258}}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}
+d) $\ell_1 : y=2x+3$\par\hspace{1.2em}$\ell_2 : y=2x-4$
+\rep{100pt}{Même pente ($m=2$), ordonnées à l'origine différentes ($3$ et $-4$).\par
+Les droites sont parallèles et distinctes : le système n'a \textbf{aucune solution}.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\grilledix{\droite[bleu]{2*x+3}\droite{2*x-4}}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}
+e) $\ell_1 : x+y=3$\par\hspace{1.2em}$\ell_2 : 2x+2y=6$
+\rep{100pt}{$\ell_1$ : $y=-x+3$ \quad $\ell_2$ : $y=-x+3$\par
+Même pente et même ordonnée à l'origine : les droites sont parallèles et confondues. Le système a \textbf{une infinité de solutions}.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\grilledix{\addplot[bleu,line width=3pt,domain=-10:10,samples=2]{-x+3};\droite{-x+3}}
+\end{minipage}
+\end{exemple}
+
+\end{document}

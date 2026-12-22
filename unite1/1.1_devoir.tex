@@ -1,0 +1,48 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{La résolution graphique d'un système d'équations linéaires}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\sys}[3]{\noindent\begin{minipage}[t]{0.49\linewidth}#1) $\ell_1 : #2$\par\hspace{1.1em}$\ell_2 : #3$}
+\begin{document}
+
+\begin{question}Résous chaque système par représentation graphique.\end{question}
+
+\sys{a}{y=2x+1}{y=x-2}
+\grilledix{\droite[bleu]{2*x+1}\droite{x-2}\pt[black]{-3,-5}}
+\rep{14pt}{$(-3\,;-5)$}
+\end{minipage}\hfill
+\sys{b}{x+2y=2}{x+y=3}
+\grilledix{\droite[bleu]{-0.5*x+1}\droite{-x+3}\pt[black]{4,-1}}
+\rep{14pt}{$(4\,;-1)$}
+\end{minipage}
+
+\sys{c}{y=2x-3}{2x-y=5}
+\grilledix{\droite[bleu]{2*x-3}\droite{2*x-5}}
+\rep{14pt}{Aucune solution : parallèles et distinctes.}
+\end{minipage}\hfill
+\sys{d}{3x=y+4}{6x-2y-8=0}
+\grilledix{\addplot[bleu,line width=3pt,domain=-10:10,samples=2]{3*x-4};\droite{3*x-4}}
+\rep{14pt}{Une infinité : parallèles et confondues.}
+\end{minipage}
+
+\sys{e}{3x+2y=3}{2x+10y=-5}
+\grilledix{\droite[bleu]{-1.5*x+1.5}\droite{-0.2*x-0.5}\pt[black]{1.538,-0.808}}
+\rep{14pt}{environ $(1{,}5\,;-0{,}8)$ (estimation)}
+\end{minipage}\hfill
+\sys{f}{2x+6y-12=0}{6x-3y-15=0}
+\grilledix{\droite[bleu]{-x/3+2}\droite{2*x-5}\pt[black]{3,1}}
+\rep{14pt}{$(3\,;1)$}
+\end{minipage}
+
+\begin{question}Sans tracer les droites, détermine si chaque système a une solution, aucune solution ou une infinité de solutions. Explique.\par
+\makebox[0.33\linewidth][l]{a) $\ell_1 : 2x+y=5$}\makebox[0.33\linewidth][l]{b) $\ell_1 : 3x-y=0$}\makebox[0.33\linewidth][l]{c) $\ell_1 : x+y=2$}\par
+\makebox[0.33\linewidth][l]{\hspace{1.1em}$\ell_2 : 2x+10y=-5$}\makebox[0.33\linewidth][l]{\hspace{1.1em}$\ell_2 : 6x-2y=3$}\makebox[0.33\linewidth][l]{\hspace{1.1em}$\ell_2 : 3x=6-3y$}
+\rep{90pt}{a) $y=-2x+5$ et $y=-\frac15x-\frac12$ : pentes différentes, donc \textbf{une solution}.\par
+b) $y=3x$ et $y=3x-\frac32$ : même pente, ordonnées à l'origine différentes, donc \textbf{aucune solution}.\par
+c) $y=-x+2$ et $y=-x+2$ : même droite, donc \textbf{une infinité de solutions}.}
+\end{question}
+
+\begin{reponses}
+\item a) $(-3\,;-5)$ \ b) $(4\,;-1)$ \ c) aucune solution (parallèles et distinctes) \ d) une infinité (parallèles et confondues) \ e) environ $(1{,}5\,;-0{,}8)$ \ f) $(3\,;1)$
+\item a) une solution \ b) aucune solution \ c) une infinité de solutions
+\end{reponses}
+
+\end{document}

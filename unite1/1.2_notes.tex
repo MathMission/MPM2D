@@ -1,0 +1,69 @@
+\documentclass{mmebernatchez}
+\lecon{1.2}\titrelecon{La résolution par substitution}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+\blanc{2.2cm}{Résoudre} un système d'équations linéaires, c'est trouver les valeurs des variables qui vérifient \textbf{toutes} les équations du système. Graphiquement, c'est trouver le couple $(x\,;y)$ où les droites se coupent.\par
+Trois méthodes : la représentation graphique, la \textbf{substitution} et l'élimination.
+\end{aretenir}
+
+\partie{A}{Le nombre de solutions}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\small
+\begin{tabular}{|l|c|c|c|p{4.4cm}|}\hline
+\rowcolor{papier}\textbf{Droites} & \textbf{Pentes} & \textbf{Ordonnées à l'origine} & \textbf{Solutions} & \textbf{Ce qui se passe algébriquement}\\\hline
+Sécantes & \rouge{différentes} & \rouge{habituellement différentes} & \rouge{1} & \rouge{on obtient une valeur unique pour chaque variable}\\\hline
+Parallèles distinctes & \rouge{égales} & \rouge{différentes} & \rouge{0} & \rouge{on obtient un énoncé faux (ex. : $12=7$)}\\\hline
+Parallèles confondues & \rouge{égales} & \rouge{égales} & \rouge{une infinité} & \rouge{on obtient un énoncé toujours vrai (ex. : $6=6$)}\\\hline
+\end{tabular}\end{center}
+
+\begin{aretenir}[Étapes de la résolution par substitution]
+\begin{enumerate}[itemsep=0pt]
+\item Isole une variable ($x$ ou $y$) dans l'une des équations.
+\item Remplace cette variable par son expression dans l'\textbf{autre} équation.
+\item Résous la nouvelle équation, qui n'a plus qu'une variable.
+\item Remplace la valeur trouvée dans l'une ou l'autre des équations de départ pour trouver l'autre variable.
+\item Vérifie ta solution dans les \textbf{deux} équations.
+\end{enumerate}
+\end{aretenir}
+
+\partie{B}{Résoudre par substitution}
+
+\begin{exemple}[Résoudre par substitution]
+Résous chaque système par substitution.\par\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+a) $\ell_1 : x+4y=6$\par\hspace{1.2em}$\ell_2 : 2x-3y=1$
+\rep{150pt}{On isole $x$ dans $\ell_1$ : $x=6-4y$\par
+Dans $\ell_2$ : $2(6-4y)-3y=1$\par
+$12-8y-3y=1$\par $-11y=-11$\par $y=1$\par
+Dans $\ell_1$ : $x=6-4(1)=2$\par
+Vérification : $\ell_1$ : $2+4=6$ \checkmark \ $\ell_2$ : $4-3=1$ \checkmark\par
+\textbf{Solution :} $x=2$, $y=1$, soit le point $(2\,;1)$.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+b) $\ell_1 : 5x-3y-2=0$\par\hspace{1.2em}$\ell_2 : 7x+y=0$
+\rep{150pt}{On isole $y$ dans $\ell_2$ : $y=-7x$\par
+Dans $\ell_1$ : $5x-3(-7x)-2=0$\par
+$5x+21x=2$\par $26x=2$\par $x=\frac1{13}$\par
+$y=-7\left(\frac1{13}\right)=-\frac7{13}$\par
+\textbf{Solution :} $\left(\frac1{13}\,;-\frac7{13}\right)$}
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}[t]{0.48\linewidth}
+c) $\ell_1 : 2x+2y=7$\par\hspace{1.2em}$\ell_2 : x+y=6$
+\rep{120pt}{On isole $x$ dans $\ell_2$ : $x=6-y$\par
+Dans $\ell_1$ : $2(6-y)+2y=7$\par
+$12-2y+2y=7$\par $12=7$ \quad (énoncé faux)\par
+\textbf{Aucune solution} : les droites sont parallèles et distinctes.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+d) $\ell_1 : 3x+4y=2$\par\hspace{1.2em}$\ell_2 : 9x+12y=6$
+\rep{120pt}{On isole $x$ dans $\ell_1$ : $x=\dfrac{2-4y}{3}$\par
+Dans $\ell_2$ : $9\left(\dfrac{2-4y}{3}\right)+12y=6$\par
+$6-12y+12y=6$\par $6=6$ \quad (toujours vrai)\par
+\textbf{Une infinité de solutions} : les droites sont confondues.}
+\end{minipage}
+\end{exemple}
+
+\end{document}
