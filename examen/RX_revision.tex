@@ -1,0 +1,155 @@
+\documentclass{mmebernatchez}
+\lecon{Révision}\titrelecon{Cours complet}\typedoc{Révision d'examen}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\soustitre{Mathématiques, 10\textsuperscript{e} année (MPM2D) — Révision de fin de cours}
+
+\soustitre{Unité 1 — Les systèmes d'équations linéaires}
+
+\begin{question}Résous le système de trois façons : par la représentation graphique, par substitution et par élimination.\par $x-y=5$ \qquad $3x+y=3$\par\medskip
+\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}a) Graphique\par \grilledix{\droite{x-5}\droite[reponse!60!black]{-3*x+3}\pt{2,-3}}\rep{80pt}{$y=x-5$ et $y=-3x+3$ se coupent en $(2,-3)$.}\end{minipage}\hfill\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}b) Substitution et élimination\par \rep{80pt}{Substitution : $x=y+5$ ; $3(y+5)+y=3$ ; $y=-3$ ; $x=2$.\par Élimination : on additionne : $4x=8$ ; $x=2$ ; $y=-3$.\par Solution : $(2,-3)$}\end{minipage}\par\medskip
+\par
+\end{question}
+
+\begin{question}Résous par élimination. \qquad $4x+3y=13$ \qquad $5x-4y=-7$
+\rep{70pt}{$\times4$ et $\times3$ : $16x+12y=52$ et $15x-12y=-21$ ; on additionne : $31x=31$ ; $x=1$ ; $4+3y=13$ ; $y=3$. \ Solution : $(1,3)$}\end{question}
+
+\begin{question}Un magasin de sport vend des chaussures de course à 82~\$ la paire et des chaussures de basketball à 95~\$ la paire. En une journée, il vend 75 paires au total, pour des ventes de 6241~\$. Combien de paires de chaque sorte ont été vendues ?
+\rep{80pt}{Soit $c$ : course et $b$ : basketball. \ $c+b=75$ et $82c+95b=6241$\par $82(75-b)+95b=6241$ ; $6150+13b=6241$ ; $b=7$ ; $c=68$\par 68 paires de chaussures de course et 7 paires de chaussures de basketball.}\end{question}
+
+\soustitre{Unité 2 — La géométrie analytique}
+
+\begin{question}Calcule le point milieu et la longueur du segment qui relie $A(5,-3)$ et $B(-1,5)$.
+\rep{50pt}{$M\left(\frac{5+(-1)}2,\frac{-3+5}2\right)=(2,1)$ \quad $AB=\sqrt{(-6)^2+8^2}=\sqrt{100}=10$}\end{question}
+
+\begin{question}Trace le triangle de sommets $A(-1,3)$, $B(1,5)$ et $C(3,1)$. Trace la médiane issue du sommet $C$, puis trouve son équation. \emph{(Une médiane relie un sommet au point milieu du côté opposé.)}
+\grilledix{\draw[reponse,thick] (axis cs:-1,3)--(axis cs:1,5)--(axis cs:3,1)--cycle;\draw[reponse,thick,dashed] (axis cs:3,1)--(axis cs:0,4);\pt{0,4}}
+\rep{50pt}{Milieu de $AB$ : $(0,4)$ \quad $m=\frac{4-1}{0-3}=-1$ \quad $y=-x+4$}\end{question}
+
+\begin{question}Trouve l'équation de la médiatrice du segment qui relie $A(-2,-4)$ et $B(8,6)$. \emph{(La médiatrice est perpendiculaire au segment et passe par son point milieu.)}
+\rep{60pt}{Milieu $(3,1)$ \quad $m_{AB}=\frac{10}{10}=1$ \quad pente perpendiculaire $-1$\par $1=-3+b$ ; $b=4$ \quad $y=-x+4$}\end{question}
+
+\begin{question}Classe le triangle de sommets $D(-4,-2)$, $E(-2,6)$ et $F(6,-4)$ : scalène, isocèle ou équilatéral ? Est-il rectangle ?
+\rep{70pt}{$DE=\sqrt{68}\approx8{,}25$ ; $EF=\sqrt{164}\approx12{,}81$ ; $DF=\sqrt{104}\approx10{,}20$ : scalène.\par $68+104=172\ne164$ : il n'est pas rectangle.}\end{question}
+
+\begin{question}Quel est le rayon du cercle $x^2+y^2=36$ ?\rep{16pt}{$r=6$}\end{question}
+
+\begin{question}Un cercle est centré à l'origine et passe par le point $(-3,4)$.\par a) Trouve l'équation du cercle. \qquad b) Le point $(5,2)$ est-il sur le cercle, à l'intérieur ou à l'extérieur ?
+\rep{50pt}{a) $r^2=(-3)^2+4^2=25$ : \ $x^2+y^2=25$\par b) $5^2+2^2=29>25$ : à l'extérieur du cercle.}\end{question}
+
+\begin{question}Trouve la plus courte distance entre le point $P(-3,5)$ et la droite $y=\frac12x+10$.
+\rep{90pt}{Perpendiculaire passant par $P$ : pente $-2$ ; $5=6+b$ ; $y=-2x-1$\par Intersection : $\frac12x+10=-2x-1$ ; $x=-4{,}4$ ; $y=7{,}8$\par Distance : $\sqrt{(-1{,}4)^2+2{,}8^2}=\sqrt{9{,}8}\approx3{,}13$}\end{question}
+
+\soustitre{Unités 3 à 5 — Les fonctions et équations du second degré}
+
+\begin{question}Pour $y=-2(x+4)^2+3$, remplis le tableau des propriétés et une table de valeurs, puis trace le graphique.\par\medskip
+\noindent\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\proprietes{$(-4,3)$}{$x=-4$}{vers le bas}{$\{x\in\mathbb R\}$}{$\{y\in\mathbb R\mid y\le3\}$}\end{minipage}\hfill
+\begin{minipage}[t]{0.13\linewidth}\vspace{0pt}{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline
+$-6$ & \rouge{$-5$}\\\hline
+$-5$ & \rouge{$1$}\\\hline
+$-4$ & \rouge{$3$}\\\hline
+$-3$ & \rouge{$1$}\\\hline
+$-2$ & \rouge{$-5$}\\\hline
+\end{tabular}}\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.8cm,height=4.8cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-10:10,samples=120]{-2*(x+4)^2+3};}\end{minipage}\par\medskip
+\end{question}
+
+\begin{question}Trouve l'équation sous la forme canonique de la parabole ci-dessous.\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=5cm,height=5cm,xmin=-10,xmax=10,ymin=-10,ymax=10,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny},clip=true]\addplot[black,line width=1.2pt,domain=-0.3:4.3,samples=120]{2*(x-2)^2-3};\fill (axis cs:2,-3) circle (2.2pt);\fill (axis cs:0,5) circle (2.2pt);\end{axis}\end{tikzpicture}\end{center}
+\rep{40pt}{Sommet $(2,-3)$ ; passe par $(0,5)$ : $5=a(0-2)^2-3$ ; $a=2$ \quad $y=2(x-2)^2-3$}\end{question}
+
+\begin{question}Décris les transformations qui permettent de passer de $y=x^2$ à $y=-\frac13(x+5)^2-4$.
+\rep{40pt}{Réflexion par rapport à l'axe des $x$ ; compression verticale de facteur $\frac13$ ; translation de 5 unités vers la gauche et de 4 unités vers le bas.}\end{question}
+
+\begin{question}Pour $y=-4(x-2)(x-4)$, donne les abscisses à l'origine, l'axe de symétrie et le sommet, puis trace le graphique.
+\grilledix{\addplot[reponse,line width=1.2pt,domain=1:5,samples=60]{-4*(x-2)*(x-4)};\pt{2,0}\pt{4,0}\pt{3,4}}
+\rep{30pt}{Abscisses à l'origine : 2 et 4 ; axe : $x=3$ ; sommet : $(3,4)$}\end{question}
+
+\begin{question}Une parabole a pour abscisses à l'origine $-8$ et $2$ et passe par le point $(0,-8)$. Trouve son équation sous la forme $y=a(x-r)(x-s)$.
+\rep{40pt}{$-8=a(0+8)(0-2)$ ; $a=\frac12$ \quad $y=\frac12(x+8)(x-2)$}\end{question}
+
+\begin{question}Factorise.\par
+\makebox[0.25\linewidth][l]{a) $x^2+10x+24$}\makebox[0.25\linewidth][l]{b) $x^2+x-12$}\makebox[0.25\linewidth][l]{c) $2x^2+22x+48$}\makebox[0.25\linewidth][l]{d) $2x^2+7x-15$}\par
+\makebox[0.25\linewidth][l]{e) $3x^2+23x-8$}\makebox[0.25\linewidth][l]{f) $x^2-16$}\makebox[0.25\linewidth][l]{g) $4x^2-25$}\makebox[0.25\linewidth][l]{h) $x^2+6x+9$}
+\rep{50pt}{a) $(x+4)(x+6)$ \quad b) $(x+4)(x-3)$ \quad c) $2(x+3)(x+8)$ \quad d) $(2x-3)(x+5)$\par e) $(3x-1)(x+8)$ \quad f) $(x-4)(x+4)$ \quad g) $(2x-5)(2x+5)$ \quad h) $(x+3)^2$}\end{question}
+
+\begin{question}Développe sous la forme standard. \quad a) $(4x-1)(x+7)$ \qquad b) $(x-5)^2$
+\rep{30pt}{a) $4x^2+27x-7$ \qquad b) $x^2-10x+25$}\end{question}
+
+\begin{question}Écris sous la forme canonique en complétant le carré. \quad a) $y=x^2+6x+11$ \qquad b) $y=3x^2+24x-17$
+\rep{60pt}{a) $y=(x^2+6x+9)-9+11=(x+3)^2+2$\par b) $y=3(x^2+8x+16-16)-17=3(x+4)^2-48-17=3(x+4)^2-65$}\end{question}
+
+\begin{question}Résous par la méthode la plus appropriée. Arrondis au centième au besoin.\par
+\makebox[0.33\linewidth][l]{a) $0=x^2-36$}\makebox[0.33\linewidth][l]{b) $x^2+4x=21$}\makebox[0.33\linewidth][l]{c) $-x^2+5x+6=0$}\par
+\makebox[0.33\linewidth][l]{d) $5x^2-19x=4$}\makebox[0.33\linewidth][l]{e) $x^2+7x+5=0$}\makebox[0.33\linewidth][l]{f) $0=2x^2+4x+7$}
+\rep{80pt}{a) $x=\pm6$ \quad b) $(x+7)(x-3)=0$ ; $x=-7$ ou $3$ \quad c) $x^2-5x-6=0$ ; $(x-6)(x+1)=0$ ; $x=6$ ou $-1$\par d) $(5x+1)(x-4)=0$ ; $x=-\frac15$ ou $4$ \quad e) $x=\frac{-7\pm\sqrt{29}}2\approx-0{,}81$ ou $-6{,}19$\par f) $b^2-4ac=16-56<0$ : aucune solution réelle}\end{question}
+
+\begin{question}Trace l'esquisse de $y=x^2+8x+12$ et indique toutes ses propriétés importantes.
+\grilledix[ymin=-6,ymax=14,ytick={-4,-2,...,12},minor ytick={-6,...,14}]{\addplot[reponse,line width=1.2pt,domain=-9.2:1.2,samples=80]{x^2+8*x+12};\pt{-6,0}\pt{-2,0}\pt{-4,-4}\pt{0,12}}
+\rep{30pt}{$y=(x+2)(x+6)$ : abscisses à l'origine $-6$ et $-2$ ; axe $x=-4$ ; sommet $(-4,-4)$ ; ordonnée à l'origine 12}\end{question}
+
+\begin{question}Un objet est lancé vers le haut à partir d'une plateforme de 80 pieds. Sa hauteur, en pieds, est $h=-16t^2+64t+80$, où $t$ est le temps en secondes.\par a) Quand l'objet touche-t-il le sol ? \quad b) Quelle est sa hauteur maximale ? \quad c) Quand l'objet est-il à 100 pieds du sol ?
+\rep{90pt}{a) $-16(t^2-4t-5)=-16(t-5)(t+1)=0$ ; il touche le sol à $t=5$ s.\par b) Axe : $t=\frac{5+(-1)}2=2$ ; $h(2)=-64+128+80=144$ pieds.\par c) $-16t^2+64t+80=100$ ; $4t^2-16t+5=0$ ; $t=\frac{16\pm\sqrt{176}}8\approx0{,}34$ s et $3{,}66$ s.}\end{question}
+
+\soustitre{Unité 6 — La trigonométrie}
+
+\begin{question}Trouve le côté ou l'angle indiqué. Arrondis au dixième.\par\medskip
+\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}a) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.6,0)--(2.6,2.26)--cycle;
+\node at (-0.29,-0.13) {$L$};
+\node[font=\scriptsize] at (0.5,0.22) {41°};
+\node[font=\scriptsize] at (2.88,1.25) {$x$};
+\node at (2.84,-0.21) {$N$};
+\node[font=\scriptsize] at (1.07,1.33) {30 m};
+\node at (2.76,2.54) {$M$};
+\draw (2.6,0.2)--(2.4,0.2)--(2.4,0);
+\end{tikzpicture}\rep{40pt}{$x=30\sin41^\circ\approx19{,}7$ m}\end{minipage}\hfill\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}b) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(3,1.53)--cycle;
+\node[font=\scriptsize] at (0.53,0.14) {27°};
+\node[font=\scriptsize] at (3.29,0.84) {5,8 m};
+\node[font=\scriptsize] at (1.29,-0.21) {$x$};
+\draw (3,0.2)--(2.8,0.2)--(2.8,0);
+\end{tikzpicture}\rep{40pt}{$x=\frac{5{,}8}{\tan27^\circ}\approx11{,}4$ m}\end{minipage}\hfill\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}c) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(3,1.91)--cycle;
+\node at (-0.3,-0.1) {$A$};
+\node[font=\scriptsize] at (3.29,1.05) {7 cm};
+\node at (3.27,-0.17) {$C$};
+\node at (3.2,2.16) {$B$};
+\node[font=\scriptsize] at (2.66,1.48) {$\theta$};
+\node[font=\scriptsize] at (1.31,-0.24) {11 cm};
+\draw (3,0.2)--(2.8,0.2)--(2.8,0);
+\end{tikzpicture}\rep{40pt}{$\tan\theta=\frac{11}7$ ; $\theta\approx57{,}5^\circ$}\end{minipage}\par\medskip
+\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}d) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(3,1.04)--cycle;
+\node[font=\scriptsize] at (0.54,0.09) {$\theta$};
+\node[font=\scriptsize] at (1.22,0.62) {54};
+\node[font=\scriptsize] at (1.25,-0.17) {51};
+\draw (3,0.2)--(2.8,0.2)--(2.8,0);
+\end{tikzpicture}\rep{40pt}{$\cos\theta=\frac{51}{54}$ ; $\theta\approx19{,}2^\circ$}\end{minipage}\hfill\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}e) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(1.77,2.43)--cycle;
+\node at (-0.28,-0.15) {$A$};
+\node[font=\scriptsize] at (0.49,0.26) {54°};
+\node at (3.07,-0.17) {$B$};
+\node[font=\scriptsize] at (2.34,0.29) {67°};
+\node[font=\scriptsize] at (0.63,1.38) {$b$};
+\node at (1.82,2.75) {$C$};
+\node[font=\scriptsize] at (1.36,-0.3) {13 cm};
+\end{tikzpicture}\rep{40pt}{Loi des sinus : $b=\frac{13\sin67^\circ}{\sin59^\circ}\approx14{,}0$ cm}\end{minipage}\hfill\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}f) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.22,0)--(0.92,2.66)--cycle;
+\node[font=\scriptsize] at (0.42,0.36) {$\theta$};
+\node[font=\scriptsize] at (1.8,1.52) {8 m};
+\node[font=\scriptsize] at (0.22,1.51) {7,6 m};
+\node[font=\scriptsize] at (1.13,-0.3) {6 m};
+\end{tikzpicture}\rep{40pt}{Loi du cosinus : $\cos\theta=\frac{8^2-7{,}6^2-6^2}{-2(7{,}6)(6)}$ ; $\theta\approx71{,}0^\circ$}\end{minipage}\par\medskip
+\begin{minipage}[t]{0.320\linewidth}\vspace{0pt}g) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(1.15,1.59)--cycle;
+\node at (-0.3,-0.12) {$S$};
+\node[font=\scriptsize] at (0.51,0.2) {54°};
+\node[font=\scriptsize] at (2.25,0.9) {$x$};
+\node at (3.1,-0.11) {$B$};
+\node[font=\scriptsize] at (0.29,0.89) {7 km};
+\node at (1.1,1.9) {$X$};
+\node[font=\scriptsize] at (1.45,-0.3) {10 km};
+\end{tikzpicture}\rep{40pt}{Loi du cosinus : $x^2=7^2+10^2-2(7)(10)\cos54^\circ$ ; $x\approx8{,}2$ km}\end{minipage}\hfill\par
+\end{question}
+
+\end{document}
