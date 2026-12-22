@@ -1,0 +1,80 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Les triangles semblables}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Pour chaque paire, explique si les triangles sont semblables. Si oui, écris l'énoncé de similitude et nomme la propriété utilisée (AA, CCC ou CAC).\par\medskip
+\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}a)\par\smallskip \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2,0)--(1.39,1.66)--cycle;
+\node at (-0.29,-0.14) {$A$};
+\node[font=\scriptsize] at (0.49,0.24) {50°};
+\node at (2.27,-0.17) {$B$};
+\node[font=\scriptsize] at (1.54,0.3) {70°};
+\node at (1.47,1.97) {$C$};
+\end{tikzpicture}\ \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(1.14,1.98)--cycle;
+\node at (-0.29,-0.14) {$D$};
+\node[font=\scriptsize] at (0.49,0.25) {60°};
+\node at (3.09,-0.13) {$E$};
+\node[font=\scriptsize] at (2.3,0.22) {50°};
+\node at (1.1,2.29) {$F$};
+\end{tikzpicture}\rep{40pt}{Dans $\Delta ABC$, $\angle C=60^\circ$. Donc $\Delta ABC\sim\Delta EFD$ (AA).}\end{minipage}\hfill\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}b)\par\smallskip \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2,0)--(0.69,0.73)--cycle;
+\node at (-0.31,-0.08) {$P$};
+\node[font=\scriptsize] at (1.63,0.44) {4};
+\node at (2.31,-0.07) {$Q$};
+\node[font=\scriptsize] at (0.05,0.43) {6};
+\node at (0.56,1.02) {$R$};
+\node[font=\scriptsize] at (1.12,-0.28) {8};
+\end{tikzpicture}\ \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(0.96,1.02)--cycle;
+\node at (-0.31,-0.08) {$X$};
+\node[font=\scriptsize] at (2.17,0.59) {6};
+\node at (3.11,-0.07) {$Y$};
+\node[font=\scriptsize] at (0.19,0.57) {9};
+\node at (0.84,1.31) {$Z$};
+\node[font=\scriptsize] at (1.52,-0.28) {12};
+\end{tikzpicture}\rep{40pt}{$\frac{12}8=\frac96=\frac64=1{,}5$ : \ $\Delta PQR\sim\Delta XYZ$ (CCC).}\end{minipage}\par\medskip
+\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}c)\par\smallskip \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(1.65,0)--(1.59,1.9)--cycle;
+\node at (-0.28,-0.16) {$K$};
+\node[font=\scriptsize] at (0.47,0.28) {50°};
+\node at (1.87,-0.24) {$L$};
+\node[font=\scriptsize] at (0.6,1.17) {6};
+\node at (1.71,2.2) {$M$};
+\node[font=\scriptsize] at (0.71,-0.28) {4};
+\end{tikzpicture}\ \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.31,0)--(2.23,2.66)--cycle;
+\node at (-0.28,-0.16) {$S$};
+\node[font=\scriptsize] at (0.47,0.28) {50°};
+\node at (2.53,-0.24) {$T$};
+\node[font=\scriptsize] at (0.92,1.55) {15};
+\node at (2.35,2.96) {$U$};
+\node[font=\scriptsize] at (1.05,-0.28) {10};
+\end{tikzpicture}\rep{40pt}{$\frac{10}4=\frac{15}6=2{,}5$ et $\angle K=\angle S=50^\circ$ : \ $\Delta KLM\sim\Delta STU$ (CAC).}\end{minipage}\hfill\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}d)\par\smallskip \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2,0)--(0.75,1.1)--cycle;
+\node[font=\scriptsize] at (1.65,0.66) {4};
+\node[font=\scriptsize] at (0.09,0.65) {5};
+\node[font=\scriptsize] at (1.07,-0.29) {6};
+\end{tikzpicture}\ \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(1.1,1.32)--cycle;
+\node[font=\scriptsize] at (2.23,0.76) {8};
+\node[font=\scriptsize] at (0.26,0.75) {10};
+\node[font=\scriptsize] at (1.47,-0.29) {13};
+\end{tikzpicture}\rep{40pt}{$\frac84=2$, $\frac{10}5=2$, mais $\frac{13}6\ne2$ : non semblables.}\end{minipage}\par\medskip
+\par
+\end{question}
+
+\begin{question}$\Delta ABC\sim\Delta DEF$. Les côtés de $\Delta ABC$ mesurent $AB=s$, $BC=7$ et $AC=10$ ; ceux de $\Delta DEF$ mesurent $DE=18$, $EF=21$ et $DF=r$. Trouve $r$ et $s$.
+\rep{50pt}{$\frac{EF}{BC}=\frac{21}7=3$ \quad $r=3\times10=30$ \quad $s=\frac{18}3=6$}\end{question}
+
+\begin{question}\noindent\begin{minipage}[t]{0.55\linewidth}Dans la figure, $AB\parallel ED$ ; les segments $AD$ et $BE$ se coupent en $C$. On a $AB=12$, $AC=9$ et $DC=6$. Trouve $x=DE$.\end{minipage}\hfill
+\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}\begin{tikzpicture}[scale=0.42]\draw[thick] (0,0)--(6,0)--(1.5,5)--(5.5,5)--cycle;\node[below left] at (0,0){$A$};\node[below right] at (6,0){$B$};\node[above left] at (1.5,5){$E$};\node[above right] at (5.5,5){$D$};\node[right] at (3.6,3){$C$};\node[below] at (3,0){12};\node[above] at (3.5,5){$x$};\end{tikzpicture}\end{minipage}
+\rep{60pt}{$\angle A=\angle D$ et $\angle B=\angle E$ (alternes-internes) : $\Delta ABC\sim\Delta DEC$.\par $\frac{DE}{AB}=\frac{DC}{AC}$ : \ $\frac x{12}=\frac69$ ; \ $x=8$}\end{question}
+
+\begin{question}Un caisson de basse mesure 67,5~cm de longueur, 27~cm de hauteur et 13,5~cm de largeur. Lina en construit un modèle réduit semblable de 27~cm de longueur. Trouve la hauteur et la largeur du modèle.
+\rep{50pt}{Rapport : $\frac{27}{67{,}5}=0{,}4$ \quad $h=0{,}4\times27=10{,}8$ cm \quad $l=0{,}4\times13{,}5=5{,}4$ cm}\end{question}
+
+\begin{question}À un certain moment de la journée, une personne de 1,6~m projette une ombre de 2,4~m. Au même moment, un arbre projette une ombre de 15~m. Quelle est la hauteur de l'arbre ? Explique pourquoi les triangles sont semblables.
+\rep{60pt}{Les rayons du soleil arrivent avec le même angle et la personne et l'arbre sont perpendiculaires au sol : triangles semblables (AA).\par $\frac h{1{,}6}=\frac{15}{2{,}4}$ ; \ $h=10$ m}\end{question}
+
+\end{document}

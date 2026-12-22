@@ -1,0 +1,93 @@
+\documentclass{mmebernatchez}
+\lecon{6.2}\titrelecon{Les rapports trigonométriques (SOHCAHTOA)}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+La \blanc{3cm}{trigonométrie} est la branche des mathématiques qui étudie les relations entre les côtés et les angles des triangles.
+\end{aretenir}
+
+\partie{A}{Exploration}
+
+\noindent\begin{minipage}[t]{0.55\linewidth}
+Voici quatre triangles rectangles emboîtés.\par
+a) Les triangles sont-ils semblables ? Explique.\rep{36pt}{Oui (AA) : ils ont tous l'angle $A$ et un angle droit.}
+b) Quel angle les quatre triangles ont-ils en commun ?\rep{14pt}{l'angle $A$}
+c) Dans chaque triangle, calcule le rapport du côté opposé à l'angle $A$ au côté adjacent à l'angle $A$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.3]
+\draw[help lines,gray!30] (0,0) grid (16,12);
+\draw[thick,reponse!80!black] (0,0)--(16,12);\draw[thick] (0,0)--(16,0);
+\foreach \x/\y/\a/\b in {4/3/B/C,8/6/D/E,12/9/F/G,16/12/H/I}{\draw[thick] (\x,0)--(\x,\y);\node[font=\tiny,above left] at (\x,\y){\a};\node[font=\tiny,below] at (\x,0){\b};}
+\node[font=\tiny,below left] at (0,0){A};
+\end{tikzpicture}
+\end{minipage}
+\begin{center}\renewcommand{\arraystretch}{1.4}\begin{tabular}{|c|c|c|c|c|}\hline\rowcolor{papier}Triangle & $\Delta  ABC$ & $\Delta  ADE$ & $\Delta  AFG$ & $\Delta  AHI$\\\hline
+Rapport & $\frac{BC}{AC}=\rouge{\frac34}$ & $\frac{DE}{AE}=\rouge{\frac68=\frac34}$ & $\frac{FG}{AG}=\rouge{\frac9{12}=\frac34}$ & $\frac{HI}{AI}=\rouge{\frac{12}{16}=\frac34}$\\\hline\end{tabular}\end{center}
+
+\begin{aretenir}[Constat]
+Ce rapport s'appelle la \textbf{tangente} de l'angle $A$ : $\tan A=\dfrac{\text{opposé}}{\text{adjacent}}$. Il est le même dans les quatre triangles parce qu'ils sont \textbf{semblables}. Deux triangles rectangles qui ont un angle aigu égal sont semblables ; leurs rapports de côtés sont donc égaux.\par\smallskip
+La calculatrice connaît ces rapports pour n'importe quel angle. Par exemple, $\tan45^\circ=1$ : dans tout triangle rectangle avec un angle de $45^\circ$, le côté opposé et le côté adjacent ont la même longueur. \emph{(Règle la calculatrice en degrés.)}
+\end{aretenir}
+
+\begin{exemple}[La tangente à la calculatrice]
+Calcule la tangente de chaque angle, au millième près.\par
+a) $40^\circ$ \qquad b) $55^\circ$ \qquad c) $73^\circ$ \qquad d) $89^\circ$
+\rep{20pt}{a) $0{,}839$ \quad b) $1{,}428$ \quad c) $3{,}271$ \quad d) $57{,}290$}
+\end{exemple}
+
+\partie{B}{SOHCAHTOA}
+
+\begin{aretenir}[Les trois rapports trigonométriques primaires]
+\begin{minipage}[t]{0.55\linewidth}
+Tous les triangles rectangles qui ont un angle $\theta$ sont \blanc{2.2cm}{semblables} ; leurs rapports de côtés correspondants sont donc égaux. Les trois rapports primaires sont :\par\smallskip
+$\sin\theta=\dfrac{\text{opposé}}{\text{hypoténuse}}$ \quad $\cos\theta=\dfrac{\text{adjacent}}{\text{hypoténuse}}$ \quad $\tan\theta=\dfrac{\text{opposé}}{\text{adjacent}}$\par\smallskip
+Moyen mnémotechnique : \textbf{SOH CAH TOA}.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}
+\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.8,0)--(3.8,2.37)--cycle;
+\node[font=\scriptsize] at (0.52,0.16) {$\theta$};
+\node[font=\scriptsize] at (4.09,1.28) {opposé};
+\node[font=\scriptsize] at (1.65,1.35) {hypoténuse};
+\node[font=\scriptsize] at (1.71,-0.23) {adjacent};
+\draw (3.8,0.2)--(3.6,0.2)--(3.6,0);
+\end{tikzpicture}
+\end{minipage}
+\end{aretenir}
+
+\begin{exemple}[Nommer les côtés]
+Nomme l'hypoténuse, le côté opposé et le côté adjacent par rapport à l'angle $\theta$.\par\medskip
+\noindent\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2,0)--(2,2.85)--cycle;
+\node at (-0.26,-0.19) {$B$};
+\node[font=\scriptsize] at (0.45,0.32) {$\theta$};
+\node[font=\scriptsize] at (2.24,1.6) {\ifenseignant{\color{reponse}opposé}\fi};
+\node at (2.18,-0.26) {$C$};
+\node[font=\scriptsize] at (0.83,1.67) {\ifenseignant{\color{reponse}hypoténuse}\fi};
+\node at (2.1,3.15) {$A$};
+\node[font=\scriptsize] at (0.9,-0.28) {\ifenseignant{\color{reponse}adjacent}\fi};
+\draw (2,0.2)--(1.8,0.2)--(1.8,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.56\linewidth}\vspace{0pt}Le triangle est rectangle en $C$ ; $\theta$ est l'angle $B$.\rep{40pt}{Hypoténuse : $AB$ \quad Opposé : $AC$ \quad Adjacent : $BC$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Écrire les rapports]
+Donne le sinus, le cosinus et la tangente de $\theta$.\par\medskip
+\noindent\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,1.42)--cycle;
+\node[font=\scriptsize] at (0.54,0.11) {$\theta$};
+\node[font=\scriptsize] at (3.69,0.77) {5};
+\node[font=\scriptsize] at (1.42,0.82) {13};
+\node[font=\scriptsize] at (1.47,-0.19) {12};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.56\linewidth}\vspace{0pt}\rep{30pt}{$\sin\theta=\frac5{13}$ \quad $\cos\theta=\frac{12}{13}$ \quad $\tan\theta=\frac5{12}$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[À la calculatrice]
+Calcule. \quad a) $\sin30^\circ$ \qquad b) $\cos60^\circ$ \qquad c) $\tan10^\circ$
+\rep{20pt}{a) $0{,}5$ \quad b) $0{,}5$ \quad c) $\approx0{,}176$}
+\end{exemple}
+
+\end{document}

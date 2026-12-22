@@ -1,0 +1,122 @@
+\documentclass{mmebernatchez}
+\lecon{6.5}\titrelecon{La loi des sinus}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+Le théorème de Pythagore et SOHCAHTOA ne s'appliquent qu'aux \blanc{3.8cm}{triangles rectangles}. La loi des sinus et la loi du cosinus s'appliquent aux \blanclong{triangles quelconques (rectangles ou non)}.
+\end{aretenir}
+\begin{center}\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{5.1cm}|>{\raggedright\arraybackslash}p{5.1cm}|}\hline
+\rowcolor{papier}\textbf{Outil} & \multicolumn{2}{c|}{\textbf{Quand l'utiliser}}\\\hline
+Théorème de Pythagore\par $a^2+b^2=c^2$ & Triangle rectangle\par On connaît : 2 côtés\par On cherche : le 3\textsuperscript{e} côté & \\\hline
+SOHCAHTOA & Triangle rectangle\par On connaît : 2 côtés\par On cherche : un angle (rapport inverse) & Triangle rectangle\par On connaît : 1 côté et 1 angle\par On cherche : un côté\\\hline
+Loi des sinus\par $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$ & Triangle quelconque\par On connaît : 2 côtés et l'angle opposé à l'un d'eux\par On cherche : un angle & Triangle quelconque\par On connaît : 1 côté et tous les angles\par On cherche : un côté\\\hline
+Loi du cosinus\par $a^2=b^2+c^2-2bc\cos A$\par $\cos A=\dfrac{a^2-b^2-c^2}{-2bc}$ & Triangle quelconque\par On connaît : 2 côtés et l'angle compris\par On cherche : le 3\textsuperscript{e} côté (1\textsuperscript{re} formule) & Triangle quelconque\par On connaît : les 3 côtés\par On cherche : un angle (2\textsuperscript{e} formule)\\\hline
+\end{tabular}\end{center}
+
+\partie{A}{Démonstration}
+
+\begin{exemple}[Démontrer la loi des sinus]
+\begin{minipage}[t]{0.55\linewidth}
+Dans le triangle acutangle $ABC$, on trace la hauteur $AD=h$, perpendiculaire à $BC$.
+\rep{130pt}{Dans $\Delta  ABD$ : $\sin B=\frac hc$, donc $h=c\sin B$.\par
+Dans $\Delta  ADC$ : $\sin C=\frac hb$, donc $h=b\sin C$.\par
+Donc $b\sin C=c\sin B$, d'où $\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$.\par
+De la même façon avec une autre hauteur : $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}$.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.6]\draw[thick] (0,0)--(6,0)--(2,4)--cycle;\draw[dashed] (2,4)--(2,0);\draw (2,0.25)--(2.25,0.25)--(2.25,0);
+\node[below left] at (0,0){$B$};\node[below right] at (6,0){$C$};\node[above] at (2,4){$A$};\node[below] at (2,0){$D$};\node[left] at (2,2){$h$};\node[left] at (1,2){$c$};\node[right] at (4,2){$b$};\node[below] at (4,0){$a$};\end{tikzpicture}
+\end{minipage}
+\end{exemple}
+
+\begin{aretenir}[Loi des sinus]
+Dans tout triangle $ABC$ : \qquad $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$ \qquad ou \qquad $\dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c}$\par\smallskip
+On n'utilise que deux parties de l'égalité à la fois, choisies selon les données. L'équation obtenue ne doit contenir qu'une seule inconnue.
+\end{aretenir}
+
+\partie{B}{Trouver un côté}
+
+\begin{exemple}[Trouver un côté]
+La loi des sinus permet de trouver un côté si on connaît un côté et deux angles.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(1.3,2.44)--cycle;
+\node at (-0.28,-0.15) {$B$};
+\node[font=\scriptsize] at (0.48,0.26) {62°};
+\node at (3.49,-0.14) {$C$};
+\node[font=\scriptsize] at (2.7,0.24) {52°};
+\node[font=\scriptsize] at (0.38,1.35) {2,5};
+\node at (1.26,2.75) {$A$};
+\node[font=\scriptsize] at (1.64,-0.3) {$c$};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Trouve le côté $c$ ($b=2{,}5$).\rep{40pt}{$\frac c{\sin52^\circ}=\frac{2{,}5}{\sin62^\circ}$ ; \ $c=\frac{2{,}5\sin52^\circ}{\sin62^\circ}\approx2{,}23$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(1.83,1.89)--cycle;
+\node at (-0.3,-0.11) {$E$};
+\node[font=\scriptsize] at (0.51,0.19) {46°};
+\node at (3.5,-0.12) {$F$};
+\node[font=\scriptsize] at (2.69,0.21) {54°};
+\node[font=\scriptsize] at (0.64,1.06) {$f$};
+\node at (1.86,2.21) {$D$};
+\node[font=\scriptsize] at (1.56,-0.3) {11};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Trouve le côté $f$ ($d=EF=11$).\rep{50pt}{$\angle D=180^\circ-46^\circ-54^\circ=80^\circ$\par $\frac f{\sin54^\circ}=\frac{11}{\sin80^\circ}$ ; \ $f\approx9{,}04$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(0.39,2.8)--cycle;
+\node[font=\scriptsize] at (2.51,0.25) {47°};
+\node[font=\scriptsize] at (-0.07,1.53) {5 cm};
+\node[font=\scriptsize] at (0.6,2.28) {51°};
+\node[font=\scriptsize] at (1.61,-0.28) {$x$};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Trouve $x$.\rep{40pt}{$\frac x{\sin47^\circ}=\frac5{\sin51^\circ}$ ; \ $x=\frac{5\sin47^\circ}{\sin51^\circ}\approx4{,}71$ cm}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\partie{C}{Trouver un angle}
+
+\begin{exemple}[Trouver un angle]
+La loi des sinus permet de trouver un angle si on connaît deux côtés et l'angle opposé à l'un d'eux.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(0.22,2.09)--cycle;
+\node at (-0.27,-0.17) {$B$};
+\node at (3.5,-0.1) {$C$};
+\node[font=\scriptsize] at (2.68,0.18) {35°};
+\node[font=\scriptsize] at (-0.18,1.14) {42 m};
+\node at (0.04,2.36) {$A$};
+\node[font=\scriptsize] at (0.52,1.63) {?};
+\node[font=\scriptsize] at (1.77,-0.25) {64 m};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Trouve $\angle A$ ($AB=42$ m ; $BC=64$ m ; $\angle C=35^\circ$).\rep{40pt}{$\frac{\sin A}{64}=\frac{\sin35^\circ}{42}$ ; \ $\sin A=\frac{64\sin35^\circ}{42}$ ; \ $A\approx60{,}93^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(2.9,1.74)--cycle;
+\node at (-0.31,-0.09) {$T$};
+\node[font=\scriptsize] at (0.53,0.15) {31°};
+\node[font=\scriptsize] at (3.34,0.95) {5,8 cm};
+\node at (3.49,-0.14) {$U$};
+\node at (3.09,2) {$V$};
+\node[font=\scriptsize] at (2.57,1.3) {?};
+\node[font=\scriptsize] at (1.42,-0.24) {11,1 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Trouve $\angle V$ ($TU=11{,}1$ cm ; $UV=5{,}8$ cm ; $\angle T=31^\circ$).\rep{40pt}{$\frac{\sin V}{11{,}1}=\frac{\sin31^\circ}{5{,}8}$ ; \ $V\approx80{,}29^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(0.8,2.44)--cycle;
+\node[font=\scriptsize] at (2.5,0.23) {48°};
+\node[font=\scriptsize] at (0.13,1.35) {6 m};
+\node[font=\scriptsize] at (0.95,1.92) {$\theta$};
+\node[font=\scriptsize] at (1.58,-0.29) {7 m};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Trouve $\theta$.\rep{40pt}{$\frac{\sin\theta}7=\frac{\sin48^\circ}6$ ; \ $\theta=\sin^{-1}\left(\frac{7\sin48^\circ}6\right)\approx60{,}11^\circ$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Le triangle des Bermudes]
+Trouve le périmètre du triangle des Bermudes, dont les sommets sont Hamilton ($H$), Daytona ($D$) et West Palm ($W$). On a $\angle H=74^\circ$, $\angle W=50^\circ$ et $HW=1600$ km.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(0.87,3.02)--cycle;
+\node at (-0.26,-0.18) {$H$};
+\node[font=\scriptsize] at (0.45,0.32) {74°};
+\node[font=\scriptsize] at (2.38,1.68) {$h$};
+\node at (3.69,-0.15) {$W$};
+\node[font=\scriptsize] at (2.91,0.25) {50°};
+\node[font=\scriptsize] at (0.17,1.65) {$w$};
+\node at (0.78,3.33) {$D$};
+\node[font=\scriptsize] at (1.78,-0.29) {1600 km};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}\rep{80pt}{$\angle D=180^\circ-74^\circ-50^\circ=56^\circ$\par $w=\frac{1600\sin50^\circ}{\sin56^\circ}\approx1478{,}4$ km\par $h=\frac{1600\sin74^\circ}{\sin56^\circ}\approx1855{,}2$ km\par Périmètre $\approx4933{,}6$ km}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\end{document}

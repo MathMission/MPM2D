@@ -1,0 +1,127 @@
+\documentclass{mmebernatchez}
+\lecon{6.6}\titrelecon{La loi du cosinus}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+Le théorème de Pythagore et SOHCAHTOA ne s'appliquent qu'aux \blanc{3.8cm}{triangles rectangles}. La loi des sinus et la loi du cosinus s'appliquent aux \blanclong{triangles quelconques (rectangles ou non)}.
+\end{aretenir}
+\begin{center}\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{5.1cm}|>{\raggedright\arraybackslash}p{5.1cm}|}\hline
+\rowcolor{papier}\textbf{Outil} & \multicolumn{2}{c|}{\textbf{Quand l'utiliser}}\\\hline
+Théorème de Pythagore\par $a^2+b^2=c^2$ & Triangle rectangle\par On connaît : 2 côtés\par On cherche : le 3\textsuperscript{e} côté & \\\hline
+SOHCAHTOA & Triangle rectangle\par On connaît : 2 côtés\par On cherche : un angle (rapport inverse) & Triangle rectangle\par On connaît : 1 côté et 1 angle\par On cherche : un côté\\\hline
+Loi des sinus\par $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$ & Triangle quelconque\par On connaît : 2 côtés et l'angle opposé à l'un d'eux\par On cherche : un angle & Triangle quelconque\par On connaît : 1 côté et tous les angles\par On cherche : un côté\\\hline
+Loi du cosinus\par $a^2=b^2+c^2-2bc\cos A$\par $\cos A=\dfrac{a^2-b^2-c^2}{-2bc}$ & Triangle quelconque\par On connaît : 2 côtés et l'angle compris\par On cherche : le 3\textsuperscript{e} côté (1\textsuperscript{re} formule) & Triangle quelconque\par On connaît : les 3 côtés\par On cherche : un angle (2\textsuperscript{e} formule)\\\hline
+\end{tabular}\end{center}
+
+\partie{A}{Démonstration}
+
+\begin{exemple}[Démontrer la loi du cosinus]
+\begin{minipage}[t]{0.55\linewidth}
+Dans le triangle acutangle $ABC$, on trace la hauteur $CD=h$, perpendiculaire à $AB$. Soit $AD=x$, donc $DB=c-x$.
+\rep{150pt}{Dans $\Delta  ACD$ : $x^2+h^2=b^2$ et $\cos A=\frac xb$, donc $x=b\cos A$.\par
+Dans $\Delta  CDB$ : $(c-x)^2+h^2=a^2$\par
+$c^2-2cx+x^2+h^2=a^2$\par
+$c^2-2cx+b^2=a^2$\par
+$a^2=b^2+c^2-2bc\cos A$\par
+On isole $\cos A$ : $\cos A=\dfrac{a^2-b^2-c^2}{-2bc}$}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.4\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.6]\draw[thick] (0,0)--(6,0)--(2,4)--cycle;\draw[dashed] (2,4)--(2,0);\draw (2,0.25)--(2.25,0.25)--(2.25,0);
+\node[below left] at (0,0){$A$};\node[below right] at (6,0){$B$};\node[above] at (2,4){$C$};\node[below] at (2,0){$D$};\node[right] at (2,2){$h$};\node[left] at (1,2){$b$};\node[right] at (4,2){$a$};\node[below] at (1,0){$x$};\node[below] at (4,0){$c-x$};\end{tikzpicture}
+\end{minipage}
+\end{exemple}
+
+\begin{aretenir}[Loi du cosinus]
+$a^2=b^2+c^2-2bc\cos A$ \quad (deux côtés et l'angle compris $\rightarrow$ le 3\textsuperscript{e} côté)\par
+$\cos A=\dfrac{a^2-b^2-c^2}{-2bc}$ \quad (trois côtés $\rightarrow$ un angle ; le côté opposé à l'angle cherché vient en premier)\par\smallskip
+\emph{Remarque :} les côtés $b$ et $c$ sont interchangeables : ce sont les deux côtés connus, et $A$ est l'angle compris entre eux.
+\end{aretenir}
+
+\partie{B}{Trouver un côté}
+
+\begin{exemple}[Trouver un côté]
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(1.59,2.86)--cycle;
+\node at (-0.27,-0.16) {$A$};
+\node[font=\scriptsize] at (0.47,0.28) {61°};
+\node[font=\scriptsize] at (2.65,1.59) {$a$};
+\node at (3.48,-0.16) {$B$};
+\node[font=\scriptsize] at (0.54,1.58) {18 cm};
+\node at (1.59,3.18) {$C$};
+\node[font=\scriptsize] at (1.6,-0.3) {21 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Trouve $a$ ($AB=21$ cm ; $AC=18$ cm ; $\angle A=61^\circ$).\rep{40pt}{$a^2=18^2+21^2-2(18)(21)\cos61^\circ$\par $a\approx19{,}96$ cm}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.2,0)--(3.2,2.59)--cycle;
+\node at (-0.3,-0.12) {$D$};
+\node[font=\scriptsize] at (0.51,0.21) {39°};
+\node[font=\scriptsize] at (3.48,1.41) {$d$};
+\node at (3.45,-0.2) {$F$};
+\node[font=\scriptsize] at (1.37,1.48) {4,7 cm};
+\node at (3.37,2.86) {$E$};
+\node[font=\scriptsize] at (1.44,-0.26) {3,3 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Trouve $d$ ($DE=4{,}7$ cm ; $DF=3{,}3$ cm ; $\angle D=39^\circ$).\rep{40pt}{$d^2=4{,}7^2+3{,}3^2-2(4{,}7)(3{,}3)\cos39^\circ$\par $d\approx2{,}98$ cm}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (3,0)--(0,0)--(1.2,2.57)--cycle;
+\node at (3.28,-0.15) {$P$};
+\node[font=\scriptsize] at (2.52,0.26) {55°};
+\node[font=\scriptsize] at (0.34,1.43) {$p$};
+\node at (-0.27,-0.17) {$M$};
+\node[font=\scriptsize] at (2.36,1.44) {6,4 cm};
+\node at (1.16,2.89) {$N$};
+\node[font=\scriptsize] at (1.53,-0.3) {4,9 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Trouve $p$ ($PM=4{,}9$ cm ; $PN=6{,}4$ cm ; $\angle P=55^\circ$).\rep{40pt}{$p^2=4{,}9^2+6{,}4^2-2(4{,}9)(6{,}4)\cos55^\circ$\par $p\approx5{,}38$ cm}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\partie{C}{Trouver un angle}
+
+\begin{exemple}[Trouver un angle]
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(1.16,1.92)--cycle;
+\node at (-0.29,-0.14) {$B$};
+\node[font=\scriptsize] at (2.25,1.09) {9 cm};
+\node at (3.09,-0.13) {$C$};
+\node[font=\scriptsize] at (0.31,1.08) {10 cm};
+\node at (1.12,2.23) {$A$};
+\node[font=\scriptsize] at (1.23,1.37) {?};
+\node[font=\scriptsize] at (1.44,-0.3) {8 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Trouve $\angle A$ ($BC=8$ ; $AB=10$ ; $AC=9$, en cm).\rep{40pt}{$\cos A=\frac{8^2-10^2-9^2}{-2(10)(9)}=\frac{-117}{-180}$\par $A\approx49{,}46^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(1.11,2.02)--cycle;
+\node at (-0.29,-0.14) {$B$};
+\node[font=\scriptsize] at (0.49,0.24) {?};
+\node[font=\scriptsize] at (2.32,1.14) {12 cm};
+\node at (3.3,-0.12) {$C$};
+\node[font=\scriptsize] at (0.28,1.13) {10 cm};
+\node at (1.05,2.34) {$A$};
+\node[font=\scriptsize] at (1.56,-0.29) {13 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Trouve $\angle B$ ($AB=10$ ; $BC=13$ ; $AC=12$, en cm).\rep{40pt}{$\cos B=\frac{12^2-10^2-13^2}{-2(10)(13)}=\frac{-125}{-260}$\par $B\approx61{,}26^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (2.36,0)--(2.36,2.66)--(0,1.92)--cycle;
+\node at (2.5,-0.28) {$K$};
+\node[font=\scriptsize] at (2.11,0.49) {?};
+\node[font=\scriptsize] at (1.04,2.56) {13 cm};
+\node at (2.54,2.92) {$M$};
+\node[font=\scriptsize] at (1.01,0.71) {14 cm};
+\node at (-0.31,2) {$N$};
+\node[font=\scriptsize] at (2.65,1.26) {16 cm};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Trouve $\angle K$ ($KN=14$ ; $KM=16$ ; $NM=13$, en cm).\rep{40pt}{$\cos K=\frac{13^2-14^2-16^2}{-2(14)(16)}=\frac{-283}{-448}$\par $K\approx50{,}82^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,1.58)--(0.91,0)--(3,1.76)--cycle;
+\node[font=\scriptsize] at (0.52,1.39) {$\theta$};
+\node[font=\scriptsize] at (2.24,0.78) {15 km};
+\node[font=\scriptsize] at (1.6,1.95) {16,5 km};
+\node[font=\scriptsize] at (0.18,0.68) {10 km};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}d) Trouve $\theta$, l'angle opposé au côté de 15 km.\rep{40pt}{$\cos\theta=\frac{15^2-10^2-16{,}5^2}{-2(10)(16{,}5)}$\par $\theta\approx63{,}5^\circ$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Résoudre un triangle]
+Dans le triangle acutangle $DEF$, $d=4{,}9$ cm, $f=6{,}2$ cm et $\angle E=64^\circ$. Résous le triangle $DEF$.
+\rep{90pt}{$e^2=4{,}9^2+6{,}2^2-2(4{,}9)(6{,}2)\cos64^\circ$ ; \ $e\approx5{,}98$ cm\par
+$\cos F=\frac{6{,}2^2-4{,}9^2-e^2}{-2(4{,}9)(e)}$ ; \ $F\approx68{,}6^\circ$\par
+$D=180^\circ-64^\circ-F\approx47{,}4^\circ$}
+\end{exemple}
+
+\end{document}

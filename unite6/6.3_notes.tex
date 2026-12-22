@@ -1,0 +1,89 @@
+\documentclass{mmebernatchez}
+\lecon{6.3}\titrelecon{Trouver la longueur d'un côté à l'aide de la trigonométrie}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Rappel : SOHCAHTOA]
+$\sin\theta=\dfrac{\text{opposé}}{\text{hypoténuse}}$ \qquad $\cos\theta=\dfrac{\text{adjacent}}{\text{hypoténuse}}$ \qquad $\tan\theta=\dfrac{\text{opposé}}{\text{adjacent}}$\par\smallskip
+Par exemple, $\sin30^\circ=\frac12$ parce que tous les triangles rectangles qui ont un angle de $30^\circ$ sont semblables : le rapport $\frac{\text{opposé}}{\text{hypoténuse}}$ vaut toujours $\frac12$. Les côtés ne mesurent pas forcément 1 et 2 ; seul le rapport est connu.\par\smallskip
+\textbf{Notation :} on nomme les sommets (et leurs angles) avec des lettres majuscules, et le côté opposé à un angle avec la même lettre en minuscule.
+\end{aretenir}
+
+\begin{aretenir}
+Si on connaît un angle d'un triangle rectangle, la calculatrice donne la valeur d'un rapport de côtés. Si on connaît aussi la longueur d'un côté, on peut trouver l'autre côté.
+\end{aretenir}
+
+\begin{exemple}[Trouver le côté $b$]
+Trouve la longueur du côté $b$ dans chaque triangle.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,2.85)--cycle;
+\node at (-0.3,-0.12) {$B$};
+\node[font=\scriptsize] at (0.51,0.21) {40°};
+\node[font=\scriptsize] at (3.68,1.54) {$b$};
+\node at (3.65,-0.21) {$C$};
+\node[font=\scriptsize] at (1.47,1.62) {8};
+\node at (3.56,3.13) {$A$};
+\node[font=\scriptsize] at (1.55,-0.26) {$a$};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Triangle rectangle en $C$ ; $AB=8$ ; $\angle B=40^\circ$.\rep{50pt}{$b$ est opposé à $40^\circ$ ; 8 est l'hypoténuse.\par $\sin40^\circ=\frac b8$ ; \ $b=8\sin40^\circ\approx5{,}14$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,1.81)--cycle;
+\node at (-0.31,-0.08) {$C$};
+\node[font=\scriptsize] at (0.53,0.14) {28°};
+\node[font=\scriptsize] at (3.69,0.98) {$a$};
+\node at (3.68,-0.15) {$A$};
+\node[font=\scriptsize] at (1.44,1.04) {9,2};
+\node at (3.62,2.04) {$B$};
+\node[font=\scriptsize] at (1.49,-0.22) {$b$};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Triangle rectangle en $A$ ; $BC=9{,}2$ ; $\angle C=28^\circ$.\rep{50pt}{$b$ est adjacent à $28^\circ$ ; 9,2 est l'hypoténuse.\par $\cos28^\circ=\frac b{9{,}2}$ ; \ $b=9{,}2\cos28^\circ\approx8{,}12$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Trouver $x$]
+Trouve $x$ dans chaque triangle.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,1.96)--cycle;
+\node[font=\scriptsize] at (0.53,0.15) {30°};
+\node[font=\scriptsize] at (1.44,1.13) {$x$};
+\node[font=\scriptsize] at (1.5,-0.23) {20};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a)\rep{40pt}{$\cos30^\circ=\frac{20}x$ ; \ $x=\frac{20}{\cos30^\circ}\approx23{,}09$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,0.91)--cycle;
+\node[font=\scriptsize] at (0.55,0.07) {15°};
+\node[font=\scriptsize] at (3.7,0.5) {$x$};
+\node[font=\scriptsize] at (1.44,-0.14) {3,8};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b)\rep{40pt}{$\tan15^\circ=\frac x{3{,}8}$ ; \ $x=3{,}8\tan15^\circ\approx1{,}02$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Résoudre un triangle]
+Résous le triangle. \emph{(Résoudre un triangle, c'est trouver tous les côtés et tous les angles inconnus.)}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.6,0)--(3.6,2.81)--cycle;
+\node at (-0.3,-0.12) {$B$};
+\node[font=\scriptsize] at (0.51,0.2) {38°};
+\node[font=\scriptsize] at (3.88,1.52) {12};
+\node at (3.85,-0.2) {$C$};
+\node[font=\scriptsize] at (1.56,1.59) {$c$};
+\node at (3.77,3.08) {$A$};
+\node[font=\scriptsize] at (1.64,-0.25) {$a$};
+\draw (3.6,0.2)--(3.4,0.2)--(3.4,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}Triangle rectangle en $C$ ; $AC=12$ ; $\angle B=38^\circ$.\rep{80pt}{$\angle A=90^\circ-38^\circ=52^\circ$\par $\tan38^\circ=\frac{12}a$ ; $a=\frac{12}{\tan38^\circ}\approx15{,}36$\par $\sin38^\circ=\frac{12}c$ ; $c=\frac{12}{\sin38^\circ}\approx19{,}49$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Un cerf-volant]
+Maya a déroulé 40 m de corde de son cerf-volant. La corde forme un angle de $72^\circ$ avec le sol. Trouve la hauteur du cerf-volant, au mètre près.\par\medskip
+\noindent\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(0.62,0)--(0.62,1.9)--cycle;
+\node[font=\scriptsize] at (0.3,0.46) {72°};
+\node[font=\scriptsize] at (0.78,1.2) {$h$};
+\node[font=\scriptsize] at (0.22,1.24) {40 m};
+\draw (0.62,0.2)--(0.42,0.2)--(0.42,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.66\linewidth}\vspace{0pt}\rep{50pt}{$\sin72^\circ=\frac h{40}$ ; \ $h=40\sin72^\circ\approx38{,}04$\par Le cerf-volant est à environ 38 m de hauteur.}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\end{document}

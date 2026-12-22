@@ -1,0 +1,91 @@
+\documentclass{mmebernatchez}
+\lecon{6.4}\titrelecon{Trouver la mesure d'un angle à l'aide de la trigonométrie}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\partie{A}{Les fonctions trigonométriques réciproques}
+
+\begin{aretenir}
+$\sin$, $\cos$ et $\tan$ reçoivent un \blanc{1.6cm}{angle} et donnent un \blanc{1.6cm}{rapport}.\par
+Par exemple, $\sin30^\circ=0{,}5$.\par\smallskip
+$\sin^{-1}$, $\cos^{-1}$ et $\tan^{-1}$ reçoivent un \blanc{1.6cm}{rapport} et donnent un \blanc{1.6cm}{angle}.\par
+Par exemple, si $\sin\theta=\frac12$, alors $\theta=\sin^{-1}\left(\frac12\right)=30^\circ$ (on lit : « l'arc sinus de un demi est 30 degrés »).\par\smallskip
+\textbf{Attention :} le $-1$ de $\sin^{-1}$ n'est pas un exposant. Il indique la fonction réciproque, qui fait l'opération contraire, comme la soustraction défait l'addition. Ce n'est pas $\frac1{\sin}$.
+\end{aretenir}
+
+\partie{B}{Trouver un angle}
+
+\begin{exemple}[Trouver $\theta$]
+a) $\sin\theta=\frac{10}{27}$ \qquad b) $\cos\theta=0{,}25$
+\rep{30pt}{a) $\theta=\sin^{-1}\left(\frac{10}{27}\right)\approx21{,}74^\circ$ \qquad b) $\theta=\cos^{-1}(0{,}25)\approx75{,}52^\circ$}
+\end{exemple}
+
+\begin{aretenir}[Conseil]
+Pour trouver un angle avec SOHCAHTOA, choisis le rapport selon les côtés connus. Nomme d'abord l'opposé, l'adjacent et l'hypoténuse par rapport à l'angle cherché.
+\end{aretenir}
+
+\begin{exemple}[Trouver l'angle indiqué]
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(3.4,1.81)--cycle;
+\node[font=\scriptsize] at (0.53,0.14) {$\theta$};
+\node[font=\scriptsize] at (3.69,0.98) {8 cm};
+\node[font=\scriptsize] at (1.44,1.05) {17 cm};
+\draw (3.4,0.2)--(3.2,0.2)--(3.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Trouve $\theta$.\rep{40pt}{$\sin\theta=\frac8{17}$ ; \ $\theta=\sin^{-1}\left(\frac8{17}\right)\approx28{,}07^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(0,1.5)--(2.4,1.5)--cycle;
+\node at (-0.2,-0.25) {$A$};
+\node[font=\scriptsize] at (0.34,0.43) {?};
+\node[font=\scriptsize] at (1.39,1.73) {8 cm};
+\node at (-0.27,1.67) {$B$};
+\node at (2.71,1.6) {$C$};
+\node[font=\scriptsize] at (-0.29,0.66) {5 cm};
+\draw (0.2,1.5)--(0.2,1.3)--(0,1.3);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Trouve $\angle A$ (triangle rectangle en $B$ ; $AB=5$ cm ; $BC=8$ cm).\rep{40pt}{$\tan A=\frac85$ ; \ $A=\tan^{-1}\left(\frac85\right)\approx57{,}99^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0.89,0)--(0,0)--(0,2.28)--cycle;
+\node at (1.09,-0.25) {$C$};
+\node[font=\scriptsize] at (0.55,0.43) {?};
+\node at (-0.12,-0.3) {$B$};
+\node[font=\scriptsize] at (0.55,1.42) {11 cm};
+\node at (-0.06,2.59) {$A$};
+\node[font=\scriptsize] at (0.5,-0.29) {4 cm};
+\draw (0,0.2)--(0.2,0.2)--(0.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Trouve $\angle C$ (triangle rectangle en $B$ ; $AC=11$ cm ; $BC=4$ cm).\rep{40pt}{$\cos C=\frac4{11}$ ; \ $C=\cos^{-1}\left(\frac4{11}\right)\approx68{,}68^\circ$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (3.4,0)--(0,0)--(0,2.86)--cycle;
+\node[font=\scriptsize] at (2.89,0.21) {$\theta$};
+\node[font=\scriptsize] at (-0.28,1.55) {3,8};
+\node[font=\scriptsize] at (1.93,1.62) {5,9};
+\draw (0,0.2)--(0.2,0.2)--(0.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}d) Trouve $\theta$.\rep{40pt}{$\sin\theta=\frac{3{,}8}{5{,}9}$ ; \ $\theta\approx40{,}10^\circ$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\partie{C}{Résoudre un triangle}
+
+\begin{exemple}[Résoudre un triangle]
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (3.6,0)--(0,0)--(0,2.08)--cycle;
+\node at (3.91,-0.09) {$A$};
+\node[font=\scriptsize] at (3.07,0.15) {30°};
+\node[font=\scriptsize] at (-0.29,1.12) {$a$};
+\node at (-0.28,-0.16) {$B$};
+\node[font=\scriptsize] at (2.06,1.19) {$b$};
+\node at (-0.21,2.32) {$C$};
+\node[font=\scriptsize] at (2,-0.23) {20};
+\draw (0,0.2)--(0.2,0.2)--(0.2,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}a) Résous $\Delta  ABC$ (rectangle en $B$ ; $AB=20$ ; $\angle A=30^\circ$).\rep{70pt}{$\angle C=60^\circ$\par $\tan30^\circ=\frac a{20}$ ; $a\approx11{,}55$\par $\cos30^\circ=\frac{20}b$ ; $b\approx23{,}09$}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.6,0)--(3.6,2.82)--cycle;
+\node at (-0.3,-0.12) {$D$};
+\node[font=\scriptsize] at (3.88,1.52) {11,2};
+\node at (3.85,-0.2) {$E$};
+\node[font=\scriptsize] at (1.56,1.59) {$e$};
+\node at (3.77,3.09) {$F$};
+\node[font=\scriptsize] at (1.64,-0.25) {14,3};
+\draw (3.6,0.2)--(3.4,0.2)--(3.4,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}b) Résous $\Delta  DEF$ (rectangle en $E$ ; $DE=14{,}3$ ; $EF=11{,}2$).\rep{70pt}{$e=\sqrt{14{,}3^2+11{,}2^2}\approx18{,}16$\par $\tan D=\frac{11{,}2}{14{,}3}$ ; $D\approx38{,}07^\circ$\par $F=90^\circ-D\approx51{,}93^\circ$}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\end{document}

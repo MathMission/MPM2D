@@ -1,0 +1,127 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Les triangles semblables}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}
+Des figures \textbf{isométriques} (congruentes) ont exactement la même forme \textbf{et} la même taille.\par
+Des figures \textbf{semblables} ont la même forme, mais des tailles différentes.
+\end{aretenir}
+
+\partie{A}{Les propriétés des triangles semblables}
+
+\noindent\begin{minipage}[t]{0.55\linewidth}
+Si $\Delta  ABC\sim\Delta  DEF$ :
+\begin{itemize}[itemsep=1pt]
+\item les angles correspondants sont égaux :\par $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$ ;
+\item les rapports des côtés correspondants sont égaux :\par $\dfrac{AB}{DE}=\dfrac{BC}{EF}=\dfrac{AC}{DF}$.
+\end{itemize}
+Dans la figure : $53{,}1^\circ=53{,}1^\circ$, $90^\circ=90^\circ$, $36{,}9^\circ=36{,}9^\circ$\par
+et $\dfrac36=\dfrac48=\dfrac5{10}=\dfrac12$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}
+\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(1.14,0)--(1.14,1.52)--cycle;
+\node at (-0.27,-0.18) {$A$};
+\node[font=\scriptsize] at (0.46,0.31) {53,1°};
+\node[font=\scriptsize] at (1.39,0.93) {4};
+\node at (1.33,-0.26) {$B$};
+\node[font=\scriptsize] at (0.39,1) {5};
+\node at (1.25,1.82) {$C$};
+\node[font=\scriptsize] at (0.46,-0.28) {3};
+\draw (1.14,0.2)--(0.94,0.2)--(0.94,0);
+\end{tikzpicture}\quad\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.28,0)--(2.28,3.04)--cycle;
+\node at (-0.27,-0.18) {$D$};
+\node[font=\scriptsize] at (0.46,0.31) {53,1°};
+\node[font=\scriptsize] at (2.53,1.69) {8};
+\node at (2.47,-0.26) {$E$};
+\node[font=\scriptsize] at (0.96,1.76) {10};
+\node at (2.39,3.34) {$F$};
+\node[font=\scriptsize] at (1.03,-0.28) {6};
+\draw (2.28,0.2)--(2.08,0.2)--(2.08,0);
+\end{tikzpicture}
+\end{minipage}
+
+\partie{B}{Démontrer que des triangles sont semblables}
+
+\begin{aretenir}[Trois façons de démontrer que deux triangles sont semblables]
+\begin{enumerate}[itemsep=1pt]
+\item \textbf{Angle-angle (AA) :} deux paires d'angles sont égales. (Si deux paires d'angles sont égales, la troisième l'est aussi.)
+\item \textbf{Côté-côté-côté (CCC) :} les rapports des trois paires de côtés sont égaux.
+\item \textbf{Côté-angle-côté (CAC) :} deux rapports de côtés sont égaux et l'angle compris entre ces côtés est égal.
+\end{enumerate}
+\emph{Remarque :} dans l'énoncé de similitude, l'ordre des sommets doit indiquer les paires d'angles égaux et de côtés correspondants.
+\end{aretenir}
+
+\begin{exemple}[Démontrer la similitude]
+Démontre que les triangles sont semblables.\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}a)\ \begin{tikzpicture}[scale=0.55]\draw[thick] (0,0)--(6,0)--(0,4)--cycle;\draw[thick] (2.4,0)--(2.4,2.4);\draw (0,0.25)--(0.25,0.25)--(0.25,0);\draw (2.4,0.25)--(2.65,0.25)--(2.65,0);
+\node[below left] at (0,0){$E$};\node[below right] at (6,0){$A$};\node[above] at (0,4){$D$};\node[below] at (2.4,0){$C$};\node[above right] at (2.4,2.4){$B$};\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}$BC\perp EA$ et $DE\perp EA$.\rep{50pt}{$\Delta  EAD\sim\Delta  CAB$ (AA)\par $\angle E=\angle C=90^\circ$ ; $\angle A$ est commun.}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}b)\ \begin{tikzpicture}[scale=0.55]\draw[thick] (0,0)--(4,0)--(1,4)--(5,4)--cycle;\node[below left] at (0,0){$A$};\node[below right] at (4,0){$B$};\node[above left] at (1,4){$E$};\node[above right] at (5,4){$D$};\node[right] at (2.4,2.1){$C$};\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}$AB\parallel ED$ ; les segments $AD$ et $BE$ se coupent en $C$.\rep{60pt}{$\Delta  EDC\sim\Delta  BAC$ (AA)\par $\angle E=\angle B$ et $\angle D=\angle A$ (angles alternes-internes) ; $\angle ECD=\angle BCA$ (angles opposés par le sommet).}\end{minipage}\par\medskip
+\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(1.4,0)--(1.4,1.05)--cycle;
+\node at (-0.3,-0.11) {$A$};
+\node[font=\scriptsize] at (1.68,0.63) {3};
+\node at (1.66,-0.19) {$B$};
+\node[font=\scriptsize] at (0.46,0.71) {5};
+\node at (1.58,1.32) {$C$};
+\node[font=\scriptsize] at (0.53,-0.25) {4};
+\draw (1.4,0.2)--(1.2,0.2)--(1.2,0);
+\end{tikzpicture}\ \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.6,0)--(2.6,1.95)--cycle;
+\node at (-0.3,-0.11) {$E$};
+\node[font=\scriptsize] at (2.88,1.08) {15};
+\node at (2.86,-0.19) {$C$};
+\node[font=\scriptsize] at (1.06,1.16) {25};
+\node at (2.78,2.22) {$D$};
+\node[font=\scriptsize] at (1.13,-0.25) {20};
+\draw (2.6,0.2)--(2.4,0.2)--(2.4,0);
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.54\linewidth}\vspace{0pt}c) Utilise les mesures données.\rep{60pt}{$\frac{DE}{AB}=\frac{20}4=5$ \quad $\frac{DC}{BC}=\frac{15}3=5$ \quad $\frac{CE}{AC}=\frac{25}5=5$\par $\Delta  ECD\sim\Delta  ACB$ (CCC)}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\partie{C}{Résoudre des problèmes avec des triangles semblables}
+
+\begin{exemple}[La largeur d'une rivière]
+Pour mesurer la largeur d'une rivière, Naomi repère un saule et un érable situés directement l'un en face de l'autre, sur les rives opposées. À l'aide d'un troisième arbre, le sumac, elle plante deux piquets, $A$ et $B$, et prend les mesures indiquées. Trouve la largeur de la rivière.\par\medskip
+\noindent\begin{minipage}[t]{0.50\linewidth}\vspace{0pt}\begin{tikzpicture}[scale=0.32]
+\draw[bleu!60,thick] (-3,6) .. controls (2,7) and (6,5.5) .. (12,6.5);\draw[bleu!60,thick] (-3,0.4) .. controls (2,0.8) and (6,-0.3) .. (12,0.3);
+\coordinate (S) at (0,0);\coordinate (B) at (3,0);\coordinate (M) at (11,0);\coordinate (W) at (11,6);\coordinate (A) at (3,-2.2);
+\draw[thick] (S)--(M)--(W)--cycle;\draw[thick] (S)--(A)--(B);
+\fill (S) circle (3pt) node[left,font=\scriptsize]{Sumac};\fill (M) circle (3pt) node[below right,font=\scriptsize]{Érable};\fill (W) circle (3pt) node[right,font=\scriptsize]{Saule};
+\node[below,font=\scriptsize] at (A){$A$};\node[above,font=\scriptsize] at (B){$B$};
+\node[font=\scriptsize,above] at (1.5,0){9,3 m};\node[font=\scriptsize,below] at (7,0){24 m};\node[font=\scriptsize,left] at (0.6,-1.3){8,4 m};\node[font=\scriptsize,right] at (11,3){$x$};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}$SB=9{,}3$ m ; $AS=8{,}4$ m ; $BM=24$ m ; $AB\parallel$ à la droite érable–saule.\rep{90pt}{$\angle SBA=\angle WBM$ (opposés par le sommet) ; angles droits ; donc $\Delta  BSA\sim\Delta  BMW$ (AA).\par $\frac{SA}{MW}=\frac{BS}{BM}$ : \ $\frac{8{,}4}{x}=\frac{9{,}3}{24}$ \par $x=\frac{8{,}4\times24}{9{,}3}\approx21{,}7$ m}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Trouver des longueurs]
+Les triangles sont semblables : $\Delta  ABC\sim\Delta  DEF$. Trouve les longueurs inconnues.\par\medskip
+\noindent\begin{minipage}[t]{0.50\linewidth}\vspace{0pt}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(1.8,0)--(0.68,1.18)--cycle;
+\node at (-0.29,-0.14) {$B$};
+\node[font=\scriptsize] at (1.51,0.72) {6 cm};
+\node at (2.1,-0.12) {$C$};
+\node[font=\scriptsize] at (0.06,0.7) {4 cm};
+\node at (0.62,1.5) {$A$};
+\node[font=\scriptsize] at (0.95,-0.3) {7 cm};
+\end{tikzpicture}\quad\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.4,0)--(1.29,2.23)--cycle;
+\node at (-0.29,-0.14) {$E$};
+\node[font=\scriptsize] at (2.62,1.25) {12 cm};
+\node at (3.7,-0.12) {$F$};
+\node[font=\scriptsize] at (0.37,1.23) {$f$};
+\node at (1.23,2.55) {$D$};
+\node[font=\scriptsize] at (1.75,-0.3) {$d$};
+\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}$AB=4$ cm, $BC=7$ cm, $AC=6$ cm ; $DF=12$ cm.\rep{60pt}{$\frac{AB}{DE}=\frac{AC}{DF}=\frac{BC}{EF}$ : \ $\frac4f=\frac6{12}=\frac7d$\par $f=8$ cm \quad $d=14$ cm}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\begin{exemple}[Trouver $x$]
+\noindent\begin{minipage}[t]{0.36\linewidth}\vspace{0pt}\begin{tikzpicture}[scale=0.42]\coordinate (A) at (3,8);\coordinate (B) at (0,0);\coordinate (C) at (6,0);\coordinate (E) at (1.8,4.8);\coordinate (D) at (4.2,4.8);
+\draw[thick] (A)--(B)--(C)--cycle;\draw[thick] (E)--(D);\node[above] at (A){$A$};\node[below left] at (B){$B$};\node[below right] at (C){$C$};\node[left] at (E){$E$};\node[right] at (D){$D$};
+\node[font=\scriptsize,left] at (2.3,6.5){6 cm};\node[font=\scriptsize,above] at (3,4.8){4 cm};\node[font=\scriptsize,below] at (3,0){10 cm};\node[font=\scriptsize,left] at (0.9,2.4){$x$};\end{tikzpicture}\end{minipage}\hfill\begin{minipage}[t]{0.60\linewidth}\vspace{0pt}$ED\parallel BC$ ; $AE=6$ cm ; $ED=4$ cm ; $BC=10$ cm ; $x=EB$.\rep{80pt}{$\angle AED=\angle ABC$ (angles correspondants), $\angle A$ commun : $\Delta  AED\sim\Delta  ABC$.\par $\frac{AE}{AB}=\frac{ED}{BC}$ : \ $\frac6{x+6}=\frac4{10}$ \par $60=4x+24$ ; $x=9$ cm}\end{minipage}\par\medskip
+
+\end{exemple}
+
+\end{document}
