@@ -1,0 +1,83 @@
+\documentclass{mmebernatchez}
+\lecon{2.2}\titrelecon{La médiane, la médiatrice et la hauteur}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\newcommand{\tri}[1]{\begin{tikzpicture}[scale=0.62]\coordinate (A) at (0,0);\coordinate (B) at (1.6,2.8);\coordinate (C) at (4,0.4);
+\draw[thick] (A)--(B)--(C)--cycle;\node[left] at (A){\small A};\node[above] at (B){\small B};\node[right] at (C){\small C};#1\end{tikzpicture}}
+
+\begin{aretenir}[La médiane]
+\begin{minipage}[t]{0.68\linewidth}
+Une \textbf{médiane} d'un triangle est le segment qui joint un sommet au \blanc{2.4cm}{point milieu} du côté opposé.\par\smallskip
+\textbf{Équation de la médiane issue d'un sommet :}
+\begin{enumerate}[itemsep=0pt]
+\item Trouve le point milieu du côté opposé.
+\item Trouve la pente de la droite qui passe par le sommet et ce point milieu.
+\item Calcule l'ordonnée à l'origine.
+\item Écris l'équation de la droite.
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\linewidth}\vspace{0pt}
+\tri{\coordinate (M) at (2.8,1.6);\fill (M) circle (2pt);\draw[reponse,thick] (A)--(M);\node[reponse,font=\scriptsize,below right] at (1.2,0.8){médiane};}
+\end{minipage}
+\end{aretenir}
+
+\begin{aretenir}[La médiatrice]
+\begin{minipage}[t]{0.68\linewidth}
+La \textbf{médiatrice} d'un segment est la droite qui passe par son \blanc{2.4cm}{point milieu} et qui lui est \blanc{2.6cm}{perpendiculaire}.\par\smallskip
+\textbf{Équation de la médiatrice de $BC$ :}
+\begin{enumerate}[itemsep=0pt]
+\item Trouve le point milieu de $BC$.
+\item Trouve la pente de $BC$.
+\item Trouve la pente perpendiculaire (l'opposé de l'inverse).
+\item Avec cette pente et le point milieu, calcule l'ordonnée à l'origine.
+\item Écris l'équation de la médiatrice.
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\linewidth}\vspace{0pt}
+\tri{\coordinate (M) at (2.8,1.6);\fill (M) circle (2pt);\draw[reponse,thick] ($(M)!1.6cm!90:(C)$)--($(M)!1.6cm!-90:(C)$);}
+\end{minipage}
+\end{aretenir}
+
+\begin{aretenir}[La hauteur]
+\begin{minipage}[t]{0.68\linewidth}
+Une \textbf{hauteur} d'un triangle est le segment issu d'un sommet qui est \blanc{2.6cm}{perpendiculaire} au côté opposé.\par\smallskip
+\textbf{Équation de la hauteur issue d'un sommet :}
+\begin{enumerate}[itemsep=0pt]
+\item Trouve la pente du côté opposé au sommet.
+\item Trouve la pente perpendiculaire : c'est la pente de la hauteur.
+\item Avec cette pente et le sommet, calcule l'ordonnée à l'origine.
+\item Écris l'équation de la hauteur.
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\linewidth}\vspace{0pt}
+\tri{\draw[reponse,thick] (B)--($(A)!(B)!(C)$);}
+\end{minipage}
+\end{aretenir}
+
+\begin{exemple}[Médiane, médiatrice et hauteur]
+Le triangle $ABC$ a pour sommets $A(3\,;4)$, $B(-7\,;2)$ et $C(1\,;-4)$. Détermine une équation de :\par\medskip
+a) la médiane issue du sommet $C$
+\rep{70pt}{Milieu de $AB$ : $M\left(\frac{3-7}{2}\,;\frac{4+2}{2}\right)=(-2\,;3)$\par
+Pente de $CM$ : $m=\frac{3-(-4)}{-2-1}=-\frac73$\par
+$-4=-\frac73(1)+b$, donc $b=-\frac53$ \qquad $y=-\frac73x-\frac53$}
+b) la médiatrice de $AB$
+\rep{70pt}{Milieu de $AB$ : $(-2\,;3)$ \qquad $m_{AB}=\frac{2-4}{-7-3}=\frac15$, donc $m_\perp=-5$\par
+$3=-5(-2)+b$, donc $b=-7$ \qquad $y=-5x-7$}
+c) la hauteur issue du sommet $C$
+\rep{60pt}{La hauteur est perpendiculaire à $AB$ : $m=-5$\par
+$-4=-5(1)+b$, donc $b=1$ \qquad $y=-5x+1$}
+\end{exemple}
+
+\begin{exemple}[Une autre application]
+Le triangle $DEF$ a pour sommets $D(-1\,;5)$, $E(-2\,;-1)$ et $F(5\,;2)$. Détermine une équation de :\par\medskip
+a) la médiane issue du sommet $E$
+\rep{70pt}{Milieu de $DF$ : $\left(2\,;\frac72\right)$ \qquad $m=\frac{\frac72-(-1)}{2-(-2)}=\frac98$\par
+$-1=\frac98(-2)+b$, donc $b=\frac54$ \qquad $y=\frac98x+\frac54$}
+b) la médiatrice de $DF$
+\rep{70pt}{Milieu de $DF$ : $\left(2\,;\frac72\right)$ \qquad $m_{DF}=\frac{2-5}{5+1}=-\frac12$, donc $m_\perp=2$\par
+$\frac72=2(2)+b$, donc $b=-\frac12$ \qquad $y=2x-\frac12$}
+c) la hauteur issue du sommet $E$
+\rep{60pt}{Perpendiculaire à $DF$ : $m=2$ \qquad $-1=2(-2)+b$, donc $b=3$ \qquad $y=2x+3$}
+\end{exemple}
+
+\end{document}

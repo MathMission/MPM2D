@@ -1,0 +1,77 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{L'équation d'un cercle}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\cer}[2]{\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=3.6cm,height=3.6cm,xmin=-#1,xmax=#1,ymin=-#1,ymax=#1,ticklabel style={font=\tiny},axis equal image]#2\end{axis}\end{tikzpicture}}
+\begin{document}
+
+\begin{question}Détermine l'équation de chaque cercle.\par\smallskip
+a) \cer{8}{\draw[bleu,thick] (axis cs:0,0) circle[radius=6];\fill (axis cs:6,0) circle (1.8pt);}\qquad
+b) \cer{4}{\draw[bleu,thick] (axis cs:0,0) circle[radius=2.6458];\draw[thick] (axis cs:0,0)--(axis cs:1.32,2.29) node[midway,left,font=\tiny]{$\sqrt7$};}
+\rep{20pt}{a) $x^2+y^2=36$ \qquad b) $x^2+y^2=7$}
+\end{question}
+
+\begin{question}Donne le rayon de chaque cercle.\par
+a) $x^2+y^2=49$ \qquad b) $x^2+y^2=16$ \qquad c) $x^2+y^2=64$ \qquad d) $x^2+y^2=1{,}44$
+\rep{20pt}{a) 7 \quad b) 4 \quad c) 8 \quad d) 1,2}
+\end{question}
+
+\begin{question}Trouve l'équation du cercle centré à l'origine qui passe par chaque point.\par
+a) $(3\,;-4)$ \qquad b) $(-5\,;2)$
+\rep{30pt}{a) $r^2=9+16=25$ : $x^2+y^2=25$ \qquad b) $r^2=25+4=29$ : $x^2+y^2=29$}
+\end{question}
+
+\begin{question}Détermine si chaque point est sur le cercle $x^2+y^2=26$, à l'intérieur ou à l'extérieur.\par
+a) $(1\,;3)$ \qquad b) $(-4\,;6)$ \qquad c) $(1\,;5)$
+\rep{40pt}{a) $1+9=10<26$ : à l'intérieur \quad b) $16+36=52>26$ : à l'extérieur \quad c) $1+25=26$ : sur le cercle}
+\end{question}
+
+\begin{question}Le point $A(4\,;b)$ est situé sur le cercle $x^2+y^2=25$.\par
+a) Trouve la ou les valeurs possibles de $b$. \quad b) Utilise un graphique pour montrer que ce ou ces points sont sur le cercle.
+\grilledix[width=4.4cm,height=4.4cm]{\draw[reponse,thick] (axis cs:0,0) circle[radius=5];\pt{4,3}\pt{4,-3}}
+\rep{30pt}{a) $16+b^2=25$ ; $b^2=9$ ; $b=3$ ou $b=-3$ : les points $(4\,;3)$ et $(4\,;-3)$.}
+\end{question}
+
+\begin{question}a) Trace le cercle défini par $x^2+y^2=45$.\par
+b) Vérifie algébriquement que le segment qui joint $P(-3\,;6)$ et $Q(6\,;-3)$ est une corde du cercle (c'est-à-dire que $P$ et $Q$ sont sur le cercle).\par
+c) Trouve une équation de la forme $y=mx+b$ de la médiatrice de la corde $PQ$.
+\grilledix[width=4.4cm,height=4.4cm]{\draw[reponse,thick] (axis cs:0,0) circle[radius=6.708];\addplot[bleu,thick,mark=*] coordinates {(-3,6) (6,-3)};\droite{x}}
+\rep{70pt}{a) $r=\sqrt{45}\approx6{,}7$\par
+b) $P$ : $(-3)^2+6^2=9+36=45$ \checkmark \quad $Q$ : $6^2+(-3)^2=45$ \checkmark\par
+c) Milieu : $\left(\frac32\,;\frac32\right)$ ; $m_{PQ}=\frac{-3-6}{6+3}=-1$, donc $m_\perp=1$ ; $\frac32=\frac32+b$, $b=0$ ; \ $y=x$}
+\end{question}
+
+\begin{question}Détermine une équation de chaque cercle.\par
+a) centre $(4\,;3)$ et rayon 5 \qquad b) \cer{5}{\draw[bleu,thick] (axis cs:-1,2) circle[radius=3];\fill (axis cs:-1,2) circle (1.8pt);}
+\rep{30pt}{a) $(x-4)^2+(y-3)^2=25$ \qquad b) centre $(-1\,;2)$, rayon 3 : $(x+1)^2+(y-2)^2=9$}
+\end{question}
+
+\begin{question}Dans la figure, le petit cercle a pour équation $x^2+y^2=4$. Il est inscrit dans un carré, lui-même inscrit dans le grand cercle. Les deux cercles sont centrés à l'origine. Détermine l'équation du grand cercle.\par
+\begin{center}\begin{tikzpicture}[scale=0.55]
+\fill[green!50!black!60] (0,0) circle (2.83);\fill[white] (-2,-2) rectangle (2,2);\draw[thick] (-2,-2) rectangle (2,2);\fill[bleu!80] (0,0) circle (2);\draw[thick] (0,0) circle (2.83);
+\end{tikzpicture}\end{center}
+\rep{50pt}{Le carré a un côté de 4 (le diamètre du petit cercle). Le rayon du grand cercle est la demi-diagonale du carré : $\sqrt{2^2+2^2}=\sqrt8$.\par
+$x^2+y^2=8$}
+\end{question}
+
+\begin{question}a) Trace le cercle défini par $x^2+y^2=41$.\par
+b) Vérifie algébriquement que le segment qui joint $U(-4\,;5)$ et $V(-5\,;-4)$ est une corde de ce cercle.\par
+c) Détermine une équation de la droite qui passe par l'origine et qui est perpendiculaire à la corde $UV$.\par
+d) Vérifie que cette droite passe par le milieu de la corde.
+\grilledix[width=4.4cm,height=4.4cm]{\draw[reponse,thick] (axis cs:0,0) circle[radius=6.403];\addplot[bleu,thick,mark=*] coordinates {(-4,5) (-5,-4)};\droite{-x/9}}
+\rep{80pt}{b) $16+25=41$ \checkmark \quad $25+16=41$ \checkmark\par
+c) $m_{UV}=\frac{-4-5}{-5+4}=9$, donc $m_\perp=-\frac19$ ; par l'origine : $y=-\frac19x$\par
+d) Milieu de $UV$ : $\left(-\frac92\,;\frac12\right)$ ; $-\frac19\left(-\frac92\right)=\frac12$ \checkmark : la droite passe par le milieu.}
+\end{question}
+
+\begin{reponses}
+\item a) $x^2+y^2=36$ \ b) $x^2+y^2=7$
+\item a) 7 b) 4 c) 8 d) 1,2
+\item a) $x^2+y^2=25$ \ b) $x^2+y^2=29$
+\item a) à l'intérieur b) à l'extérieur c) sur le cercle
+\item a) $(4\,;3)$ et $(4\,;-3)$
+\item c) $y=x$
+\item a) $(x-4)^2+(y-3)^2=25$ \ b) $(x+1)^2+(y-2)^2=9$
+\item $x^2+y^2=8$
+\item c) $y=-\frac19x$ \ d) milieu $\left(-\frac92\,;\frac12\right)$
+\end{reponses}
+
+\end{document}

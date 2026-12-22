@@ -1,0 +1,47 @@
+\documentclass{mmebernatchez}
+\lecon{2.2}\titrelecon{La médiane, la médiatrice et la hauteur}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Le triangle $ABC$ a pour sommets $A(3\,;4)$, $B(-5\,;2)$ et $C(1\,;-4)$. Détermine une équation de :\par
+a) la médiane issue de $C$ \qquad b) la hauteur issue de $A$ \qquad c) la médiatrice de $AC$
+\rep{150pt}{a) Milieu de $AB$ : $(-1\,;3)$ ; $m=\frac{3+4}{-1-1}=-\frac72$ ; $-4=-\frac72(1)+b$, $b=-\frac12$ ; \ $y=-\frac72x-\frac12$\par
+b) $m_{BC}=\frac{-4-2}{1+5}=-1$, donc $m_\perp=1$ ; $4=3+b$, $b=1$ ; \ $y=x+1$\par
+c) Milieu de $AC$ : $(2\,;0)$ ; $m_{AC}=\frac{-4-4}{1-3}=4$, donc $m_\perp=-\frac14$ ; $0=-\frac14(2)+b$, $b=\frac12$ ; \ $y=-\frac14x+\frac12$}
+\end{question}
+
+\begin{question}Trace le triangle $JKL$ de sommets $J(-6\,;4)$, $K(-4\,;-5)$ et $L(6\,;1)$.\par
+a) Trace la médiane issue du sommet $J$, puis trouve son équation sous la forme $y=mx+b$.\par
+b) Trace la médiatrice de $KL$, puis trouve son équation sous la forme $y=mx+b$.
+\grilledix{\addplot[black,thick] coordinates {(-6,4) (-4,-5) (6,1) (-6,4)};\droite[reponse]{-6/7*x-8/7}\addplot[bleu,thick,domain=-10:10,samples=2]{-5/3*x-1/3};\pt[black]{1,-2}}
+\rep{90pt}{a) Milieu de $KL$ : $(1\,;-2)$ ; $m=\frac{-2-4}{1+6}=-\frac67$ ; $4=-\frac67(-6)+b$, $b=-\frac87$ ; \ $y=-\frac67x-\frac87$ \ (en rouge)\par
+b) $m_{KL}=\frac{1+5}{6+4}=\frac35$, donc $m_\perp=-\frac53$ ; $-2=-\frac53(1)+b$, $b=-\frac13$ ; \ $y=-\frac53x-\frac13$ \ (en bleu)}
+\end{question}
+
+\begin{question}Le triangle $KLM$ a pour sommets $K(2\,;2)$, $L(0\,;-2)$ et $M(4\,;0)$. Trace et détermine l'équation de :\par
+a) la médiane issue de $K$ \qquad b) la médiatrice de $KL$ \qquad c) la hauteur issue de $K$
+\rep{130pt}{a) Milieu de $LM$ : $(2\,;-1)$. Le sommet $K(2\,;2)$ a la même abscisse : la médiane est verticale, $x=2$.\par
+b) Milieu de $KL$ : $(1\,;0)$ ; $m_{KL}=\frac{-2-2}{0-2}=2$, donc $m_\perp=-\frac12$ ; $0=-\frac12(1)+b$, $b=\frac12$ ; \ $y=-\frac12x+\frac12$\par
+c) $m_{LM}=\frac{0+2}{4-0}=\frac12$, donc $m_\perp=-2$ ; $2=-2(2)+b$, $b=6$ ; \ $y=-2x+6$}
+\end{question}
+
+\begin{question}Un triangle a pour sommets $A(-4\,;2)$, $B(-2\,;-6)$ et $C(6\,;-2)$.\par
+a) Détermine la longueur de la médiane issue du sommet $A$. \quad b) Détermine une équation de la forme $y=mx+b$ de cette médiane.
+\rep{80pt}{Milieu de $BC$ : $(2\,;-4)$\par
+a) $\sqrt{(2+4)^2+(-4-2)^2}=\sqrt{72}=6\sqrt2$ unités\par
+b) $m=\frac{-4-2}{2+4}=-1$ ; $2=-1(-4)+b$, $b=-2$ ; \ $y=-x-2$}
+\end{question}
+
+\begin{question}Détermine une équation de la médiatrice du segment dont les extrémités sont $D(-3\,;5)$ et $M(7\,;-9)$.
+\rep{60pt}{Milieu : $(2\,;-2)$ ; $m=\frac{-9-5}{7+3}=-\frac75$, donc $m_\perp=\frac57$\par
+$-2=\frac57(2)+b$, $b=-\frac{24}7$ ; \ $y=\frac57x-\frac{24}7$}
+\end{question}
+
+\begin{reponses}
+\item a) $y=-\frac72x-\frac12$ \ b) $y=x+1$ \ c) $y=-\frac14x+\frac12$
+\item a) $y=-\frac67x-\frac87$ \ b) $y=-\frac53x-\frac13$
+\item a) $x=2$ \ b) $y=-\frac12x+\frac12$ \ c) $y=-2x+6$
+\item a) $6\sqrt2$ \ b) $y=-x-2$
+\item $y=\frac57x-\frac{24}7$
+\end{reponses}
+
+\end{document}

@@ -1,0 +1,60 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{L'équation d'un cercle}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Vocabulaire]
+Un \blanc{1.8cm}{cercle} est l'ensemble de tous les points situés à la même distance d'un point fixe, le centre.\par
+Le \blanc{1.8cm}{rayon} est la distance entre le centre du cercle et n'importe quel point du cercle.
+\end{aretenir}
+
+\begin{aretenir}[Équation d'un cercle]
+\begin{minipage}[t]{0.6\linewidth}
+\textbf{Cercle de centre $(h\,;k)$ et de rayon $r$ :}
+\[\rouge{(x-h)^2+(y-k)^2=r^2}\]
+\textbf{Cercle centré à l'origine $(0\,;0)$ :}
+\[\rouge{x^2+y^2=r^2}\]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.55]
+\draw[-{Stealth[length=3pt]}] (-0.5,0)--(5.2,0);\draw[-{Stealth[length=3pt]}] (0,-1)--(0,4.6);
+\draw[bleu,thick] (2.6,1.8) circle (2);\fill (2.6,1.8) circle (2.5pt) node[above right]{\scriptsize $(h\,;k)$};
+\draw[reponse,thick] (2.6,1.8)--++(-125:2) node[midway,left]{\scriptsize $r$};
+\end{tikzpicture}
+\end{minipage}
+\end{aretenir}
+
+\begin{exemple}[Écrire l'équation]
+Écris l'équation du cercle de centre $(0\,;0)$ dont le rayon est : \quad a) $3$ \qquad b) $\frac12$
+\rep{30pt}{a) $x^2+y^2=9$ \qquad b) $x^2+y^2=\frac14$}
+\end{exemple}
+
+\begin{exemple}[Trouver le rayon]
+Quel est le rayon du cercle défini par l'équation $x^2+y^2=36$ ?
+\rep{24pt}{$r^2=36$, donc $r=6$.}
+\end{exemple}
+
+\begin{exemple}[Un point du cercle]
+Un cercle centré à l'origine passe par le point $(5\,;3)$. Détermine son équation.
+\rep{40pt}{$r^2=5^2+3^2=34$ \qquad $x^2+y^2=34$}
+\end{exemple}
+
+\begin{exemple}[Intérieur, extérieur ou sur le cercle]
+Le point $(-5\,;9)$ est-il à l'intérieur, à l'extérieur ou sur le cercle $x^2+y^2=100$ ?\par\smallskip
+\emph{Truc :} si $x^2+y^2=r^2$, le point est \textbf{sur} le cercle ; si $x^2+y^2>r^2$, il est à l'\textbf{extérieur} ; si $x^2+y^2<r^2$, il est à l'\textbf{intérieur}.
+\rep{40pt}{$(-5)^2+9^2=25+81=106>100$ : le point est à l'extérieur du cercle.}
+\end{exemple}
+
+\begin{exemple}[Centre ailleurs qu'à l'origine]
+Détermine l'équation du cercle de centre $(3\,;4)$ et de rayon 8.
+\rep{30pt}{$(x-3)^2+(y-4)^2=64$}
+\end{exemple}
+
+\begin{exemple}[La plus courte distance]
+Détermine la plus courte distance entre le point $(10\,;7)$ et le cercle $x^2+y^2=49$.\par\smallskip
+\emph{Truc :} la plus courte distance se mesure le long de la droite qui passe par le centre du cercle.
+\rep{70pt}{Distance du centre $(0\,;0)$ au point : $\sqrt{10^2+7^2}=\sqrt{149}\approx12{,}21$\par
+Rayon : $r=7$\par
+Plus courte distance : $\sqrt{149}-7\approx5{,}21$ unités}
+\end{exemple}
+
+\end{document}

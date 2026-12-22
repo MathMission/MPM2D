@@ -1,0 +1,49 @@
+\documentclass{mmebernatchez}
+\lecon{2.4}\titrelecon{Les propriétés géométriques des figures}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Formules utiles]
+Point milieu : $M\left(\dfrac{x_1+x_2}{2}\,;\dfrac{y_1+y_2}{2}\right)$ \qquad
+Longueur : $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ \qquad
+Pente : $m=\dfrac{y_2-y_1}{x_2-x_1}$\par\smallskip
+Cercle centré à l'origine : $x^2+y^2=r^2$ \qquad Droites parallèles : pentes égales \qquad Droites perpendiculaires : pentes opposées et inverses
+\end{aretenir}
+
+\begin{exemple}[Les diagonales d'un parallélogramme]
+Vérifie que les diagonales du parallélogramme de sommets $P(-2\,;1)$, $Q(3\,;3)$, $R(4\,;-1)$ et $S(-1\,;-3)$ se coupent en leur milieu.
+\rep{60pt}{Milieu de $PR$ : $\left(\frac{-2+4}{2}\,;\frac{1-1}{2}\right)=(1\,;0)$ \qquad Milieu de $QS$ : $\left(\frac{3-1}{2}\,;\frac{3-3}{2}\right)=(1\,;0)$\par
+Les deux diagonales ont le même milieu : elles se coupent en leur milieu.}
+\end{exemple}
+
+\begin{exemple}[Le segment des milieux]
+Les sommets d'un triangle sont $A(-3\,;6)$, $B(1\,;-6)$ et $C(5\,;2)$. $M$ est le milieu de $AB$ et $N$ est le milieu de $AC$. Vérifie que :\par
+a) $MN$ est parallèle à $BC$ \qquad b) $MN$ mesure la moitié de $BC$
+\rep{90pt}{$M(-1\,;0)$ \qquad $N(1\,;4)$\par
+a) $m_{MN}=\frac{4-0}{1+1}=2$ \qquad $m_{BC}=\frac{2+6}{5-1}=2$ : pentes égales, donc $MN\parallel BC$.\par
+b) $MN=\sqrt{4+16}=\sqrt{20}=2\sqrt5$ \qquad $BC=\sqrt{16+64}=\sqrt{80}=4\sqrt5$ : $MN=\frac12BC$.}
+\end{exemple}
+
+\begin{exemple}[Le centre du cercle circonscrit]
+Le triangle $DEF$ a pour sommets $D(4\,;2)$, $E(-6\,;4)$ et $F(-2\,;-4)$. Détermine les coordonnées du centre du cercle circonscrit au triangle. C'est le point d'intersection des médiatrices des côtés.
+\rep{130pt}{Médiatrice de $DE$ : milieu $(-1\,;3)$ ; $m_{DE}=\frac{4-2}{-6-4}=-\frac15$, donc $m_\perp=5$ ; $y=5x+8$\par
+Médiatrice de $EF$ : milieu $(-4\,;0)$ ; $m_{EF}=\frac{-4-4}{-2+6}=-2$, donc $m_\perp=\frac12$ ; $y=\frac12x+2$\par
+Intersection : $5x+8=\frac12x+2$ ; $\frac92x=-6$ ; $x=-\frac43$ ; $y=\frac12\left(-\frac43\right)+2=\frac43$\par
+Le centre du cercle circonscrit est $\left(-\frac43\,;\frac43\right)$.}
+\end{exemple}
+
+\begin{exemple}[La médiatrice d'une corde]
+Le cercle $x^2+y^2=25$ a pour centre $O(0\,;0)$. Les points $A(-3\,;4)$ et $B(5\,;0)$ sont les extrémités de la corde $AB$. Vérifie que le centre du cercle est sur la médiatrice de la corde $AB$.
+\rep{80pt}{Milieu de $AB$ : $(1\,;2)$ \qquad $m_{AB}=\frac{0-4}{5+3}=-\frac12$, donc $m_\perp=2$\par
+$2=2(1)+b$, donc $b=0$ : la médiatrice est $y=2x$.\par
+Avec $O(0\,;0)$ : $0=2(0)$ \checkmark. Le centre est sur la médiatrice de la corde.}
+\end{exemple}
+
+\begin{exemple}[La distance entre un point et une droite]
+Trouve la distance entre le point $P(-1\,;3)$ et la droite $x+y-5=0$, au dixième près.\par\smallskip
+\emph{Étapes :} 1) Écris l'équation de la droite perpendiculaire à la droite donnée qui passe par le point. 2) Trouve le point d'intersection des deux droites. 3) Calcule la distance entre ce point et le point donné.
+\rep{110pt}{La droite donnée : $y=-x+5$, pente $-1$. Perpendiculaire : pente $1$ ; $3=1(-1)+b$, donc $y=x+4$.\par
+Intersection : $x+4=-x+5$ ; $x=\frac12$ ; $y=\frac92$ \qquad point $\left(\frac12\,;\frac92\right)$\par
+Distance : $\sqrt{\left(\frac32\right)^2+\left(\frac32\right)^2}=\sqrt{\frac92}=\frac{3\sqrt2}{2}\approx2{,}1$ unités}
+\end{exemple}
+
+\end{document}

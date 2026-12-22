@@ -1,0 +1,83 @@
+\documentclass{mmebernatchez}
+\lecon{2.1}\titrelecon{Le point milieu et la longueur d'un segment}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\newcommand{\petite}[1]{\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=3.4cm,height=3.4cm,xmin=-5,xmax=5,ymin=-6,ymax=5,xtick={-4,-2,...,4},ytick={-4,-2,...,4},minor xtick={-5,...,5},minor ytick={-6,...,5},ticklabel style={font=\tiny}]#1\end{axis}\end{tikzpicture}}
+\begin{document}
+
+\begin{question}Détermine les coordonnées du point milieu de chaque segment.\par\smallskip
+a) \petite{\addplot[bleu,thick,mark=*] coordinates {(-2,2) (3,2)};\node[font=\tiny,above] at (axis cs:-2,2){$E(-2\,;2)$};\node[font=\tiny,above] at (axis cs:3,2){$F(3\,;2)$};}\qquad
+b) \petite{\addplot[bleu,thick,mark=*] coordinates {(-4,3) (2,-5)};\node[font=\tiny,right] at (axis cs:-4,3){$C(-4\,;3)$};\node[font=\tiny,right] at (axis cs:2,-5){$D(2\,;-5)$};}
+\rep{20pt}{a) $\left(\frac12\,;2\right)$ \qquad b) $(-1\,;-1)$}
+\end{question}
+
+\begin{question}Détermine le point milieu du segment défini par chaque paire d'extrémités.\par
+\makebox[0.5\linewidth][l]{a) $J(5\,;7)$ et $K(3\,;9)$}\makebox[0.5\linewidth][l]{b) $L(-1\,;0)$ et $M(1\,;-6)$}\par
+\makebox[0.5\linewidth][l]{c) $A(5\,;9)$ et $B(-1\,;9)$}\makebox[0.5\linewidth][l]{d) $C(-7\,;8)$ et $D(-2\,;-9)$}\par
+\makebox[0.5\linewidth][l]{e) $E\left(-\frac19\,;-\frac12\right)$ et $F\left(\frac{14}9\,;\frac43\right)$}\makebox[0.5\linewidth][l]{f) $A\left(\frac53\,;1\right)$ et $B(0\,;2)$}\par
+\makebox[0.5\linewidth][l]{g) $G\left(-\frac32\,;-\frac13\right)$ et $H\left(\frac34\,;\frac35\right)$}\makebox[0.5\linewidth][l]{h) $M(6{,}6\,;8{,}52)$ et $N(-5{,}5\,;4{,}07)$}
+\rep{90pt}{a) $(4\,;8)$ \quad b) $(0\,;-3)$ \quad c) $(2\,;9)$ \quad d) $\left(-\frac92\,;-\frac12\right)$\par
+e) $\left(\frac{13}{18}\,;\frac5{12}\right)$ \quad f) $\left(\frac56\,;\frac32\right)$ \quad g) $\left(-\frac38\,;\frac2{15}\right)$ \quad h) $(0{,}55\,;6{,}295)$}
+\end{question}
+
+\begin{question}Les extrémités d'un diamètre d'un cercle sont $A(-5\,;-3)$ et $B(3\,;7)$. Trouve les coordonnées du centre du cercle.
+\rep{30pt}{Le centre est le milieu du diamètre : $(-1\,;2)$}
+\end{question}
+
+\begin{question}Une extrémité d'un diamètre d'un cercle centré à l'origine est $(-5\,;2)$. Trouve les coordonnées de l'autre extrémité.
+\rep{30pt}{L'origine est le milieu : l'autre extrémité est $(5\,;-2)$.}
+\end{question}
+
+\begin{question}Pour le segment $DE$, une extrémité est $D(6\,;5)$ et le point milieu est $M(4\,;2)$. Trouve les coordonnées de l'extrémité $E$.
+\rep{40pt}{$\frac{6+x}{2}=4$, donc $x=2$ ; \ $\frac{5+y}{2}=2$, donc $y=-1$ \qquad $E(2\,;-1)$}
+\end{question}
+
+\begin{question}Les extrémités de $AB$ sont $A(10\,;16)$ et $B(-6\,;-12)$. Trouve les coordonnées des points qui divisent le segment en quatre parties égales.
+\rep{50pt}{Milieu de $AB$ : $(2\,;2)$ ; milieu de $A$ et $(2\,;2)$ : $(6\,;9)$ ; milieu de $(2\,;2)$ et $B$ : $(-2\,;-5)$\par
+Les points sont $(6\,;9)$, $(2\,;2)$ et $(-2\,;-5)$.}
+\end{question}
+
+\begin{question}Les extrémités de $PQ$ sont $P(3\,;-4)$ et $Q(11\,;c)$. Le point milieu de $PQ$ est $M(d\,;3)$. Trouve les valeurs de $c$ et de $d$.
+\rep{40pt}{$d=\frac{3+11}{2}=7$ \qquad $\frac{-4+c}{2}=3$, donc $c=10$}
+\end{question}
+
+\begin{question}Trouve la longueur exacte du segment qui joint $G(4\,;3)$ et $H(2\,;-2)$.
+\rep{30pt}{$GH=\sqrt{(2-4)^2+(-2-3)^2}=\sqrt{4+25}=\sqrt{29}$}
+\end{question}
+
+\begin{question}Calcule la longueur exacte du segment défini par chaque paire d'extrémités.\par
+\makebox[0.33\linewidth][l]{a) $A(-6\,;-2)$ et $B(4\,;3)$}\makebox[0.33\linewidth][l]{b) $C(-2\,;0)$ et $D(7\,;-3)$}\makebox[0.33\linewidth][l]{c) $E(-5\,;-6)$ et $F(-1\,;-2)$}\par
+\makebox[0.33\linewidth][l]{d) $G(0\,;5)$ et $H(8\,;-1)$}\makebox[0.33\linewidth][l]{e) $(-5\,;6)$ et $(3\,;-2)$}\makebox[0.33\linewidth][l]{f) $\left(-\frac34\,;-\frac25\right)$ et $\left(\frac14\,;\frac35\right)$}
+\rep{60pt}{a) $\sqrt{125}=5\sqrt5$ \quad b) $\sqrt{90}=3\sqrt{10}$ \quad c) $\sqrt{32}=4\sqrt2$ \quad d) $\sqrt{100}=10$ \quad e) $\sqrt{128}=8\sqrt2$ \quad f) $\sqrt{1+1}=\sqrt2$}
+\end{question}
+
+\begin{question}Sur le plan de sa ville, la maison de Jordan a pour coordonnées $(8\,;1)$. Les deux écoles secondaires sont situées en $(0\,;5)$ et en $(6\,;11)$. Quelle école est la plus proche de la maison de Jordan ?
+\rep{40pt}{Vers $(0\,;5)$ : $\sqrt{64+16}=\sqrt{80}\approx8{,}94$ \qquad Vers $(6\,;11)$ : $\sqrt{4+100}=\sqrt{104}\approx10{,}20$\par
+L'école située en $(0\,;5)$ est la plus proche.}
+\end{question}
+
+\begin{question}Les sommets du triangle $ABC$ sont $A(2\,;5)$, $B(-6\,;-1)$ et $C(10\,;-1)$.\par
+a) Détermine la longueur de chaque côté. \quad b) Quel est le périmètre du triangle ? \quad c) Classe le triangle.
+\rep{60pt}{a) $AB=\sqrt{64+36}=10$ \quad $AC=\sqrt{64+36}=10$ \quad $BC=16$\par
+b) $10+10+16=36$ unités \quad c) isocèle}
+\end{question}
+
+\begin{question}Un cercle a un diamètre dont les extrémités sont $R(-4\,;6)$ et $T(10\,;-8)$.\par
+a) Trouve la longueur exacte de ce diamètre. \quad b) Trouve la longueur du rayon, au dixième près.
+\rep{40pt}{a) $\sqrt{14^2+14^2}=\sqrt{392}=14\sqrt2$ \quad b) $r=7\sqrt2\approx9{,}9$ unités}
+\end{question}
+
+\begin{reponses}
+\item a) $\left(\frac12\,;2\right)$ \ b) $(-1\,;-1)$
+\item a) $(4\,;8)$ b) $(0\,;-3)$ c) $(2\,;9)$ d) $\left(-\frac92\,;-\frac12\right)$ e) $\left(\frac{13}{18}\,;\frac5{12}\right)$ f) $\left(\frac56\,;\frac32\right)$ g) $\left(-\frac38\,;\frac2{15}\right)$ h) $(0{,}55\,;6{,}295)$
+\item $(-1\,;2)$
+\item $(5\,;-2)$
+\item $(2\,;-1)$
+\item $(6\,;9)$, $(2\,;2)$, $(-2\,;-5)$
+\item $c=10$, $d=7$
+\item $\sqrt{29}$
+\item a) $5\sqrt5$ b) $3\sqrt{10}$ c) $4\sqrt2$ d) $10$ e) $8\sqrt2$ f) $\sqrt2$
+\item l'école en $(0\,;5)$
+\item a) $AB=AC=10$, $BC=16$ b) 36 unités c) isocèle
+\item a) $14\sqrt2$ b) $7\sqrt2\approx9{,}9$
+\end{reponses}
+
+\end{document}

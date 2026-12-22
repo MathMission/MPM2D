@@ -1,0 +1,62 @@
+\documentclass{mmebernatchez}
+\lecon{2.1}\titrelecon{Le point milieu et la longueur d'un segment}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{aretenir}[Le point milieu]
+\begin{minipage}[t]{0.62\linewidth}
+Pour trouver le \blanc{2.6cm}{point milieu} d'un segment, on calcule la moyenne des abscisses et la moyenne des ordonnées de ses extrémités.\par\smallskip
+Si $A(x_1\,;y_1)$ et $B(x_2\,;y_2)$, alors le point milieu de $AB$ est
+\[M\left(\frac{x_1+x_2}{2}\,;\,\frac{y_1+y_2}{2}\right)\]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.8]
+\draw[thick] (0,0)--(3,1.8);\fill (0,0) circle (2pt) node[left]{\small $A(x_1\,;y_1)$};
+\fill (3,1.8) circle (2pt) node[above]{\small $B(x_2\,;y_2)$};\fill[reponse] (1.5,0.9) circle (2.4pt) node[below right]{\small\color{reponse}$M$};
+\end{tikzpicture}
+\end{minipage}
+\end{aretenir}
+
+\begin{aretenir}[La longueur d'un segment]
+\begin{minipage}[t]{0.62\linewidth}
+Pour trouver la \blanc{2.4cm}{longueur} d'un segment, on construit un triangle rectangle à l'aide de la course (différence des abscisses) et de la hausse (différence des ordonnées). On applique ensuite le théorème de Pythagore, $a^2+b^2=c^2$ :
+\[AB^2=(x_2-x_1)^2+(y_2-y_1)^2\qquad AB=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
+\begin{tikzpicture}[scale=0.8]
+\draw[thick] (0,0)--(3,1.8);\draw[dashed,reponse] (0,0)--(3,0) node[midway,below]{\small course $x_2-x_1$}--(3,1.8) node[midway,right]{\small hausse};
+\fill (0,0) circle (2pt) node[left]{\small $A$};\fill (3,1.8) circle (2pt) node[above]{\small $B$};
+\end{tikzpicture}
+\end{minipage}
+\end{aretenir}
+
+\begin{exemple}[Longueur et point milieu]
+Calcule la longueur et le point milieu du segment qui joint les extrémités données.\par\medskip
+a) $C(2\,;-4)$ et $D(-3\,;5)$
+\rep{60pt}{$CD=\sqrt{(-3-2)^2+(5-(-4))^2}=\sqrt{25+81}=\sqrt{106}\approx10{,}30$ unités\par
+$M\left(\frac{2+(-3)}{2}\,;\frac{-4+5}{2}\right)=\left(-\frac12\,;\frac12\right)$}
+b) $A(6\,;-1)$ et $B(-3\,;7)$
+\rep{60pt}{$AB=\sqrt{(-9)^2+8^2}=\sqrt{145}\approx12{,}04$ unités\par
+$M\left(\frac{6-3}{2}\,;\frac{-1+7}{2}\right)=\left(\frac32\,;3\right)$}
+c) $E\left(-\frac58\,;\frac18\right)$ et $F\left(4\,;\frac34\right)$
+\rep{70pt}{$EF=\sqrt{\left(4+\frac58\right)^2+\left(\frac34-\frac18\right)^2}=\sqrt{\left(\frac{37}8\right)^2+\left(\frac58\right)^2}=\frac{\sqrt{1394}}8\approx4{,}67$ unités\par
+$M\left(\frac{-\frac58+4}{2}\,;\frac{\frac18+\frac34}{2}\right)=\left(\frac{27}{16}\,;\frac7{16}\right)$}
+\end{exemple}
+
+\begin{exemple}[Trouver une extrémité]
+Le segment $AB$ a une extrémité $A(5\,;7)$ et son point milieu est $(4\,;8)$. Quelles sont les coordonnées du point $B$ ?
+\rep{60pt}{$\frac{5+x}{2}=4$, donc $x=3$ \qquad $\frac{7+y}{2}=8$, donc $y=9$\par
+(Autre façon : de $A$ au milieu, on fait $-1$ en $x$ et $+1$ en $y$ ; on répète à partir du milieu.)\par
+$B(3\,;9)$}
+\end{exemple}
+
+\begin{exemple}[Classer un triangle]
+Le triangle $DEF$ a pour sommets $D(1\,;3)$, $E(-3\,;2)$ et $F(-2\,;-2)$.\par
+a) Classe le triangle selon la longueur de ses côtés. \quad b) Détermine son périmètre, au dixième près.\par
+c) Est-ce un triangle rectangle ? Justifie.
+\rep{110pt}{a) $DE=\sqrt{16+1}=\sqrt{17}$ \quad $EF=\sqrt{1+16}=\sqrt{17}$ \quad $DF=\sqrt{9+25}=\sqrt{34}$\par
+Deux côtés égaux : le triangle est \textbf{isocèle}.\par
+b) $P=2\sqrt{17}+\sqrt{34}\approx14{,}1$ unités\par
+c) $DE^2+EF^2=17+17=34=DF^2$ : la réciproque du théorème de Pythagore est vérifiée. Le triangle est rectangle en $E$.}
+\end{exemple}
+
+\end{document}
